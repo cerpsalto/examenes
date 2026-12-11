@@ -461,7 +461,16 @@ table.tabla-examenes th{
 }
 
 table.tabla-examenes tbody tr{
-  transition: background-color 0.4s ease;
+  transition: background-color 0.3s ease;
+}
+
+tr.fila-nueva-sin-guardar{
+  background-color: #fff8dc !important;
+}
+
+tr.fila-nueva-sin-guardar .input-tabla{
+  background-color: #ffffff;
+  border-color: #f0ad4e;
 }
 
 .checkbox-col{
@@ -851,14 +860,18 @@ function cerrarSesion() {
 
 database.ref("gestion_examenes").on("value", function(snapshot){
   const data = snapshot.val();
+  // Conservar los exámenes nuevos que aún no fueron guardados manualmente
+  const pendientesSinGuardar = examenesData.filter(e => e._esNuevo);
+
+  let remotos = [];
   if(data && Array.isArray(data)){
-    examenesData = data.map(mapearExamen);
+    remotos = data.map(mapearExamen);
   } else if (data && typeof data === 'object') {
-    examenesData = Object.values(data).map(mapearExamen);
-  } else {
-    examenesData = [];
+    remotos = Object.values(data).map(mapearExamen);
   }
-  ordenarPorFechaYHora(examenesData);
+
+  ordenarPorFechaYHora(remotos);
+  examenesData = [...pendientesSinGuardar, ...remotos];
 
   if (modoActual === "publico") {
     inicializarFiltrosPublicos();
@@ -923,6 +936,11 @@ function obtenerAsignatura(item) {
 
 function ordenarPorFechaYHora(lista) {
   return lista.sort((a, b) => {
+    // Los exámenes nuevos sin guardar siempre quedan arriba del todo
+    if (a._esNuevo && !b._esNuevo) return -1;
+    if (!a._esNuevo && b._esNuevo) return 1;
+    if (a._esNuevo && b._esNuevo) return 0;
+
     const timeA = parsearFecha(a.Fecha).getTime();
     const timeB = parsearFecha(b.Fecha).getTime();
     if (timeA !== timeB) return timeA - timeB;
@@ -964,7 +982,7 @@ function inicializarFiltrosPublicos() {
   const niveles = new Set();
 
   examenesData.forEach(item => {
-    if (item.activo === false) return;
+    if (item.activo === false || item._esNuevo) return;
     if (item.Plan) planes.add(String(item.Plan).trim());
     const da = (item["D_A"] || item.Especialidad || "").trim();
     if (da) das.add(da);
@@ -1026,7 +1044,7 @@ function poblarVistaFechas(){
     contBusqueda.style.display = "block";
 
     const resultados = examenesData.filter(item => {
-      if (item.activo === false) return false;
+      if (item.activo === false || item._esNuevo) return false;
 
       const itemAsig = normalizarTexto(item["Unidad Curricular_Asignatura"] || "");
       const itemPlan = String(item.Plan || "").trim();
@@ -1112,7 +1130,7 @@ function poblarVistaFechas(){
 
   const mapaFechas = {};
   examenesData.forEach(item => {
-    if (item.activo === false) return;
+    if (item.activo === false || item._esNuevo) return;
 
     const fechaEx = parsearFecha(item.Fecha);
     if (!isNaN(fechaEx.getTime()) && fechaEx.getTime() > 0) {
@@ -1218,7 +1236,7 @@ function mostrarDetalleFecha(fecha, mapaFechas){
   contenidoDetalle.innerHTML = html;
 }
 
-/* LÓGICA DE VISTA ADMINISTRACIÓN (MUESTRA TODOS LOS EXÁMENES) */
+/* LÓGICA DE VISTA ADMINISTRACIÓN */
 function inicializarFiltroEspecialidades(){
   const selectEsp = document.getElementById("filtroEspecialidad");
   const valorActual = selectEsp.value;
@@ -1249,6 +1267,9 @@ function obtenerExamenesFiltrados() {
 
   const filtrados = examenesData.map((item, index) => ({ ...item, _indexReal: index }))
     .filter((item) => {
+      // Los exámenes recién agregados (sin guardar) siempre se muestran arriba para poder editarlos
+      if (item._esNuevo) return true;
+
       const itemEsp = normalizarTexto(item.Especialidad || "");
       const itemDA = normalizarTexto(item["D_A"] || "");
       const itemNivel = normalizarTexto(item.Nivel || "");
@@ -1288,9 +1309,10 @@ function filtrarYRenderizar(){
     const i = item._indexReal;
     const nombreAsignatura = item["Unidad Curricular_Asignatura"];
     const deptoAcademico = item["D_A"];
+    const claseFilaNueva = item._esNuevo ? "fila-nueva-sin-guardar" : "";
 
     html += `
-      <tr data-index="${i}">
+      <tr data-index="${i}" class="${claseFilaNueva}">
         <td class="checkbox-col">
           <input type="checkbox" class="checkbox-periodo" ${item.activo ? "checked" : ""} onchange="actualizarActivo(${i}, this.checked)">
         </td>
@@ -1323,6 +1345,14 @@ function actualizarCampo(index, campo, valor){
   if (!auth.currentUser) return;
   if(campo === 'Fecha') valor = formatearFechaEstandar(valor);
   examenesData[index][campo] = valor;
+
+  // Si es una fila nueva sin guardar, la dejamos arriba y NO guardamos todavía hasta pulsar Guardar
+  if (examenesData[index]._esNuevo) {
+    if(campo === 'Especialidad' || campo === 'D_A') inicializarFiltroEspecialidades();
+    filtrarYRenderizar();
+    return;
+  }
+
   if(campo === 'Fecha' || campo === 'Hora') ordenarPorFechaYHora(examenesData);
   if(campo === 'Especialidad' || campo === 'D_A') inicializarFiltroEspecialidades();
   filtrarYRenderizar();
@@ -1332,12 +1362,14 @@ function actualizarCampo(index, campo, valor){
 function actualizarAsignatura(index, valor){
   if (!auth.currentUser) return;
   examenesData[index]["Unidad Curricular_Asignatura"] = valor;
+  if (examenesData[index]._esNuevo) return;
   guardarEnFirebaseSilencioso();
 }
 
 function actualizarActivo(index, estado){
   if (!auth.currentUser) return;
   examenesData[index].activo = estado;
+  if (examenesData[index]._esNuevo) return;
   guardarEnFirebaseSilencioso();
 }
 
@@ -1347,16 +1379,10 @@ function agregarFilaExamen(){
     return;
   }
 
-  // Tomar los filtros activos para que la fila nueva no quede oculta
+  // Tomar los filtros activos para precargar valores útiles
   const espFiltro = document.getElementById("filtroEspecialidad").value || "Informática";
   const nivelFiltro = document.getElementById("filtroNivel").value || "1°";
   const planFiltro = document.getElementById("filtroPlan").value || "2023";
-
-  // Limpiar el filtro de texto si estaba buscando otra materia
-  const inputFiltroAsig = document.getElementById("filtroAsignatura");
-  if (inputFiltroAsig.value.trim() !== "") {
-    inputFiltroAsig.value = "";
-  }
 
   // Fecha actual por defecto
   const hoy = new Date();
@@ -1375,49 +1401,45 @@ function agregarFilaExamen(){
     Secretario: "",
     Vocal: "",
     Suplente: "",
-    _recienCreado: true
+    _esNuevo: true // Queda arriba hasta que se pulse el botón Guardar
   };
 
   examenesData.unshift(nuevoExamen);
-  ordenarPorFechaYHora(examenesData);
   inicializarFiltroEspecialidades();
   filtrarYRenderizar();
 
-  // Ubicar la fila recién creada, hacer scroll y enfocar el campo de asignatura
-  const idxNuevo = examenesData.findIndex(e => e._recienCreado);
-  if (idxNuevo !== -1) {
-    delete examenesData[idxNuevo]._recienCreado;
-    const filaNueva = document.querySelector(`#cuerpoTablaExamenes tr[data-index="${idxNuevo}"]`);
-    if (filaNueva) {
-      filaNueva.style.backgroundColor = "#fff3cd";
-      filaNueva.scrollIntoView({ behavior: "smooth", block: "center" });
-      const inputMateria = filaNueva.querySelector(".input-asignatura");
-      if (inputMateria) {
-        inputMateria.focus();
-        inputMateria.select();
-      }
-      setTimeout(() => {
-        filaNueva.style.backgroundColor = "";
-      }, 3000);
+  // Enfocar la primera fila (index 0) y seleccionar el nombre de la asignatura
+  const filaNueva = document.querySelector(`#cuerpoTablaExamenes tr[data-index="0"]`);
+  if (filaNueva) {
+    filaNueva.scrollIntoView({ behavior: "smooth", block: "center" });
+    const inputMateria = filaNueva.querySelector(".input-asignatura");
+    if (inputMateria) {
+      inputMateria.focus();
+      inputMateria.select();
     }
   }
-
-  guardarEnFirebaseSilencioso();
 }
 
 function eliminarFila(index){
   if (!auth.currentUser) return;
+  const eraNuevo = Boolean(examenesData[index]._esNuevo);
   if(confirm("¿Desea eliminar este examen del registro?")){
     examenesData.splice(index, 1);
     inicializarFiltroEspecialidades();
     filtrarYRenderizar();
-    guardarEnFirebaseSilencioso();
+    if (!eraNuevo) {
+      guardarEnFirebaseSilencioso();
+    }
   }
 }
 
 function guardarEnFirebaseSilencioso(){
   if (!auth.currentUser) return;
-  const datosLimpios = examenesData.map(({ _indexReal, _recienCreado, ...resto }) => resto);
+  // Solo guarda en la nube los registros ya confirmados (no los nuevos en edición)
+  const datosLimpios = examenesData
+    .filter(item => !item._esNuevo)
+    .map(({ _indexReal, _esNuevo, ...resto }) => resto);
+
   database.ref("gestion_examenes").set(datosLimpios).catch((err) => {
     console.error("Error al guardar en Firebase:", err);
     alert("Error de permisos o conexión al guardar en la nube (" + err.code + ").");
@@ -1426,9 +1448,19 @@ function guardarEnFirebaseSilencioso(){
 
 function guardarEnFirebase(){
   if (!auth.currentUser) return;
-  const datosLimpios = examenesData.map(({ _indexReal, _recienCreado, ...resto }) => resto);
+
+  // Quitar la marca de nuevo para que se ordenen por fecha y hora
+  examenesData.forEach(item => {
+    delete item._esNuevo;
+  });
+
+  ordenarPorFechaYHora(examenesData);
+  inicializarFiltroEspecialidades();
+  filtrarYRenderizar();
+
+  const datosLimpios = examenesData.map(({ _indexReal, _esNuevo, ...resto }) => resto);
   database.ref("gestion_examenes").set(datosLimpios).then(() => {
-    alert("¡Exámenes guardados correctamente en la nube!");
+    alert("¡Exámenes guardados y ordenados por fecha correctamente!");
   }).catch(err => {
     alert("Error al guardar: " + err.message);
   });
@@ -1436,7 +1468,7 @@ function guardarEnFirebase(){
 
 function descargarJSONExamenes(){
   if (!auth.currentUser) return;
-  const datosLimpios = examenesData.map(({ _indexReal, _recienCreado, ...resto }) => resto);
+  const datosLimpios = examenesData.map(({ _indexReal, _esNuevo, ...resto }) => resto);
   const jsonString = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(datosLimpios, null, 2));
   const downloadAnchor = document.createElement('a');
   downloadAnchor.setAttribute("href", jsonString);
