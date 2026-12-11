@@ -460,6 +460,10 @@ table.tabla-examenes th{
   text-transform:uppercase;
 }
 
+table.tabla-examenes tbody tr{
+  transition: background-color 0.4s ease;
+}
+
 .checkbox-col{
   width: 45px;
 }
@@ -959,7 +963,6 @@ function inicializarFiltrosPublicos() {
   const das = new Set();
   const niveles = new Set();
 
-  // Poblar con todos los exámenes activos (incluidos pasados, para poder buscarlos)
   examenesData.forEach(item => {
     if (item.activo === false) return;
     if (item.Plan) planes.add(String(item.Plan).trim());
@@ -1018,7 +1021,6 @@ function poblarVistaFechas(){
   const hoyInicio = new Date();
   hoyInicio.setHours(0, 0, 0, 0);
 
-  // MODO BÚSQUEDA INDEPENDIENTE DE FECHA (Muestra TODOS los que coincidan, incluso pasados)
   if (hayFiltroActivo) {
     contCalendario.style.display = "none";
     contBusqueda.style.display = "block";
@@ -1105,7 +1107,6 @@ function poblarVistaFechas(){
     return;
   }
 
-  // MODO CALENDARIO POR FECHA (Sin filtros: oculta los exámenes que ya pasaron)
   contBusqueda.style.display = "none";
   contCalendario.style.display = "flex";
 
@@ -1289,7 +1290,7 @@ function filtrarYRenderizar(){
     const deptoAcademico = item["D_A"];
 
     html += `
-      <tr>
+      <tr data-index="${i}">
         <td class="checkbox-col">
           <input type="checkbox" class="checkbox-periodo" ${item.activo ? "checked" : ""} onchange="actualizarActivo(${i}, this.checked)">
         </td>
@@ -1299,7 +1300,7 @@ function filtrarYRenderizar(){
         <td><input type="text" class="input-tabla" style="width:50px;" value="${escapeHtml(item.Nivel)}" onchange="actualizarCampo(${i}, 'Nivel', this.value)"></td>
         <td><input type="text" class="input-tabla" style="width:80px;" value="${escapeHtml(deptoAcademico)}" onchange="actualizarCampo(${i}, 'D_A', this.value)"></td>
         <td><input type="text" class="input-tabla" value="${escapeHtml(item.Especialidad || deptoAcademico)}" onchange="actualizarCampo(${i}, 'Especialidad', this.value)"></td>
-        <td><input type="text" class="input-tabla" value="${escapeHtml(nombreAsignatura)}" onchange="actualizarAsignatura(${i}, this.value)"></td>
+        <td><input type="text" class="input-tabla input-asignatura" value="${escapeHtml(nombreAsignatura)}" onchange="actualizarAsignatura(${i}, this.value)"></td>
         <td><input type="text" class="input-tabla" value="${escapeHtml(item.Presidente)}" onchange="actualizarCampo(${i}, 'Presidente', this.value)"></td>
         <td><input type="text" class="input-tabla" value="${escapeHtml(item.Secretario)}" onchange="actualizarCampo(${i}, 'Secretario', this.value)"></td>
         <td><input type="text" class="input-tabla" value="${escapeHtml(item.Vocal)}" onchange="actualizarCampo(${i}, 'Vocal', this.value)"></td>
@@ -1341,25 +1342,66 @@ function actualizarActivo(index, estado){
 }
 
 function agregarFilaExamen(){
-  if (!auth.currentUser) return;
+  if (!auth.currentUser) {
+    alert("Tu sesión expiró. Volvé a iniciar sesión para agregar exámenes.");
+    return;
+  }
+
+  // Tomar los filtros activos para que la fila nueva no quede oculta
+  const espFiltro = document.getElementById("filtroEspecialidad").value || "Informática";
+  const nivelFiltro = document.getElementById("filtroNivel").value || "1°";
+  const planFiltro = document.getElementById("filtroPlan").value || "2023";
+
+  // Limpiar el filtro de texto si estaba buscando otra materia
+  const inputFiltroAsig = document.getElementById("filtroAsignatura");
+  if (inputFiltroAsig.value.trim() !== "") {
+    inputFiltroAsig.value = "";
+  }
+
+  // Fecha actual por defecto
+  const hoy = new Date();
+  const fechaHoy = `${String(hoy.getDate()).padStart(2, '0')}/${String(hoy.getMonth() + 1).padStart(2, '0')}/${hoy.getFullYear()}`;
+
   const nuevoExamen = {
     activo: true,
-    Fecha: "16/11/2026",
+    Fecha: fechaHoy,
     Hora: "08:00",
-    Plan: "2023",
-    Nivel: "1°",
-    "D_A": "Informática",
-    Especialidad: "Informática",
+    Plan: planFiltro,
+    Nivel: nivelFiltro,
+    "D_A": espFiltro,
+    Especialidad: espFiltro,
     "Unidad Curricular_Asignatura": "Nueva Asignatura",
     Presidente: "",
     Secretario: "",
     Vocal: "",
-    Suplente: ""
+    Suplente: "",
+    _recienCreado: true
   };
+
   examenesData.unshift(nuevoExamen);
   ordenarPorFechaYHora(examenesData);
   inicializarFiltroEspecialidades();
   filtrarYRenderizar();
+
+  // Ubicar la fila recién creada, hacer scroll y enfocar el campo de asignatura
+  const idxNuevo = examenesData.findIndex(e => e._recienCreado);
+  if (idxNuevo !== -1) {
+    delete examenesData[idxNuevo]._recienCreado;
+    const filaNueva = document.querySelector(`#cuerpoTablaExamenes tr[data-index="${idxNuevo}"]`);
+    if (filaNueva) {
+      filaNueva.style.backgroundColor = "#fff3cd";
+      filaNueva.scrollIntoView({ behavior: "smooth", block: "center" });
+      const inputMateria = filaNueva.querySelector(".input-asignatura");
+      if (inputMateria) {
+        inputMateria.focus();
+        inputMateria.select();
+      }
+      setTimeout(() => {
+        filaNueva.style.backgroundColor = "";
+      }, 3000);
+    }
+  }
+
   guardarEnFirebaseSilencioso();
 }
 
@@ -1375,15 +1417,16 @@ function eliminarFila(index){
 
 function guardarEnFirebaseSilencioso(){
   if (!auth.currentUser) return;
-  const datosLimpios = examenesData.map(({ _indexReal, ...resto }) => resto);
-  database.ref("gestion_examenes").set(datosLimpios).catch(() => {
-    alert("Error de permisos al guardar en la nube.");
+  const datosLimpios = examenesData.map(({ _indexReal, _recienCreado, ...resto }) => resto);
+  database.ref("gestion_examenes").set(datosLimpios).catch((err) => {
+    console.error("Error al guardar en Firebase:", err);
+    alert("Error de permisos o conexión al guardar en la nube (" + err.code + ").");
   });
 }
 
 function guardarEnFirebase(){
   if (!auth.currentUser) return;
-  const datosLimpios = examenesData.map(({ _indexReal, ...resto }) => resto);
+  const datosLimpios = examenesData.map(({ _indexReal, _recienCreado, ...resto }) => resto);
   database.ref("gestion_examenes").set(datosLimpios).then(() => {
     alert("¡Exámenes guardados correctamente en la nube!");
   }).catch(err => {
@@ -1393,7 +1436,7 @@ function guardarEnFirebase(){
 
 function descargarJSONExamenes(){
   if (!auth.currentUser) return;
-  const datosLimpios = examenesData.map(({ _indexReal, ...resto }) => resto);
+  const datosLimpios = examenesData.map(({ _indexReal, _recienCreado, ...resto }) => resto);
   const jsonString = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(datosLimpios, null, 2));
   const downloadAnchor = document.createElement('a');
   downloadAnchor.setAttribute("href", jsonString);
