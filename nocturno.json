@@ -1,0 +1,536 @@
+{
+  "nivel": "Nocturno - Informática",
+  "especialidades": {
+    "Informática 1°": {
+      "primer_semestre": [
+        {
+          "hora": "17:00 a 18:00",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Lengua Española",
+            "Viernes": "Matemática Discreta"
+          }
+        },
+        {
+          "hora": "18:00 a 19:00",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Lengua Española",
+            "Viernes": "Matemática Discreta"
+          }
+        },
+        {
+          "hora": "19:15 a 20:15",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Programación I",
+            "Viernes": "Matemática Discreta"
+          }
+        },
+        {
+          "hora": "20:15 a 21:15",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Programación I",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "21:30 a 22:30",
+          "dias": {
+            "Lunes": "Fundamentos del Aprendizaje en la IA",
+            "Martes": "Programación I",
+            "Miércoles": "Programación I",
+            "Jueves": "Matemática Discreta",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "22:30 a 23:30",
+          "dias": {
+            "Lunes": "Fundamentos del Aprendizaje en la IA",
+            "Martes": "Programación I",
+            "Miércoles": "Programación I",
+            "Jueves": "Matemática Discreta"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "17:00 a 18:00",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Jueves": "Historia de la Educación",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "18:00 a 19:00",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Historia de la Educación",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "19:15 a 20:15",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Programación II",
+            "Viernes": "Lógica"
+          }
+        },
+        {
+          "hora": "20:15 a 21:15",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Programación II",
+            "Viernes": "Lógica"
+          }
+        },
+        {
+          "hora": "21:30 a 22:30",
+          "dias": {
+            "Lunes": "Lógica",
+            "Martes": "Programación II",
+            "Miércoles": "Programación II",
+            "Jueves": "Lógica",
+            "Viernes": "Introducción a la Didáctica"
+          }
+        },
+        {
+          "hora": "22:30 a 23:30",
+          "dias": {
+            "Lunes": "Lógica",
+            "Martes": "Programación II",
+            "Miércoles": "Programación II",
+            "Jueves": "Lógica",
+            "Viernes": "Introducción a la Didáctica"
+          }
+        }
+      ]
+    },
+    "Informática 2°": {
+      "primer_semestre": [
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Sistema Educativo Nacional: Políticas Educativas",
+            "Miércoles": "Tecnologías Multimediales",
+            "Jueves": "Base de Datos",
+            "Viernes": "Programación II",
+            "Sábado": "Base de Datos 7:10 a 10:20"
+          }
+        },
+        {
+          "hora": "18:40 a 19:25",
+          "dias": {
+            "Lunes": "Sistema Educativo Nacional: Políticas Educativas",
+            "Martes": "Coordinación de Centro",
+            "Miércoles": "Tecnologías Multimediales",
+            "Jueves": "Base de Datos",
+            "Viernes": "Programación II",
+            "Sábado": "Didáctica I 10:30 a 13:30"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Sistema Educativo Nacional: Políticas Educativas",
+            "Miércoles": "Tecnologías Multimediales",
+            "Jueves": "Base de Datos",
+            "Viernes": "Programación II"
+          }
+        },
+        {
+          "hora": "20:20 a 21:05",
+          "dias": {
+            "Lunes": "Programación II",
+            "Miércoles": "Psicología de la Educación",
+            "Jueves": "Base de Datos",
+            "Viernes": "Programación II"
+          }
+        },
+        {
+          "hora": "21:15 a 22:00",
+          "dias": {
+            "Lunes": "Programación II",
+            "Martes": "Sistema Educativo Nacional: Políticas Educativas",
+            "Miércoles": "Psicología de la Educación",
+            "Jueves": "Tecnologías Multimediales",
+            "Viernes": "Psicología de la Educación"
+          }
+        },
+        {
+          "hora": "22:00 a 22:45",
+          "dias": {
+            "Lunes": "Programación II",
+            "Martes": "Sistema Educativo Nacional: Políticas Educativas",
+            "Miércoles": "Psicología de la Educación",
+            "Jueves": "Tecnologías Multimediales",
+            "Viernes": "Psicología de la Educación"
+          }
+        },
+        {
+          "hora": "22:50 a 23:35",
+          "dias": {
+            "Lunes": "Programación II",
+            "Martes": "Sistema Educativo Nacional: Políticas Educativas",
+            "Jueves": "Tecnologías Multimediales",
+            "Viernes": "Psicología de la Educación"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Sistema Educativo Nacional: Marco Normativo",
+            "Miércoles": "Pensamiento Computacional",
+            "Jueves": "Inteligencia Artificial",
+            "Viernes": "Programación II"
+          }
+        },
+        {
+          "hora": "18:45 a 19:30",
+          "dias": {
+            "Lunes": "Sistema Educativo Nacional: Marco Normativo",
+            "Martes": "Coordinación de Centro",
+            "Miércoles": "Pensamiento Computacional",
+            "Jueves": "Inteligencia Artificial",
+            "Viernes": "Programación II",
+            "Sábado": "Didáctica I 10:20 a 12:45"
+          }
+        },
+        {
+          "hora": "19:30 a 20:15",
+          "dias": {
+            "Lunes": "Sistema Educativo Nacional: Marco Normativo",
+            "Miércoles": "Pensamiento Computacional",
+            "Jueves": "Inteligencia Artificial",
+            "Viernes": "Programación II"
+          }
+        },
+        {
+          "hora": "20:25 a 21:10",
+          "dias": {
+            "Lunes": "Programación II",
+            "Miércoles": "Inteligencia Artificial",
+            "Jueves": "Inteligencia Artificial",
+            "Viernes": "Programación II"
+          }
+        },
+        {
+          "hora": "21:10 a 21:55",
+          "dias": {
+            "Lunes": "Programación II",
+            "Martes": "Sistema Educativo Nacional: Marco Normativo",
+            "Miércoles": "Inteligencia Artificial",
+            "Jueves": "Pensamiento Computacional"
+          }
+        },
+        {
+          "hora": "22:05 a 22:50",
+          "dias": {
+            "Lunes": "Programación II",
+            "Martes": "Sistema Educativo Nacional: Marco Normativo",
+            "Miércoles": "Inteligencia Artificial",
+            "Jueves": "Pensamiento Computacional"
+          }
+        },
+        {
+          "hora": "22:50 a 23:35",
+          "dias": {
+            "Lunes": "Programación II",
+            "Martes": "Sistema Educativo Nacional: Marco Normativo",
+            "Miércoles": "Inteligencia Artificial",
+            "Jueves": "Pensamiento Computacional"
+          }
+        }
+      ]
+    },
+    "Informática 3°": {
+      "primer_semestre": [
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Ingeniería de Software",
+            "Miércoles": "Epistemología de la Educación",
+            "Jueves": "Ciudadanía Digital",
+            "Viernes": "Ingeniería de Software",
+            "Sábado": "Robótica (8:50 a 12:00)"
+          }
+        },
+        {
+          "hora": "18:45 a 19:30",
+          "dias": {
+            "Lunes": "Ingeniería de Software",
+            "Martes": "Coordinación de Centro",
+            "Miércoles": "Epistemología de la Educación",
+            "Jueves": "Ciudadanía Digital",
+            "Viernes": "Ingeniería de Software"
+          }
+        },
+        {
+          "hora": "19:30 a 20:15",
+          "dias": {
+            "Lunes": "Ingeniería de Software",
+            "Miércoles": "Epistemología de la Educación",
+            "Jueves": "Ciudadanía Digital",
+            "Viernes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "20:25 a 21:10",
+          "dias": {
+            "Lunes": "Robótica",
+            "Miércoles": "Robótica",
+            "Jueves": "Didáctica II",
+            "Viernes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "21:10 a 21:55",
+          "dias": {
+            "Lunes": "Robótica",
+            "Martes": "Ciudadanía Digital",
+            "Miércoles": "Robótica",
+            "Jueves": "Didáctica II",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "22:05 a 22:50",
+          "dias": {
+            "Lunes": "Robótica",
+            "Martes": "Ciudadanía Digital",
+            "Miércoles": "Metodología de la Educación a distancia y REA",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "22:50 a 23:35",
+          "dias": {
+            "Lunes": "Robótica",
+            "Martes": "Ciudadanía Digital",
+            "Miércoles": "Metodología de la Educación a distancia y REA",
+            "Viernes": "Epistemología de la Educación"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Ingeniería de Software",
+            "Miércoles": "Filosofía de la Educación",
+            "Jueves": "Desarrollo Web",
+            "Viernes": "Ingeniería de Software",
+            "Sábado": "Taller Integrado II 8:50 a 12:00"
+          }
+        },
+        {
+          "hora": "18:45 a 19:30",
+          "dias": {
+            "Lunes": "Ingeniería de Software",
+            "Martes": "Coordinación de Centro",
+            "Miércoles": "Filosofía de la Educación",
+            "Jueves": "Desarrollo Web",
+            "Viernes": "Ingeniería de Software"
+          }
+        },
+        {
+          "hora": "19:30 a 20:15",
+          "dias": {
+            "Lunes": "Ingeniería de Software",
+            "Miércoles": "Filosofía de la Educación",
+            "Jueves": "Desarrollo Web",
+            "Viernes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "20:25 a 21:10",
+          "dias": {
+            "Lunes": "Investigación Educativa I",
+            "Miércoles": "Investigación Educativa I",
+            "Jueves": "Didáctica II",
+            "Viernes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "21:10 a 21:55",
+          "dias": {
+            "Lunes": "Investigación Educativa I",
+            "Martes": "Desarrollo Web",
+            "Miércoles": "Investigación Educativa I",
+            "Jueves": "Didáctica II",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "22:05 a 22:50",
+          "dias": {
+            "Lunes": "Taller Integrado",
+            "Martes": "Desarrollo Web",
+            "Miércoles": "Taller Integrado",
+            "Jueves": "Taller Integrado",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "22:50 a 23:35",
+          "dias": {
+            "Lunes": "Taller Integrado",
+            "Martes": "Desarrollo Web",
+            "Miércoles": "Taller Integrado",
+            "Jueves": "Taller Integrado",
+            "Viernes": "Filosofía de la Educación"
+          }
+        }
+      ]
+    },
+    "Informática 4°": {
+      "primer_semestre": [
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Ingeniería de Soporte",
+            "Jueves": "Didáctica III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "18:45 a 19:30",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Coordinación de Centro",
+            "Miércoles": "Ingeniería de Soporte",
+            "Jueves": "Didáctica III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "19:30 a 20:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Ingeniería de Soporte",
+            "Jueves": "Investigación Educativa II",
+            "Viernes": "Investigación Educativa II"
+          }
+        },
+        {
+          "hora": "20:25 a 21:10",
+          "dias": {
+            "Lunes": "Ingeniería de Soporte",
+            "Miércoles": "Lenguas Extranjeras I",
+            "Jueves": "Investigación Educativa II",
+            "Viernes": "Investigación Educativa II"
+          }
+        },
+        {
+          "hora": "21:10 a 21:55",
+          "dias": {
+            "Lunes": "Ingeniería de Soporte",
+            "Martes": "Ingeniería de Soporte",
+            "Miércoles": "Lenguas Extranjeras I",
+            "Jueves": "Proyecto didáctico de Extensión",
+            "Viernes": "Taller Integrado II"
+          }
+        },
+        {
+          "hora": "22:05 a 22:50",
+          "dias": {
+            "Lunes": "Ingeniería de Soporte",
+            "Martes": "Ingeniería de Soporte",
+            "Miércoles": "Taller Integrado II",
+            "Jueves": "Proyecto didáctico de Extensión",
+            "Viernes": "Taller Integrado II"
+          }
+        },
+        {
+          "hora": "22:50 a 23:35",
+          "dias": {
+            "Lunes": "Ingeniería de Soporte",
+            "Martes": "Ingeniería de Soporte",
+            "Miércoles": "Taller Integrado II",
+            "Viernes": "Taller Integrado II"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Miércoles": "Sistemas Operativos",
+            "Jueves": "Didáctica III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "18:45 a 19:30",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Coordinación de Centro",
+            "Miércoles": "Sistemas Operativos",
+            "Jueves": "Didáctica III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "19:30 a 20:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Miércoles": "Sistemas Operativos",
+            "Jueves": "Investigación Educativa II",
+            "Viernes": "Investigación Educativa II"
+          }
+        },
+        {
+          "hora": "20:25 a 21:10",
+          "dias": {
+            "Lunes": "Sistemas Operativos",
+            "Miércoles": "Lenguas Extranjeras II",
+            "Jueves": "Investigación Educativa II",
+            "Viernes": "Investigación Educativa II"
+          }
+        },
+        {
+          "hora": "21:10 a 21:55",
+          "dias": {
+            "Lunes": "Sistemas Operativos",
+            "Martes": "Sistemas Operativos",
+            "Miércoles": "Lenguas Extranjeras II",
+            "Viernes": "Taller Integrado II"
+          }
+        },
+        {
+          "hora": "22:05 a 22:50",
+          "dias": {
+            "Lunes": "Sistemas Operativos",
+            "Martes": "Sistemas Operativos",
+            "Miércoles": "Taller Integrado II",
+            "Viernes": "Taller Integrado II"
+          }
+        },
+        {
+          "hora": "22:50 a 23:35",
+          "dias": {
+            "Lunes": "Sistemas Operativos",
+            "Martes": "Sistemas Operativos",
+            "Miércoles": "Taller Integrado II",
+            "Viernes": "Taller Integrado II"
+          }
+        }
+      ]
+    }
+  }
+}
