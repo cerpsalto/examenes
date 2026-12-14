@@ -375,6 +375,71 @@ table.tabla-horarios tbody tr:nth-child(even){
   border-radius: 12px;
 }
 
+/* PANEL AGREGAR MANUAL DEBAJO DE LA GRILLA */
+.barra-agregar-manual{
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.panel-manual{
+  background: #f4fbff;
+  border: 1.5px solid #9ed8ef;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.panel-manual.abierto{
+  display: flex;
+}
+
+.panel-manual-titulo{
+  font-size: 13px;
+  font-weight: 800;
+  color: #073b56;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.manual-grid-datos{
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 0.9fr 1.8fr;
+  gap: 10px;
+}
+
+.manual-grid-dias{
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.manual-campo{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.manual-campo label{
+  font-size: 11px;
+  font-weight: 700;
+  color: #005b84;
+  text-transform: uppercase;
+}
+
+.manual-campo input,
+.manual-campo select{
+  padding: 7px 9px;
+  font-size: 12px;
+}
+
 .firma-container{
   margin-top: 50px;
   padding: 10px 20px 20px 20px;
@@ -474,6 +539,7 @@ table.tabla-horarios tbody tr:nth-child(even){
     color: #000000 !important;
   }
   .filtros-panel,
+  .barra-agregar-manual,
   .no-print,
   .col-accion,
   .btn,
@@ -571,9 +637,15 @@ table.tabla-horarios tbody tr:nth-child(even){
   }
 }
 
+@media(max-width:850px){
+  .manual-grid-datos{grid-template-columns: 1fr 1fr;}
+  .manual-grid-dias{grid-template-columns: repeat(2, 1fr);}
+}
+
 @media(max-width:700px){
   body{padding:6px}
   .filtros-fila{flex-direction:column; align-items:stretch;}
+  .manual-grid-datos{grid-template-columns: 1fr;}
 }
 </style>
 </head>
@@ -667,7 +739,7 @@ table.tabla-horarios tbody tr:nth-child(even){
     </div>
 
     <div id="mensajeVacio" class="mensaje-vacio">
-      Aún no se han seleccionado asignaturas. Complete los pasos superiores para ir armando el horario.
+      Aún no se han seleccionado asignaturas. Complete los pasos superiores o utilice "Agregar Manual" para armar el horario.
     </div>
 
     <table id="tablaOrganigrama" class="tabla-horarios" style="display:none;">
@@ -687,6 +759,89 @@ table.tabla-horarios tbody tr:nth-child(even){
       </thead>
       <tbody id="cuerpoTablaOrganigrama"></tbody>
     </table>
+
+    <!-- OPCIÓN AGREGAR MANUAL DEBAJO DE LA GRILLA -->
+    <div class="barra-agregar-manual no-print">
+      <div style="display:flex; justify-content:flex-start;">
+        <button type="button" id="btnToggleManual" class="btn btn-outline-blue" onclick="togglePanelManual()">
+          ✏️ Agregar Manual
+        </button>
+      </div>
+
+      <div id="panelAgregarManual" class="panel-manual">
+        <div class="panel-manual-titulo">
+          <span>Carga Manual de Asignatura y Horarios</span>
+          <span style="font-size:11px; font-weight:600; color:#4f6d7e; text-transform:none;">
+            Para más de un módulo en el mismo día, sepárelos con <strong>/</strong> (ej: 18:00 a 18:45 / 18:50 a 19:35)
+          </span>
+        </div>
+
+        <div class="manual-grid-datos">
+          <div class="manual-campo">
+            <label for="manualNivel">Nivel / Año *</label>
+            <input type="text" id="manualNivel" list="listaNivelesManual" placeholder="Ej: Segundo (2°)">
+            <datalist id="listaNivelesManual">
+              <option value="Primero (1°)">
+              <option value="Segundo (2°)">
+              <option value="Tercero (3°)">
+              <option value="Cuarto (4°)">
+              <option value="Nocturno">
+            </datalist>
+          </div>
+
+          <div class="manual-campo">
+            <label for="manualEspecialidad">Departamento / Especialidad *</label>
+            <input type="text" id="manualEspecialidad" placeholder="Ej: Matemática / Física">
+          </div>
+
+          <div class="manual-campo">
+            <label for="manualSemestre">Período *</label>
+            <select id="manualSemestre">
+              <option value="Anual">Anual</option>
+              <option value="1° Semestre">1° Semestre</option>
+              <option value="2° Semestre">2° Semestre</option>
+            </select>
+          </div>
+
+          <div class="manual-campo">
+            <label for="manualAsignatura">Nombre de la Asignatura *</label>
+            <input type="text" id="manualAsignatura" placeholder="Ej: Álgebra Lineal">
+          </div>
+        </div>
+
+        <div class="manual-grid-dias">
+          <div class="manual-campo">
+            <label for="manualLunes">Lunes</label>
+            <input type="text" id="manualLunes" placeholder="Ej: 13:50 a 15:20">
+          </div>
+          <div class="manual-campo">
+            <label for="manualMartes">Martes</label>
+            <input type="text" id="manualMartes" placeholder="Ej: 15:30 a 17:00">
+          </div>
+          <div class="manual-campo">
+            <label for="manualMiercoles">Miércoles</label>
+            <input type="text" id="manualMiercoles" placeholder="Ej: 18:00 a 19:35">
+          </div>
+          <div class="manual-campo">
+            <label for="manualJueves">Jueves</label>
+            <input type="text" id="manualJueves" placeholder="Ej: 18:50 a 20:20">
+          </div>
+          <div class="manual-campo">
+            <label for="manualViernes">Viernes</label>
+            <input type="text" id="manualViernes" placeholder="Ej: 08:00 a 09:30">
+          </div>
+          <div class="manual-campo">
+            <label for="manualSabado">Sábado</label>
+            <input type="text" id="manualSabado" placeholder="Ej: 09:00 a 11:15">
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:8px;">
+          <button type="button" class="btn btn-outline-blue" onclick="togglePanelManual()">Cancelar</button>
+          <button type="button" class="btn btn-green" onclick="guardarFilaManual()">➕ Confirmar y Agregar a la Planilla</button>
+        </div>
+      </div>
+    </div>
 
     <div class="firma-container">
       <div class="firma-box">
@@ -1282,6 +1437,100 @@ function agregarAsignaturaAPlanilla() {
   renderizarTabla();
 }
 
+/* FUNCIONES DE CARGA MANUAL */
+function togglePanelManual() {
+  const panel = document.getElementById("panelAgregarManual");
+  panel.classList.toggle("abierto");
+  if (panel.classList.contains("abierto")) {
+    const selNivel = document.getElementById("selectorNivel");
+    const selDA = document.getElementById("selectorDA");
+    if (selNivel.value && !document.getElementById("manualNivel").value) {
+      document.getElementById("manualNivel").value = selNivel.options[selNivel.selectedIndex].text;
+    }
+    if (selDA.value && !document.getElementById("manualEspecialidad").value) {
+      document.getElementById("manualEspecialidad").value = selDA.value;
+    }
+    document.getElementById("manualNivel").focus();
+  }
+}
+
+function limpiarCamposManual() {
+  document.getElementById("manualNivel").value = "";
+  document.getElementById("manualEspecialidad").value = "";
+  document.getElementById("manualSemestre").value = "Anual";
+  document.getElementById("manualAsignatura").value = "";
+  document.getElementById("manualLunes").value = "";
+  document.getElementById("manualMartes").value = "";
+  document.getElementById("manualMiercoles").value = "";
+  document.getElementById("manualJueves").value = "";
+  document.getElementById("manualViernes").value = "";
+  document.getElementById("manualSabado").value = "";
+}
+
+function guardarFilaManual() {
+  const nivel = document.getElementById("manualNivel").value.trim();
+  const especialidad = document.getElementById("manualEspecialidad").value.trim();
+  const semestre = document.getElementById("manualSemestre").value;
+  const asignaturaBase = document.getElementById("manualAsignatura").value.trim();
+
+  if (!nivel) {
+    alert("Ingrese el Nivel / Año.");
+    document.getElementById("manualNivel").focus();
+    return;
+  }
+  if (!especialidad) {
+    alert("Ingrese el Departamento / Especialidad.");
+    document.getElementById("manualEspecialidad").focus();
+    return;
+  }
+  if (!asignaturaBase) {
+    alert("Ingrese el nombre de la Asignatura.");
+    document.getElementById("manualAsignatura").focus();
+    return;
+  }
+
+  const horarios = {
+    "Lunes": document.getElementById("manualLunes").value.trim(),
+    "Martes": document.getElementById("manualMartes").value.trim(),
+    "Miércoles": document.getElementById("manualMiercoles").value.trim(),
+    "Jueves": document.getElementById("manualJueves").value.trim(),
+    "Viernes": document.getElementById("manualViernes").value.trim(),
+    "Sábado": document.getElementById("manualSabado").value.trim()
+  };
+
+  const tieneAlgunHorario = Object.values(horarios).some(h => h !== "");
+  if (!tieneAlgunHorario) {
+    alert("Ingrese al menos un horario en algún día de la semana.");
+    document.getElementById("manualLunes").focus();
+    return;
+  }
+
+  const asigTexto = (semestre && !asignaturaBase.toLowerCase().includes(semestre.toLowerCase()))
+    ? `${asignaturaBase} (${semestre})`
+    : asignaturaBase;
+
+  const nuevaEntrada = {
+    nivel,
+    da: especialidad,
+    especialidadMostrada: especialidad,
+    semestre,
+    asignatura: asigTexto,
+    horarios
+  };
+
+  const conflicto = verificarSuperposicion(nuevaEntrada);
+  if (conflicto) {
+    document.getElementById("detalleSuperposicion").innerHTML = conflicto;
+    document.getElementById("alertaSuperposicion").style.display = "flex";
+    return;
+  }
+
+  asignaturasSeleccionadas.push(nuevaEntrada);
+  limpiarCamposManual();
+  document.getElementById("panelAgregarManual").classList.remove("abierto");
+  renderizarTabla();
+}
+
 function cerrarAlertaSuperposicion() {
   document.getElementById("alertaSuperposicion").style.display = "none";
 }
@@ -1302,8 +1551,9 @@ function limpiarPlanilla() {
 function formatearCeldaDia(textoDia) {
   if (!textoDia) return "";
   return textoDia
-    .split(" / ")
-    .map(b => `<span class="celda-hora">${escapeHtml(b)}</span>`)
+    .split(/\s*\/\s*/)
+    .filter(b => b.trim() !== "")
+    .map(b => `<span class="celda-hora">${escapeHtml(b.trim())}</span>`)
     .join("");
 }
 
