@@ -81,7 +81,7 @@ body{
   flex-direction: column;
   gap: 5px;
   flex: 1;
-  min-width: 210px;
+  min-width: 200px;
 }
 
 .filtro-item label{
@@ -90,6 +90,17 @@ body{
   color: #073b56;
   text-transform: uppercase;
   letter-spacing: 0.3px;
+}
+
+.tag-opcional{
+  font-size: 10px;
+  font-weight: 700;
+  color: #007faa;
+  background: #dff3fc;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-left: 4px;
+  text-transform: none;
 }
 
 select, input[type="text"]{
@@ -249,6 +260,26 @@ table.tabla-horarios tbody tr:nth-child(even){
   display: inline-block;
 }
 
+.badge-comparte{
+  display: inline-block;
+  margin-top: 4px;
+  background: #e6f4ea;
+  color: #137333;
+  border: 1px solid #b7dfbe;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.badge-especifica{
+  display: inline-block;
+  margin-top: 4px;
+  color: #5f7a8a;
+  font-size: 11px;
+  font-weight: 600;
+}
+
 .celda-hora{
   font-weight: 700;
   color: #005b84;
@@ -357,19 +388,22 @@ table.tabla-horarios tbody tr:nth-child(even){
   display: none;
 }
 
+/* CONFIGURACIÓN DE PÁGINA HORIZONTAL */
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
 /* ESTILOS DE IMPRESIÓN: HOJA HORIZONTAL DIVIDIDA EN 2 COPIAS IDÉNTICAS LADO A LADO */
 @media print {
-  @page {
-    size: A4 landscape;
-    margin: 0;
-  }
   html, body{
-    width: 100% !important;
-    height: 100% !important;
+    width: 297mm !important;
+    height: 210mm !important;
     margin: 0 !important;
     padding: 6mm 7mm !important;
     background: #ffffff !important;
     color: #000000 !important;
+    overflow: hidden !important;
   }
   .wrap{
     display: none !important;
@@ -472,13 +506,12 @@ table.tabla-horarios tbody tr:nth-child(even){
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-  /* Proporciones de columnas para que entren cómodamente en media hoja */
   table.tabla-print th:nth-child(1),
   table.tabla-print td:nth-child(1){ width: 9%; }   /* Nivel */
   table.tabla-print th:nth-child(2),
   table.tabla-print td:nth-child(2){ width: 12%; }  /* D.A. */
   table.tabla-print th:nth-child(3),
-  table.tabla-print td:nth-child(3){ width: 22%; text-align: left; } /* Asignatura */
+  table.tabla-print td:nth-child(3){ width: 22%; text-align: left; } /* Asignatura + Comparte */
   table.tabla-print th:nth-child(4),
   table.tabla-print td:nth-child(4),
   table.tabla-print th:nth-child(5),
@@ -492,6 +525,14 @@ table.tabla-horarios tbody tr:nth-child(even){
   table.tabla-print th:nth-child(9),
   table.tabla-print td:nth-child(9){ width: 7%; }   /* Sáb */
 
+  .print-comparte-nota{
+    display: block;
+    font-size: 7px;
+    font-weight: 700;
+    margin-top: 2px;
+    border-top: 0.5px solid #666666;
+    padding-top: 1px;
+  }
   .print-bloque-hora{
     display: block;
     font-weight: 700;
@@ -575,10 +616,17 @@ table.tabla-horarios tbody tr:nth-child(even){
           </select>
         </div>
 
-        <div class="filtro-item" style="flex: 1.4;">
+        <div class="filtro-item" style="flex: 1.3;">
           <label for="selectorAsignatura">5. Asignatura / Unidad Curricular:</label>
           <select id="selectorAsignatura" disabled onchange="habilitarBotonAgregar()">
             <option value="">Primero elija departamento</option>
+          </select>
+        </div>
+
+        <div class="filtro-item">
+          <label for="selectorComparte">6. Comparte Grupo <span class="tag-opcional">(Opcional)</span>:</label>
+          <select id="selectorComparte" disabled>
+            <option value="">Específica (No comparte)</option>
           </select>
         </div>
       </div>
@@ -613,7 +661,7 @@ table.tabla-horarios tbody tr:nth-child(even){
         <tr>
           <th>Nivel / Año</th>
           <th>D.A. / Especialidad</th>
-          <th>Asignatura</th>
+          <th>Asignatura / Modalidad</th>
           <th>Lunes</th>
           <th>Martes</th>
           <th>Miércoles</th>
@@ -651,6 +699,7 @@ table.tabla-horarios tbody tr:nth-child(even){
 
 <script>
 let datosNivelActual = [];
+let especialidadesNivelActual = [];
 let asignaturasSeleccionadas = [];
 
 const DIAS_SEMANA = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
@@ -895,6 +944,7 @@ async function cargarJsonPorNivel() {
   const archivoJson = document.getElementById("selectorNivel").value;
   const selDA = document.getElementById("selectorDA");
   const selAsig = document.getElementById("selectorAsignatura");
+  const selComparte = document.getElementById("selectorComparte");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
   const estado = document.getElementById("estadoJson");
 
@@ -902,8 +952,11 @@ async function cargarJsonPorNivel() {
   selDA.disabled = true;
   selAsig.innerHTML = '<option value="">Primero elija departamento</option>';
   selAsig.disabled = true;
+  selComparte.innerHTML = '<option value="">Específica (No comparte)</option>';
+  selComparte.disabled = true;
   btnAgregar.disabled = true;
   datosNivelActual = [];
+  especialidadesNivelActual = [];
 
   if (!archivoJson) {
     estado.textContent = "Esperando selección de nivel...";
@@ -933,7 +986,9 @@ async function cargarJsonPorNivel() {
       return;
     }
 
-    Array.from(departamentos).sort((a, b) => a.localeCompare(b, "es")).forEach(da => {
+    especialidadesNivelActual = Array.from(departamentos).sort((a, b) => a.localeCompare(b, "es"));
+
+    especialidadesNivelActual.forEach(da => {
       const opt = document.createElement("option");
       opt.value = da;
       opt.textContent = da;
@@ -941,7 +996,7 @@ async function cargarJsonPorNivel() {
     });
 
     selDA.disabled = false;
-    estado.textContent = `Archivo ${archivoJson} cargado (${departamentos.size} especialidades / ${datosNivelActual.length} asignaturas)`;
+    estado.textContent = `Archivo ${archivoJson} cargado (${especialidadesNivelActual.length} especialidades / ${datosNivelActual.length} asignaturas)`;
 
   } catch (error) {
     console.error("Error cargando JSON:", error);
@@ -952,13 +1007,27 @@ async function cargarJsonPorNivel() {
 function poblarAsignaturasPorDA() {
   const daSeleccionado = document.getElementById("selectorDA").value;
   const selAsig = document.getElementById("selectorAsignatura");
+  const selComparte = document.getElementById("selectorComparte");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
 
   selAsig.innerHTML = '<option value="">Seleccione Asignatura</option>';
   selAsig.disabled = true;
+  selComparte.innerHTML = '<option value="">Específica (No comparte)</option>';
+  selComparte.disabled = true;
   btnAgregar.disabled = true;
 
   if (!daSeleccionado) return;
+
+  // Poblar selector opcional "Comparte Grupo" con las demás especialidades del nivel
+  especialidadesNivelActual.forEach(esp => {
+    if (esp !== daSeleccionado) {
+      const optComp = document.createElement("option");
+      optComp.value = esp;
+      optComp.textContent = `Comparte con: ${esp}`;
+      selComparte.appendChild(optComp);
+    }
+  });
+  selComparte.disabled = false;
 
   const filtradas = datosNivelActual
     .map((item, idx) => ({ item, idx }))
@@ -1062,6 +1131,8 @@ function agregarAsignaturaAPlanilla() {
   const idx = document.getElementById("selectorAsignatura").value;
   if (idx === "") return;
 
+  const comparteCon = document.getElementById("selectorComparte").value.trim();
+
   const itemRaw = datosNivelActual[idx];
   const nivelTexto = selNivel.options[selNivel.selectedIndex].text;
   const daTexto = obtenerDA(itemRaw);
@@ -1084,6 +1155,7 @@ function agregarAsignaturaAPlanilla() {
     da: daTexto,
     semestre: semTexto,
     asignatura: asigTexto,
+    comparteCon: comparteCon,
     horarios
   };
 
@@ -1095,6 +1167,8 @@ function agregarAsignaturaAPlanilla() {
   }
 
   asignaturasSeleccionadas.push(nuevaEntrada);
+  // Restablecer opción de compartir a "Específica" para la próxima carga
+  document.getElementById("selectorComparte").value = "";
   renderizarTabla();
 }
 
@@ -1140,11 +1214,18 @@ function renderizarTabla() {
 
   let html = "";
   asignaturasSeleccionadas.forEach((fila, i) => {
+    const etiquetaModalidad = fila.comparteCon
+      ? `<span class="badge-comparte">Comparte con: ${escapeHtml(fila.comparteCon)}</span>`
+      : `<span class="badge-especifica">Específica</span>`;
+
     html += `
       <tr>
         <td><span class="badge-nivel">${escapeHtml(fila.nivel)}</span></td>
         <td>${escapeHtml(fila.da)}</td>
-        <td style="text-align:left; font-weight:700;">${escapeHtml(fila.asignatura)}</td>
+        <td style="text-align:left; font-weight:700;">
+          <div>${escapeHtml(fila.asignatura)}</div>
+          ${etiquetaModalidad}
+        </td>
         <td>${formatearCeldaDia(fila.horarios["Lunes"])}</td>
         <td>${formatearCeldaDia(fila.horarios["Martes"])}</td>
         <td>${formatearCeldaDia(fila.horarios["Miércoles"])}</td>
@@ -1174,11 +1255,18 @@ function formatearCeldaPrint(textoDia) {
 function construirCopiaImpresion(etiquetaCopia, nombre, cedula, fecha, tituloFirma, subtituloFirma) {
   let filasHtml = "";
   asignaturasSeleccionadas.forEach(fila => {
+    const notaComparte = fila.comparteCon
+      ? `<span class="print-comparte-nota">Comparte con: ${escapeHtml(fila.comparteCon)}</span>`
+      : "";
+
     filasHtml += `
       <tr>
         <td style="font-weight:700;">${escapeHtml(fila.nivel)}</td>
         <td>${escapeHtml(fila.da)}</td>
-        <td style="font-weight:700;">${escapeHtml(fila.asignatura)}</td>
+        <td style="font-weight:700;">
+          ${escapeHtml(fila.asignatura)}
+          ${notaComparte}
+        </td>
         <td>${formatearCeldaPrint(fila.horarios["Lunes"])}</td>
         <td>${formatearCeldaPrint(fila.horarios["Martes"])}</td>
         <td>${formatearCeldaPrint(fila.horarios["Miércoles"])}</td>
