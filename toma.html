@@ -215,20 +215,10 @@ select:focus, input[type="text"]:focus{
   display: flex;
   gap: 10px;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   flex-wrap: wrap;
   padding-top: 12px;
   border-top: 1px solid #e0f2fc;
-}
-
-.estado-json{
-  font-size: 12px;
-  font-weight: 700;
-  color: #005b84;
-  background: #e1f3fc;
-  padding: 6px 12px;
-  border-radius: 8px;
-  border: 1px solid #bce2f3;
 }
 
 .btn{
@@ -718,7 +708,6 @@ table.tabla-horarios tbody tr:nth-child(even){
       </div>
 
       <div class="acciones-fila">
-        <span id="estadoJson" class="estado-json">Esperando selección de nivel...</span>
         <button type="button" id="btnAgregarAsignatura" class="btn btn-green" disabled onclick="agregarAsignaturaAPlanilla()">
           ➕ Agregar a la Planilla
         </button>
@@ -1175,7 +1164,6 @@ async function cargarJsonPorNivel() {
   const btnComparte = document.getElementById("btnComparteTrigger");
   const dropdownComparte = document.getElementById("dropdownComparte");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
-  const estado = document.getElementById("estadoJson");
 
   selDA.innerHTML = '<option value="">Seleccione Especialidad</option>';
   selDA.disabled = true;
@@ -1190,11 +1178,8 @@ async function cargarJsonPorNivel() {
   especialidadesNivelActual = [];
 
   if (!archivoJson) {
-    estado.textContent = "Esperando selección de nivel...";
     return;
   }
-
-  estado.textContent = `Cargando ${archivoJson}...`;
 
   try {
     const respuesta = await fetch(`${archivoJson}?v=${Date.now()}`);
@@ -1213,7 +1198,6 @@ async function cargarJsonPorNivel() {
     });
 
     if (departamentos.size === 0) {
-      estado.textContent = `El archivo ${archivoJson} no contiene registros válidos.`;
       return;
     }
 
@@ -1227,11 +1211,9 @@ async function cargarJsonPorNivel() {
     });
 
     selDA.disabled = false;
-    estado.textContent = `Archivo ${archivoJson} cargado (${especialidadesNivelActual.length} especialidades / ${datosNivelActual.length} asignaturas)`;
-
   } catch (error) {
     console.error("Error cargando JSON:", error);
-    estado.textContent = `No se pudo cargar "${archivoJson}". Verifique que exista en la misma carpeta.`;
+    alert(`No se pudo cargar "${archivoJson}". Verifique que exista en la misma carpeta.`);
   }
 }
 
