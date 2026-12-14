@@ -10,26 +10,25 @@
 
 body{
   margin:0;
-  font-family:'Segoe UI', Arial, sans-serif;
-  background:#e8eff5;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#c9e6ff 0%,#9ed0ff 100%);
   padding:14px;
-  color:#111111;
+  color:#003b57;
   min-height:100vh;
 }
 
 .wrap{
   max-width:1400px;
   margin:0 auto;
-  background:#ffffff;
-  border-radius:14px;
-  box-shadow:0 2px 10px rgba(0,0,0,.1);
+  background:#fff;
+  border-radius:18px;
+  box-shadow:0 0 12px rgba(0,0,0,.12);
   overflow:hidden;
-  border:1px solid #cccccc;
 }
 
 .top{
   padding:18px 22px;
-  border-bottom:2px solid #222222;
+  border-bottom:3px solid #0099cc;
 }
 
 .encabezado{
@@ -44,13 +43,13 @@ body{
 .title{
   font-size:22px;
   font-weight:800;
-  color:#111111;
+  color:#073b56;
 }
 
 .filtros-panel{
-  background: #f7f9fb;
-  border: 1px solid #cbd5e1;
-  border-radius: 12px;
+  background: #f4fbff;
+  border: 1px solid #d4eefc;
+  border-radius: 14px;
   padding: 16px;
   display: flex;
   flex-direction: column;
@@ -75,7 +74,7 @@ body{
 .filtro-item label{
   font-size: 12px;
   font-weight: 700;
-  color: #111111;
+  color: #073b56;
   text-transform: uppercase;
   letter-spacing: 0.3px;
 }
@@ -83,47 +82,57 @@ body{
 select, input[type="text"]{
   padding:9px 12px;
   border-radius:8px;
-  border:1.5px solid #64748b;
-  font-size:14px;
+  border:1px solid #9ed8ef;
+  font-size:13px;
   background: #ffffff;
-  color: #111111;
+  color: #003b57;
   user-select: text;
   width: 100%;
   font-weight: 600;
 }
 
 select:disabled{
-  background: #e2e8f0;
-  color: #64748b;
+  background: #eaf3f8;
+  color: #7a99ab;
   cursor: not-allowed;
-  border-color: #cbd5e1;
+  border-color: #cde6f5;
 }
 
 select:focus, input[type="text"]:focus{
   outline: none;
-  border-color: #000000;
-  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.15);
+  border-color: #0099cc;
+  box-shadow: 0 0 0 3px rgba(0, 153, 204, 0.15);
 }
 
 .acciones-fila{
   display: flex;
   gap: 10px;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: space-between;
   flex-wrap: wrap;
   padding-top: 12px;
-  border-top: 1px solid #cbd5e1;
+  border-top: 1px solid #e0f2fc;
+}
+
+.estado-json{
+  font-size: 12px;
+  font-weight: 700;
+  color: #005b84;
+  background: #e1f3fc;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #bce2f3;
 }
 
 .btn{
-  border:2px solid #111111;
-  background:#111111;
-  color:#ffffff;
-  padding:9px 18px;
-  border-radius:8px;
+  border:2px solid transparent;
+  background:#0099cc;
+  color:white;
+  padding:8px 18px;
+  border-radius:99px;
   cursor:pointer;
   font-weight:700;
-  font-size: 13.5px;
+  font-size: 13px;
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -131,24 +140,24 @@ select:focus, input[type="text"]:focus{
   transition: all 0.2s ease;
 }
 
-.btn:hover:not(:disabled){background:#333333; border-color:#333333;}
-.btn:disabled{opacity: 0.45; cursor: not-allowed;}
-.btn-navy{background:#1e293b; border-color:#1e293b;}
-.btn-navy:hover:not(:disabled){background:#0f172a;}
-.btn-green{background:#0f5132; border-color:#0f5132;}
-.btn-green:hover:not(:disabled){background:#0a3622;}
-.btn-red{background:#842029; border-color:#842029;}
-.btn-red:hover:not(:disabled){background:#58151c;}
+.btn:hover:not(:disabled){background:#007faa}
+.btn:disabled{opacity: 0.5; cursor: not-allowed;}
+.btn-navy{background:#0d3b5c}
+.btn-navy:hover:not(:disabled){background:#07263d}
+.btn-green{background:#00a86b}
+.btn-green:hover:not(:disabled){background:#008e5b}
+.btn-red{background:#d9534f}
+.btn-red:hover:not(:disabled){background:#c9302c}
 
 .btn-outline-blue{
   background: #ffffff;
-  color: #111111;
-  border: 2px solid #111111;
+  color: #0d3b5c;
+  border: 2px solid #0d3b5c;
 }
-.btn-outline-blue:hover{background: #f1f5f9;}
+.btn-outline-blue:hover{background: #eef7ff;}
 
 .seccion-tabla{
-  padding:20px 22px;
+  padding:18px 22px;
   overflow-x:auto;
 }
 
@@ -163,130 +172,131 @@ select:focus, input[type="text"]:focus{
 
 .subtitulo{
   font-size:17px;
-  color:#000000;
-  border-left:5px solid #000000;
+  color:#005b84;
+  border-left:5px solid #1aa7d6;
   padding-left:10px;
-  font-weight:800;
+  font-weight:700;
   text-transform:uppercase;
   margin: 0;
 }
 
 .cabecera-docente-impresion{
-  background: #ffffff;
-  border: 1.5px solid #000000;
-  border-radius: 6px;
+  background: #f4fbff;
+  border: 1px solid #bce2f3;
+  border-radius: 10px;
   padding: 12px 16px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 14px;
   font-size: 14px;
-  color: #000000;
+  color: #003b57;
 }
 
 table.tabla-horarios{
   width:100%;
   border-collapse:collapse;
+  border-radius:10px;
+  overflow:hidden;
   background:#ffffff;
-  color:#000000;
 }
 
 table.tabla-horarios th, 
 table.tabla-horarios td{
-  border:1.5px solid #000000;
-  padding:10px 8px;
+  border:1px solid #1aa7d6;
+  padding:9px 8px;
   text-align:center;
   vertical-align:middle;
-  font-size:13px;
-  color:#000000;
+  font-size:12.5px;
 }
 
 table.tabla-horarios thead{
-  background:#e5e7eb;
+  background:#bfe8fb;
 }
 
 table.tabla-horarios th{
-  color:#000000;
-  font-weight:800;
+  color:#003f5c;
+  font-weight:700;
   text-transform:uppercase;
-  letter-spacing:0.3px;
 }
 
 table.tabla-horarios tbody tr:nth-child(even){
-  background: #f9fafb;
+  background: #f9fdff;
 }
 
-.badge-grado{
-  border: 1px solid #000000;
-  background: #ffffff;
-  color: #000000;
+.badge-nivel{
+  background: #0d3b5c;
+  color: #ffffff;
   padding: 3px 8px;
-  border-radius: 4px;
-  font-size: 12px;
+  border-radius: 6px;
+  font-size: 11px;
   font-weight: 700;
   display: inline-block;
 }
 
 .celda-hora{
   font-weight: 700;
-  color: #000000;
-  font-size: 12.5px;
-  display: block;
+  color: #005b84;
+  background: #eef8fd;
+  border-radius: 6px;
+  padding: 4px 6px;
+  display: inline-block;
+  font-size: 11.5px;
   margin: 2px 0;
 }
 
 .btn-mini{
   font-size: 11px;
   padding: 4px 8px;
-  border-radius: 4px;
-  border: 1px solid #000000;
+  border-radius: 6px;
+  border: none;
   cursor: pointer;
-  color: #ffffff;
-  background: #842029;
+  color: white;
   font-weight: 700;
 }
 
 .mensaje-vacio{
   text-align:center;
   padding:30px;
-  color:#333333;
+  color:#4f6d7e;
   font-weight:600;
   font-size:14px;
-  background: #f9fafb;
-  border: 1.5px dashed #666666;
-  border-radius: 8px;
+  background: #f8fbff;
+  border: 1px dashed #9ed8ef;
+  border-radius: 12px;
 }
 
 .firma-container{
-  margin-top: 55px;
+  margin-top: 45px;
   padding: 10px 20px 20px 20px;
   display: flex;
   justify-content: flex-end;
 }
 
 .firma-box{
-  width: 300px;
+  width: 290px;
   text-align: center;
-  padding-top: 8px;
-  border-top: 1.5px solid #000000;
+  padding-top: 10px;
+  border-top: 2px solid #073b56;
   font-weight: 700;
-  font-size: 13.5px;
-  color: #000000;
+  font-size: 13px;
+  color: #073b56;
 }
 
 .firma-aclaracion{
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
-  color: #111111;
+  color: #4f6d7e;
   margin-top: 4px;
 }
 
 .alerta-overlay{
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.65);
+  background: rgba(7, 59, 86, 0.6);
+  backdrop-filter: blur(4px);
   display: none;
   align-items: center;
   justify-content: center;
@@ -296,11 +306,10 @@ table.tabla-horarios tbody tr:nth-child(even){
 
 .alerta-card{
   background: #ffffff;
-  border: 2px solid #000000;
-  border-top: 8px solid #842029;
+  border-top: 6px solid #d9534f;
   padding: 28px 24px;
-  border-radius: 12px;
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.3);
+  border-radius: 18px;
+  box-shadow: 0 14px 32px rgba(7, 59, 86, 0.28);
   width: 100%;
   max-width: 460px;
   text-align: center;
@@ -313,23 +322,24 @@ table.tabla-horarios tbody tr:nth-child(even){
 
 .alerta-card h2{
   margin: 0 0 10px 0;
-  color: #842029;
+  color: #c9302c;
   font-size: 20px;
   font-weight: 800;
 }
 
 .alerta-detalle{
-  background: #f8f9fa;
-  border: 1px solid #000000;
-  color: #000000;
+  background: #fdf2f2;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
   padding: 12px;
-  border-radius: 8px;
-  font-size: 13.5px;
+  border-radius: 10px;
+  font-size: 13px;
   text-align: left;
   margin-bottom: 18px;
   line-height: 1.5;
 }
 
+/* ESTILOS DE IMPRESIÓN EN BLANCO Y NEGRO LEGIBLE Y ACCESIBLE */
 @media print {
   @page {
     margin: 12mm;
@@ -341,7 +351,6 @@ table.tabla-horarios tbody tr:nth-child(even){
   }
   .wrap{
     box-shadow: none !important;
-    border: none !important;
     border-radius: 0 !important;
     max-width: 100% !important;
   }
@@ -351,9 +360,14 @@ table.tabla-horarios tbody tr:nth-child(even){
   .seccion-tabla{
     padding: 0 !important;
   }
+  .subtitulo{
+    color: #000000 !important;
+    border-left: 5px solid #000000 !important;
+  }
   .cabecera-docente-impresion{
     border: 1.5px solid #000000 !important;
     background: #ffffff !important;
+    color: #000000 !important;
   }
   table.tabla-horarios th{
     background: #e5e7eb !important;
@@ -361,17 +375,35 @@ table.tabla-horarios tbody tr:nth-child(even){
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-  table.tabla-horarios tbody tr:nth-child(even){
-    background: #ffffff !important;
-  }
   table.tabla-horarios th, 
   table.tabla-horarios td{
     border: 1.5px solid #000000 !important;
     color: #000000 !important;
   }
+  table.tabla-horarios tbody tr:nth-child(even){
+    background: #ffffff !important;
+  }
+  .badge-nivel{
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #000000 !important;
+  }
+  .celda-hora{
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 2px 0 !important;
+    font-size: 12px !important;
+  }
   .firma-container{
-    margin-top: 75px;
+    margin-top: 70px;
     page-break-inside: avoid;
+  }
+  .firma-box{
+    border-top: 1.5px solid #000000 !important;
+    color: #000000 !important;
+  }
+  .firma-aclaracion{
+    color: #000000 !important;
   }
 }
 
@@ -390,7 +422,7 @@ table.tabla-horarios tbody tr:nth-child(even){
       <div class="title">Organigrama y Selección Horaria Docente</div>
       <div style="display:flex; gap:8px;">
         <button type="button" class="btn btn-outline-blue" onclick="limpiarPlanilla()">Limpiar Planilla</button>
-        <button type="button" class="btn btn-navy" onclick="imprimirOrganigrama()">Imprimir Planilla</button>
+        <button type="button" class="btn btn-navy" onclick="imprimirOrganigrama()">🖨️ Imprimir Planilla</button>
       </div>
     </div>
 
@@ -398,22 +430,23 @@ table.tabla-horarios tbody tr:nth-child(even){
       <div class="filtros-fila">
         <div class="filtro-item" style="flex: 1.4;">
           <label for="nombreDocente">1. Nombre Completo del Docente:</label>
-          <input type="text" id="nombreDocente" placeholder="Ingrese apellido y nombre del docente" oninput="actualizarCabeceraDocente()">
+          <input type="text" id="nombreDocente" placeholder="Ingrese apellido y nombre del docente..." oninput="actualizarCabeceraDocente()">
         </div>
 
         <div class="filtro-item" style="flex: 0.9;">
           <label for="cedulaDocente">2. Cédula ID:</label>
-          <input type="text" id="cedulaDocente" placeholder="Ingrese Cédula ID" oninput="actualizarCabeceraDocente()">
+          <input type="text" id="cedulaDocente" placeholder="Ingrese Cédula ID..." oninput="actualizarCabeceraDocente()">
         </div>
 
         <div class="filtro-item">
-          <label for="selectorGrado">3. Seleccione Grado / Nivel:</label>
-          <select id="selectorGrado" onchange="filtrarPorGrado()">
-            <option value="">Seleccionar Grado</option>
-            <option value="Primero">Primero (1°)</option>
-            <option value="Segundo">Segundo (2°)</option>
-            <option value="Tercero">Tercero (3°)</option>
-            <option value="Cuarto">Cuarto (4°)</option>
+          <label for="selectorNivel">3. Nivel / Año:</label>
+          <select id="selectorNivel" onchange="cargarJsonPorNivel()">
+            <option value="">Seleccionar Nivel / Año</option>
+            <option value="primero.json">Primero (1°)</option>
+            <option value="segundo.json">Segundo (2°)</option>
+            <option value="tercero.json">Tercero (3°)</option>
+            <option value="cuarto.json">Cuarto (4°)</option>
+            <option value="nocturno.json">Nocturno</option>
           </select>
         </div>
       </div>
@@ -422,7 +455,7 @@ table.tabla-horarios tbody tr:nth-child(even){
         <div class="filtro-item">
           <label for="selectorDA">4. Departamento Académico / Especialidad:</label>
           <select id="selectorDA" disabled onchange="poblarAsignaturasPorDA()">
-            <option value="">Primero elija el grado</option>
+            <option value="">Primero elija el nivel</option>
           </select>
         </div>
 
@@ -435,8 +468,9 @@ table.tabla-horarios tbody tr:nth-child(even){
       </div>
 
       <div class="acciones-fila">
+        <span id="estadoJson" class="estado-json">Esperando selección de nivel...</span>
         <button type="button" id="btnAgregarAsignatura" class="btn btn-green" disabled onclick="agregarAsignaturaAPlanilla()">
-          Agregar a la Planilla
+          ➕ Agregar a la Planilla
         </button>
       </div>
     </div>
@@ -445,7 +479,7 @@ table.tabla-horarios tbody tr:nth-child(even){
   <div class="seccion-tabla">
     <div class="subtitulo-header">
       <div class="subtitulo">PLANILLA DE CARGA HORARIA ASIGNADA</div>
-      <span id="contadorMaterias" class="no-print" style="font-size:13px; font-weight:700; color:#111111;">0 asignaturas seleccionadas</span>
+      <span id="contadorMaterias" class="no-print" style="font-size:13px; font-weight:700; color:#005b84;">0 asignaturas seleccionadas</span>
     </div>
 
     <div class="cabecera-docente-impresion">
@@ -461,7 +495,7 @@ table.tabla-horarios tbody tr:nth-child(even){
     <table id="tablaOrganigrama" class="tabla-horarios" style="display:none;">
       <thead>
         <tr>
-          <th>Grado / Nivel</th>
+          <th>Nivel / Año</th>
           <th>D.A. / Especialidad</th>
           <th>Asignatura</th>
           <th>Lunes</th>
@@ -496,28 +530,8 @@ table.tabla-horarios tbody tr:nth-child(even){
   </div>
 </div>
 
-<!-- FIREBASE SDK -->
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
-
 <script>
-const firebaseConfig = {
-  apiKey: "AIzaSyAUbSmA64Kj6326H8-FJqSFDyb1Zzardj8",
-  authDomain: "calendario-actividades-76382.firebaseapp.com",
-  databaseURL: "https://calendario-actividades-76382-default-rtdb.firebaseio.com",
-  projectId: "calendario-actividades-76382",
-  storageBucket: "calendario-actividades-76382.firebasestorage.app",
-  messagingSenderId: "455833092742",
-  appId: "1:455833092742:web:eafb4950d8de8409b80707",
-  measurementId: "G-YWQ92KPD0T"
-};
-
-firebase.initializeApp(firebaseConfig);
-const database = firebase.database();
-
-let datosFirebaseRaw = {};
-let todasLasClasesFirebase = [];
-let asignaturasAgrupadasActual = [];
+let datosNivelActual = [];
 let asignaturasSeleccionadas = [];
 
 const DIAS_SEMANA = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
@@ -550,158 +564,216 @@ function normalizar(str) {
     .toLowerCase();
 }
 
-function normalizarAnio(valor) {
-  if (!valor) return "";
-  const str = String(valor).toLowerCase().trim();
-  if (str.includes("1") || str.includes("prim")) return "Primero";
-  if (str.includes("2") || str.includes("seg")) return "Segundo";
-  if (str.includes("3") || str.includes("terc")) return "Tercero";
-  if (str.includes("4") || str.includes("cua")) return "Cuarto";
-  return valor;
-}
-
-database.ref("gestion_salones").on("value", function(snapshot) {
-  datosFirebaseRaw = snapshot.val() || {};
-  procesarDatosFirebase();
-
-  if (document.getElementById("selectorGrado").value !== "") {
-    filtrarPorGrado(true);
-  }
-}, function(error) {
-  console.error("Error Firebase:", error);
-});
-
-function procesarDatosFirebase() {
-  const lista = [];
-
-  Object.keys(datosFirebaseRaw).forEach(clave => {
-    const partes = clave.split("_");
-    const dia = partes[partes.length - 1];
-
-    if (DIAS_SEMANA.includes(dia)) {
-      const clasesArray = datosFirebaseRaw[clave];
-
-      if (Array.isArray(clasesArray)) {
-        clasesArray.forEach(item => {
-          if (!item) return;
-          const hIni = item.horaInicio || item.horainicio || "";
-          const hFin = item.horaFin || item.horafin || "";
-          lista.push({
-            dia: dia,
-            especialidad: (item.especialidad || "General").trim(),
-            anio: normalizarAnio(item.anio),
-            horaInicio: hIni,
-            horaFin: hFin,
-            asignatura: (item.asignatura || "").trim(),
-            docente: (item.docente || "").trim()
-          });
-        });
+function buscarCampoFlexible(obj, posiblesClaves) {
+  if (!obj || typeof obj !== "object") return "";
+  const objetivos = posiblesClaves.map(normalizar);
+  for (const key of Object.keys(obj)) {
+    if (objetivos.includes(normalizar(key))) {
+      const val = obj[key];
+      if (val !== null && val !== undefined && String(val).trim() !== "") {
+        return String(val).trim();
       }
     }
-  });
-
-  todasLasClasesFirebase = lista.filter(c => c.asignatura !== "");
+  }
+  return "";
 }
 
-function filtrarPorGrado(mantenerSeleccion = false) {
-  const gradoSel = document.getElementById("selectorGrado").value;
+function obtenerDA(item) {
+  return buscarCampoFlexible(item, [
+    "D_A", "D.A", "DA", "Departamento", "DepartamentoAcademico",
+    "Especialidad", "Orientacion", "Carrera", "Area"
+  ]) || "General";
+}
+
+function obtenerAsignatura(item) {
+  return buscarCampoFlexible(item, [
+    "Asignatura", "UnidadCurricular_Asignatura", "UnidadCurricularAsignatura",
+    "UnidadCurricular", "UC", "Materia", "Nombre", "Curso"
+  ]);
+}
+
+function obtenerSemestre(item) {
+  return buscarCampoFlexible(item, ["Semestre", "Periodo", "Regimen", "Cuatrimestre"]);
+}
+
+function obtenerGrupo(item) {
+  return buscarCampoFlexible(item, ["Grupo", "Division", "Turno"]);
+}
+
+function limpiarTextoSalon(texto) {
+  if (!texto) return "";
+  // Elimina menciones de salón/aula entre paréntesis o al final si vinieran pegadas en el JSON
+  return String(texto)
+    .replace(/\(\s*(?:sal[oó]n|aula|lab\.?|mediateca)[^)]*\)/gi, "")
+    .replace(/[-–—]\s*(?:sal[oó]n|aula|lab\.?|mediateca).*$/gi, "")
+    .trim();
+}
+
+function obtenerHorarioDia(item, diaBuscado) {
+  const objetivo = normalizar(diaBuscado);
+
+  for (const key of Object.keys(item)) {
+    if (normalizar(key) === objetivo && item[key] !== null && item[key] !== undefined) {
+      const val = limpiarTextoSalon(item[key]);
+      if (val && val !== "-" && val.toLowerCase() !== "null") return val;
+    }
+  }
+
+  const subHorarios = item.Horarios || item.horarios || item.dias || item.Dias;
+  if (subHorarios && typeof subHorarios === "object") {
+    for (const key of Object.keys(subHorarios)) {
+      if (normalizar(key) === objetivo && subHorarios[key] !== null && subHorarios[key] !== undefined) {
+        const val = limpiarTextoSalon(subHorarios[key]);
+        if (val && val !== "-" && val.toLowerCase() !== "null") return val;
+      }
+    }
+  }
+
+  return "";
+}
+
+function aplanarEstructuraJson(json) {
+  if (Array.isArray(json)) return json;
+
+  if (json && typeof json === "object") {
+    const resultado = [];
+    const claves = Object.keys(json);
+
+    if (claves.length === 1 && Array.isArray(json[claves[0]])) {
+      return json[claves[0]];
+    }
+
+    for (const [claveGrupo, valor] of Object.entries(json)) {
+      if (Array.isArray(valor)) {
+        valor.forEach(registro => {
+          if (registro && typeof registro === "object") {
+            const copia = { ...registro };
+            if (!obtenerDA(copia) || obtenerDA(copia) === "General") {
+              copia.D_A = claveGrupo;
+            }
+            resultado.push(copia);
+          }
+        });
+      } else if (valor && typeof valor === "object") {
+        for (const [subClave, subValor] of Object.entries(valor)) {
+          if (Array.isArray(subValor)) {
+            subValor.forEach(registro => {
+              if (registro && typeof registro === "object") {
+                const copia = { ...registro };
+                if (!obtenerDA(copia) || obtenerDA(copia) === "General") copia.D_A = claveGrupo;
+                if (!obtenerSemestre(copia)) copia.Semestre = subClave;
+                resultado.push(copia);
+              }
+            });
+          } else if (subValor && typeof subValor === "object") {
+            const copia = { ...subValor };
+            if (!obtenerDA(copia) || obtenerDA(copia) === "General") copia.D_A = claveGrupo;
+            if (!obtenerAsignatura(copia)) copia.Asignatura = subClave;
+            resultado.push(copia);
+          }
+        }
+      }
+    }
+    if (resultado.length > 0) return resultado;
+  }
+
+  return [];
+}
+
+async function cargarJsonPorNivel() {
+  const archivoJson = document.getElementById("selectorNivel").value;
   const selDA = document.getElementById("selectorDA");
   const selAsig = document.getElementById("selectorAsignatura");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
+  const estado = document.getElementById("estadoJson");
 
-  const daPrevio = mantenerSeleccion ? selDA.value : "";
-
-  selDA.innerHTML = '<option value="">Seleccionar Departamento</option>';
+  selDA.innerHTML = '<option value="">Seleccione Departamento</option>';
   selDA.disabled = true;
   selAsig.innerHTML = '<option value="">Primero elija departamento</option>';
   selAsig.disabled = true;
   btnAgregar.disabled = true;
-  asignaturasAgrupadasActual = [];
+  datosNivelActual = [];
 
-  if (!gradoSel) {
+  if (!archivoJson) {
+    estado.textContent = "Esperando selección de nivel...";
     return;
   }
 
-  const clasesDelGrado = todasLasClasesFirebase.filter(c => c.anio === gradoSel);
-  const departamentos = new Set();
+  estado.textContent = `Cargando ${archivoJson}...`;
 
-  clasesDelGrado.forEach(c => {
-    if (c.especialidad) departamentos.add(c.especialidad);
-  });
+  try {
+    const respuesta = await fetch(`${archivoJson}?v=${Date.now()}`);
+    if (!respuesta.ok) {
+      throw new Error(`HTTP ${respuesta.status}`);
+    }
+    const json = await respuesta.json();
+    const listaPlana = aplanarEstructuraJson(json);
 
-  if (departamentos.size === 0) {
-    selDA.innerHTML = '<option value="">Sin departamentos registrados en este grado</option>';
-    return;
-  }
+    datosNivelActual = listaPlana.filter(item => obtenerAsignatura(item) !== "");
 
-  Array.from(departamentos).sort((a, b) => a.localeCompare(b, "es")).forEach(da => {
-    const opt = document.createElement("option");
-    opt.value = da;
-    opt.textContent = da;
-    selDA.appendChild(opt);
-  });
+    const departamentos = new Set();
+    datosNivelActual.forEach(item => {
+      const da = obtenerDA(item);
+      if (da) departamentos.add(da);
+    });
 
-  selDA.disabled = false;
+    if (departamentos.size === 0) {
+      estado.textContent = `El archivo ${archivoJson} no contiene registros válidos.`;
+      return;
+    }
 
-  if (mantenerSeleccion && daPrevio && departamentos.has(daPrevio)) {
-    selDA.value = daPrevio;
-    poblarAsignaturasPorDA();
+    Array.from(departamentos).sort((a, b) => a.localeCompare(b, "es")).forEach(da => {
+      const opt = document.createElement("option");
+      opt.value = da;
+      opt.textContent = da;
+      selDA.appendChild(opt);
+    });
+
+    selDA.disabled = false;
+    estado.textContent = `Archivo ${archivoJson} cargado (${departamentos.size} especialidades / ${datosNivelActual.length} asignaturas)`;
+
+  } catch (error) {
+    console.error("Error cargando JSON:", error);
+    estado.textContent = `No se pudo cargar "${archivoJson}". Verifique que exista en la misma carpeta.`;
   }
 }
 
 function poblarAsignaturasPorDA() {
-  const gradoSel = document.getElementById("selectorGrado").value;
-  const daSel = document.getElementById("selectorDA").value;
+  const daSeleccionado = document.getElementById("selectorDA").value;
   const selAsig = document.getElementById("selectorAsignatura");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
 
-  selAsig.innerHTML = '<option value="">Seleccionar Asignatura</option>';
+  selAsig.innerHTML = '<option value="">Seleccione Asignatura</option>';
   selAsig.disabled = true;
   btnAgregar.disabled = true;
-  asignaturasAgrupadasActual = [];
 
-  if (!gradoSel || !daSel) return;
+  if (!daSeleccionado) return;
 
-  const bloques = todasLasClasesFirebase.filter(c => c.anio === gradoSel && c.especialidad === daSel);
-  const mapaAsignaturas = new Map();
+  const filtradas = datosNivelActual
+    .map((item, idx) => ({ item, idx }))
+    .filter(({ item }) => obtenerDA(item) === daSeleccionado);
 
-  bloques.forEach(b => {
-    const clave = normalizar(b.asignatura);
-    if (!mapaAsignaturas.has(clave)) {
-      mapaAsignaturas.set(clave, {
-        asignatura: b.asignatura,
-        especialidad: b.especialidad,
-        anio: b.anio,
-        horarios: {
-          Lunes: [],
-          Martes: [],
-          Miércoles: [],
-          Jueves: [],
-          Viernes: [],
-          Sábado: []
-        }
-      });
-    }
-
-    const registro = mapaAsignaturas.get(clave);
-    const textoBloque = `${b.horaInicio} a ${b.horaFin}`;
-    if (!registro.horarios[b.dia].includes(textoBloque)) {
-      registro.horarios[b.dia].push(textoBloque);
-    }
+  filtradas.sort((a, b) => {
+    const semA = obtenerSemestre(a.item);
+    const semB = obtenerSemestre(b.item);
+    if (semA !== semB) return semA.localeCompare(semB, "es");
+    return obtenerAsignatura(a.item).localeCompare(obtenerAsignatura(b.item), "es");
   });
 
-  asignaturasAgrupadasActual = Array.from(mapaAsignaturas.values()).sort((a, b) =>
-    a.asignatura.localeCompare(b.asignatura, "es")
-  );
+  filtradas.forEach(({ item, idx }) => {
+    const nombreAsig = obtenerAsignatura(item);
+    const sem = obtenerSemestre(item);
+    const grupo = obtenerGrupo(item);
 
-  asignaturasAgrupadasActual.forEach((asigObj, idx) => {
-    DIAS_SEMANA.forEach(dia => {
-      asigObj.horarios[dia].sort();
-    });
+    let extras = [];
+    if (sem && !nombreAsig.toLowerCase().includes(sem.toLowerCase())) extras.push(sem);
+    if (grupo && !nombreAsig.toLowerCase().includes(grupo.toLowerCase())) extras.push(grupo);
+
+    const etiqueta = extras.length > 0 ? `${nombreAsig} [${extras.join(" - ")}]` : nombreAsig;
 
     const opt = document.createElement("option");
     opt.value = idx;
-    opt.textContent = asigObj.asignatura;
+    opt.textContent = etiqueta;
     selAsig.appendChild(opt);
   });
 
@@ -731,11 +803,15 @@ function extraerRangosMinutos(textoHorario) {
 function verificarSuperposicion(nuevaMateria) {
   for (const existente of asignaturasSeleccionadas) {
     if (
-      existente.grado === nuevaMateria.grado &&
+      existente.nivel === nuevaMateria.nivel &&
       normalizar(existente.asignatura) === normalizar(nuevaMateria.asignatura) &&
       normalizar(existente.da) === normalizar(nuevaMateria.da)
     ) {
-      return `La asignatura <strong>${escapeHtml(nuevaMateria.asignatura)}</strong> (${escapeHtml(nuevaMateria.grado)}) ya fue agregada a la planilla.`;
+      return `La asignatura <strong>${escapeHtml(nuevaMateria.asignatura)}</strong> (${escapeHtml(nuevaMateria.nivel)}) ya fue agregada a la planilla.`;
+    }
+
+    if (existente.semestre && nuevaMateria.semestre && normalizar(existente.semestre) !== normalizar(nuevaMateria.semestre)) {
+      continue;
     }
 
     for (const dia of DIAS_SEMANA) {
@@ -753,8 +829,8 @@ function verificarSuperposicion(nuevaMateria) {
             if (r1.inicio < r2.fin && r2.inicio < r1.fin) {
               return `
                 El día <strong>${dia}</strong> existe un cruce de horarios:<br><br>
-                • <strong>Ya asignada:</strong> ${escapeHtml(existente.asignatura)} (${escapeHtml(existente.grado)}) → <em>${escapeHtml(hExistente)}</em><br>
-                • <strong>Nueva selección:</strong> ${escapeHtml(nuevaMateria.asignatura)} (${escapeHtml(nuevaMateria.grado)}) → <em>${escapeHtml(hNueva)}</em>
+                • <strong>Ya asignada:</strong> ${escapeHtml(existente.asignatura)} (${escapeHtml(existente.nivel)}) → <em>${escapeHtml(hExistente)}</em><br>
+                • <strong>Nueva selección:</strong> ${escapeHtml(nuevaMateria.asignatura)} (${escapeHtml(nuevaMateria.nivel)}) → <em>${escapeHtml(hNueva)}</em>
               `;
             }
           }
@@ -762,7 +838,7 @@ function verificarSuperposicion(nuevaMateria) {
       } else if (normalizar(hExistente) === normalizar(hNueva)) {
         return `
           El día <strong>${dia}</strong> coincide el mismo bloque horario (<em>${escapeHtml(hNueva)}</em>) entre 
-          <strong>${escapeHtml(existente.asignatura)}</strong> (${escapeHtml(existente.grado)}) y <strong>${escapeHtml(nuevaMateria.asignatura)}</strong> (${escapeHtml(nuevaMateria.grado)}).
+          <strong>${escapeHtml(existente.asignatura)}</strong> (${escapeHtml(existente.nivel)}) y <strong>${escapeHtml(nuevaMateria.asignatura)}</strong> (${escapeHtml(nuevaMateria.nivel)}).
         `;
       }
     }
@@ -771,28 +847,33 @@ function verificarSuperposicion(nuevaMateria) {
 }
 
 function agregarAsignaturaAPlanilla() {
-  const selGrado = document.getElementById("selectorGrado");
+  const selNivel = document.getElementById("selectorNivel");
   const idx = document.getElementById("selectorAsignatura").value;
   if (idx === "") return;
 
-  const itemAgrupado = asignaturasAgrupadasActual[idx];
-  const gradoTexto = selGrado.options[selGrado.selectedIndex].text;
+  const itemRaw = datosNivelActual[idx];
+  const nivelTexto = selNivel.options[selNivel.selectedIndex].text;
+  const daTexto = obtenerDA(itemRaw);
+  const semTexto = obtenerSemestre(itemRaw);
+  const grupoTexto = obtenerGrupo(itemRaw);
+  const baseAsig = obtenerAsignatura(itemRaw);
 
-  const horariosTexto = {};
-  const horariosBloques = {};
+  let extras = [];
+  if (semTexto && !baseAsig.toLowerCase().includes(semTexto.toLowerCase())) extras.push(semTexto);
+  if (grupoTexto && !baseAsig.toLowerCase().includes(grupoTexto.toLowerCase())) extras.push(grupoTexto);
+  const asigTexto = extras.length > 0 ? `${baseAsig} (${extras.join(" - ")})` : baseAsig;
 
+  const horarios = {};
   DIAS_SEMANA.forEach(dia => {
-    const listaBloques = itemAgrupado.horarios[dia] || [];
-    horariosBloques[dia] = listaBloques;
-    horariosTexto[dia] = listaBloques.join(" / ");
+    horarios[dia] = obtenerHorarioDia(itemRaw, dia);
   });
 
   const nuevaEntrada = {
-    grado: gradoTexto,
-    da: itemAgrupado.especialidad,
-    asignatura: itemAgrupado.asignatura,
-    horarios: horariosTexto,
-    bloques: horariosBloques
+    nivel: nivelTexto,
+    da: daTexto,
+    semestre: semTexto,
+    asignatura: asigTexto,
+    horarios
   };
 
   const conflicto = verificarSuperposicion(nuevaEntrada);
@@ -823,11 +904,6 @@ function limpiarPlanilla() {
   }
 }
 
-function formatearCeldaDia(bloquesDia) {
-  if (!bloquesDia || bloquesDia.length === 0) return "";
-  return bloquesDia.map(b => `<div class="celda-hora">${escapeHtml(b)}</div>`).join("");
-}
-
 function renderizarTabla() {
   const tabla = document.getElementById("tablaOrganigrama");
   const tbody = document.getElementById("cuerpoTablaOrganigrama");
@@ -847,17 +923,17 @@ function renderizarTabla() {
   asignaturasSeleccionadas.forEach((fila, i) => {
     html += `
       <tr>
-        <td><span class="badge-grado">${escapeHtml(fila.grado)}</span></td>
+        <td><span class="badge-nivel">${escapeHtml(fila.nivel)}</span></td>
         <td>${escapeHtml(fila.da)}</td>
         <td style="text-align:left; font-weight:700;">${escapeHtml(fila.asignatura)}</td>
-        <td>${formatearCeldaDia(fila.bloques["Lunes"])}</td>
-        <td>${formatearCeldaDia(fila.bloques["Martes"])}</td>
-        <td>${formatearCeldaDia(fila.bloques["Miércoles"])}</td>
-        <td>${formatearCeldaDia(fila.bloques["Jueves"])}</td>
-        <td>${formatearCeldaDia(fila.bloques["Viernes"])}</td>
-        <td>${formatearCeldaDia(fila.bloques["Sábado"])}</td>
+        <td>${fila.horarios["Lunes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Lunes"])}</span>` : ""}</td>
+        <td>${fila.horarios["Martes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Martes"])}</span>` : ""}</td>
+        <td>${fila.horarios["Miércoles"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Miércoles"])}</span>` : ""}</td>
+        <td>${fila.horarios["Jueves"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Jueves"])}</span>` : ""}</td>
+        <td>${fila.horarios["Viernes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Viernes"])}</span>` : ""}</td>
+        <td>${fila.horarios["Sábado"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Sábado"])}</span>` : ""}</td>
         <td class="col-accion">
-          <button type="button" class="btn-mini" onclick="eliminarAsignatura(${i})" title="Quitar asignatura">Quitar</button>
+          <button type="button" class="btn-mini btn-red" onclick="eliminarAsignatura(${i})" title="Quitar asignatura">🗑️ Quitar</button>
         </td>
       </tr>
     `;
@@ -891,13 +967,12 @@ function imprimirOrganigrama() {
 
 function escapeHtml(text) {
   return String(text || "")
-    .replaceAll("&","&amp;")
-    .replaceAll("<","&lt;")
-    .replaceAll(">","&gt;")
-    .replaceAll('"',"&quot;");
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 }
 </script>
 
 </body>
-</html>
 </html>
