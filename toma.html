@@ -809,10 +809,6 @@ function obtenerSemestre(item) {
   return buscarCampoFlexible(item, ["Semestre", "Periodo", "Regimen", "Cuatrimestre", "Duracion"]);
 }
 
-function obtenerGrupo(item) {
-  return buscarCampoFlexible(item, ["Grupo", "Division", "Turno"]);
-}
-
 function limpiarTextoSalon(texto) {
   if (!texto) return "";
   return String(texto)
@@ -885,13 +881,11 @@ function extraerDesdeEstructuraEspecialidades(json) {
           if (!infoCelda) continue;
 
           let materia = "";
-          let detalle = "";
 
           if (typeof infoCelda === "string") {
             materia = infoCelda.trim();
           } else if (typeof infoCelda === "object") {
             materia = String(infoCelda.materia || infoCelda.asignatura || "").trim();
-            detalle = String(infoCelda.detalle || infoCelda.grupo || "").trim();
           }
 
           if (!materia || materia === "-") continue;
@@ -899,17 +893,15 @@ function extraerDesdeEstructuraEspecialidades(json) {
           const diaCanonico = DIAS_SEMANA.find(d => normalizar(d) === normalizar(diaRaw));
           if (!diaCanonico) continue;
 
-          // Identificador exacto por nombre normalizado y detalle/grupo:
-          // "Pedagogía" === "Pedagogía" -> se unifica como Anual si está en ambos semestres.
-          // "Pedagogía I" !== "Pedagogía II" -> se mantienen separadas en 1° y 2° semestre.
-          const claveUnica = `${normalizar(materia)}__${normalizar(detalle)}`;
+          // Agrupar exclusivamente por nombre normalizado de la asignatura
+          // (ignorando salón, docente o detalles extra del JSON)
+          const claveUnica = normalizar(materia);
           if (!mapaMaterias.has(claveUnica)) {
             mapaMaterias.set(claveUnica, {
               claveUnica,
               D_A: nombreEsp.trim(),
               Asignatura: materia,
               Semestre: etiquetaSemestre,
-              Grupo: detalle,
               Horarios: {
                 Lunes: [],
                 Martes: [],
@@ -937,7 +929,8 @@ function extraerDesdeEstructuraEspecialidades(json) {
       });
     });
 
-    // Si la misma materia (ej: "Pedagogía" sin I/II) aparece en 1° y 2° semestre, se fusiona como "Anual"
+    // Si la misma materia (ej: "Pedagogía" o "Psicología de la Educación" sin I/II)
+    // aparece en 1° y 2° semestre, se fusiona como "Anual"
     const mapaFusionAnual = new Map();
 
     registrosPorSemestre.forEach(reg => {
@@ -1146,13 +1139,10 @@ function poblarAsignaturasPorDA() {
   filtradas.forEach(({ item, idx }) => {
     const nombreAsig = obtenerAsignatura(item);
     const sem = obtenerSemestre(item);
-    const grupo = obtenerGrupo(item);
 
-    let extras = [];
-    if (sem && !nombreAsig.toLowerCase().includes(sem.toLowerCase())) extras.push(sem);
-    if (grupo && !nombreAsig.toLowerCase().includes(grupo.toLowerCase())) extras.push(grupo);
-
-    const etiqueta = extras.length > 0 ? `${nombreAsig} [${extras.join(" - ")}]` : nombreAsig;
+    const etiqueta = (sem && !nombreAsig.toLowerCase().includes(sem.toLowerCase()))
+      ? `${nombreAsig} [${sem}]`
+      : nombreAsig;
 
     const opt = document.createElement("option");
     opt.value = idx;
@@ -1187,12 +1177,10 @@ function sonPeriodosCompatiblesSinCruce(sem1, sem2) {
   const n1 = normalizar(sem1);
   const n2 = normalizar(sem2);
 
-  // Si alguna es Anual o no tiene semestre definido, ocupa todo el año -> se superpone con cualquier semestre
   if (!n1 || !n2 || n1.includes("anual") || n2.includes("anual")) {
     return false;
   }
 
-  // Solo son compatibles si una es explícitamente 1° semestre y la otra 2° semestre
   const esSem1_A = n1.includes("1") || n1.includes("prim");
   const esSem2_A = n1.includes("2") || n1.includes("seg");
   const esSem1_B = n2.includes("1") || n2.includes("prim");
@@ -1264,13 +1252,11 @@ function agregarAsignaturaAPlanilla() {
   const todasEspecialidades = [daBase, ...compartidas].join(" / ");
 
   const semTexto = obtenerSemestre(itemRaw);
-  const grupoTexto = obtenerGrupo(itemRaw);
   const baseAsig = obtenerAsignatura(itemRaw);
 
-  let extras = [];
-  if (semTexto && !baseAsig.toLowerCase().includes(semTexto.toLowerCase())) extras.push(semTexto);
-  if (grupoTexto && !baseAsig.toLowerCase().includes(grupoTexto.toLowerCase())) extras.push(grupoTexto);
-  const asigTexto = extras.length > 0 ? `${baseAsig} (${extras.join(" - ")})` : baseAsig;
+  const asigTexto = (semTexto && !baseAsig.toLowerCase().includes(semTexto.toLowerCase()))
+    ? `${baseAsig} (${semTexto})`
+    : baseAsig;
 
   const horarios = {};
   DIAS_SEMANA.forEach(dia => {
