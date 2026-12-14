@@ -5,14 +5,12 @@
 <title>Organigrama Horario Docente</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<style id="estiloOrientacionPrint">
-@page {
-  size: landscape;
-  margin: 0;
-}
-</style>
-
 <style>
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
 *{box-sizing:border-box; user-select:none;}
 
 body{
@@ -378,7 +376,7 @@ table.tabla-horarios tbody tr:nth-child(even){
 }
 
 .firma-container{
-  margin-top: 45px;
+  margin-top: 50px;
   padding: 10px 20px 20px 20px;
   display: flex;
   justify-content: flex-end;
@@ -448,166 +446,126 @@ table.tabla-horarios tbody tr:nth-child(even){
   line-height: 1.5;
 }
 
-/* CONTENEDOR DUPLICADO EXCLUSIVO PARA IMPRESIÓN */
-#vistaImpresionDoble{
-  display: none;
-}
-
-/* ESTILOS DE IMPRESIÓN: HOJA HORIZONTAL DIVIDIDA EN 2 COPIAS IDÉNTICAS LADO A LADO */
+/* ESTILOS DE IMPRESIÓN: UNA SOLA PLANILLA COMPLETA EN HOJA VERTICAL */
 @media print {
-  html, body{
-    width: 100% !important;
-    min-height: 100vh !important;
-    margin: 0 !important;
-    padding: 7mm 8mm !important;
+  body{
     background: #ffffff !important;
+    padding: 0 !important;
     color: #000000 !important;
+    min-height: auto !important;
   }
   .wrap{
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    max-width: 100% !important;
+  }
+  .top{
+    padding: 0 0 10px 0 !important;
+    border-bottom: 2px solid #000000 !important;
+  }
+  .encabezado{
+    margin-bottom: 0 !important;
+  }
+  .logo-cerp{
+    height: 46px !important;
+  }
+  .title{
+    font-size: 17px !important;
+    color: #000000 !important;
+  }
+  .filtros-panel,
+  .no-print,
+  .col-accion,
+  .btn,
+  .alerta-overlay{
     display: none !important;
   }
-  #vistaImpresionDoble{
-    display: flex !important;
-    flex-direction: row;
-    align-items: stretch;
-    justify-content: space-between;
-    width: 100%;
-    min-height: calc(100vh - 14mm);
-    gap: 0;
+  .seccion-tabla{
+    padding: 12px 0 0 0 !important;
+    overflow: visible !important;
   }
-  .mitad-hoja{
-    width: 48.5%;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    color: #000000;
+  .subtitulo{
+    font-size: 13px !important;
+    color: #000000 !important;
+    border-left: 4px solid #000000 !important;
   }
-  .linea-corte-vertical{
-    width: 0;
-    border-left: 1.2px dashed #555555;
-    margin: 0 auto;
-    position: relative;
+  .cabecera-docente-impresion{
+    background: #ffffff !important;
+    border: 1.5px solid #000000 !important;
+    border-radius: 6px !important;
+    padding: 8px 12px !important;
+    margin-bottom: 12px !important;
+    font-size: 11.5px !important;
+    color: #000000 !important;
   }
-  .print-header{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    border-bottom: 1.8px solid #000000;
-    padding-bottom: 5px;
-    margin-bottom: 6px;
-  }
-  .print-header img{
-    height: 36px;
-    width: auto;
-    object-fit: contain;
-  }
-  .print-header-text{
-    text-align: right;
-  }
-  .print-title{
-    font-size: 11px;
-    font-weight: 800;
-    text-transform: uppercase;
-    color: #000000;
-    line-height: 1.2;
-  }
-  .print-etiqueta-copia{
-    display: inline-block;
-    margin-top: 2px;
-    font-size: 8.5px;
-    font-weight: 800;
-    text-transform: uppercase;
-    border: 1px solid #000000;
-    padding: 1px 6px;
-    border-radius: 3px;
-  }
-  .print-datos-docente{
-    border: 1.2px solid #000000;
-    border-radius: 4px;
-    padding: 5px 7px;
-    margin-bottom: 7px;
-    font-size: 9.5px;
-    line-height: 1.4;
-    color: #000000;
-  }
-  .print-datos-fila{
-    display: flex;
-    justify-content: space-between;
-    gap: 6px;
-    flex-wrap: wrap;
-  }
-  table.tabla-print{
-    width: 100%;
-    border-collapse: collapse;
+  table.tabla-horarios{
+    border-radius: 0 !important;
     table-layout: fixed;
-    color: #000000;
+    width: 100%;
   }
-  table.tabla-print th,
-  table.tabla-print td{
-    border: 1px solid #000000;
-    padding: 3px 2px;
-    text-align: center;
-    vertical-align: middle;
-    font-size: 8px;
-    line-height: 1.15;
+  table.tabla-horarios th,
+  table.tabla-horarios td{
+    border: 1px solid #000000 !important;
+    padding: 5px 4px !important;
+    font-size: 9.5px !important;
+    color: #000000 !important;
     word-wrap: break-word;
     overflow-wrap: break-word;
-    color: #000000;
   }
-  table.tabla-print th{
+  table.tabla-horarios thead{
     background: #e5e7eb !important;
-    font-weight: 800;
-    text-transform: uppercase;
-    font-size: 7.5px;
-    padding: 4px 2px;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-  table.tabla-print th:nth-child(1),
-  table.tabla-print td:nth-child(1){ width: 9%; }   /* Nivel */
-  table.tabla-print th:nth-child(2),
-  table.tabla-print td:nth-child(2){ width: 14%; }  /* Especialidad */
-  table.tabla-print th:nth-child(3),
-  table.tabla-print td:nth-child(3){ width: 20%; text-align: left; } /* Asignatura */
-  table.tabla-print th:nth-child(4),
-  table.tabla-print td:nth-child(4),
-  table.tabla-print th:nth-child(5),
-  table.tabla-print td:nth-child(5),
-  table.tabla-print th:nth-child(6),
-  table.tabla-print td:nth-child(6),
-  table.tabla-print th:nth-child(7),
-  table.tabla-print td:nth-child(7),
-  table.tabla-print th:nth-child(8),
-  table.tabla-print td:nth-child(8){ width: 10%; }  /* Lun-Vie */
-  table.tabla-print th:nth-child(9),
-  table.tabla-print td:nth-child(9){ width: 7%; }   /* Sáb */
+  table.tabla-horarios th{
+    color: #000000 !important;
+    font-size: 9px !important;
+  }
+  table.tabla-horarios th:nth-child(1),
+  table.tabla-horarios td:nth-child(1){ width: 10%; } /* Nivel */
+  table.tabla-horarios th:nth-child(2),
+  table.tabla-horarios td:nth-child(2){ width: 15%; } /* Especialidad */
+  table.tabla-horarios th:nth-child(3),
+  table.tabla-horarios td:nth-child(3){ width: 21%; } /* Asignatura */
+  table.tabla-horarios th:nth-child(4),
+  table.tabla-horarios td:nth-child(4),
+  table.tabla-horarios th:nth-child(5),
+  table.tabla-horarios td:nth-child(5),
+  table.tabla-horarios th:nth-child(6),
+  table.tabla-horarios td:nth-child(6),
+  table.tabla-horarios th:nth-child(7),
+  table.tabla-horarios td:nth-child(7),
+  table.tabla-horarios th:nth-child(8),
+  table.tabla-horarios td:nth-child(8){ width: 9.5%; } /* Lun-Vie */
+  table.tabla-horarios th:nth-child(9),
+  table.tabla-horarios td:nth-child(9){ width: 6.5%; } /* Sáb */
 
-  .print-bloque-hora{
-    display: block;
-    font-weight: 700;
-    font-size: 7.5px;
-    margin: 1px 0;
+  .badge-nivel{
+    background: transparent !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    font-size: 9.5px !important;
   }
-  .print-firmas-pie{
-    margin-top: 28px;
-    padding-top: 4px;
-    display: flex;
-    justify-content: flex-end;
+  .celda-hora{
+    background: transparent !important;
+    color: #000000 !important;
+    padding: 1px 0 !important;
+    font-size: 9px !important;
   }
-  .print-firma-box{
-    width: 190px;
-    text-align: center;
-    border-top: 1.2px solid #000000;
-    padding-top: 4px;
-    font-size: 9px;
-    font-weight: 700;
-    color: #000000;
+  .firma-container{
+    margin-top: 55px !important;
+    padding: 10px 10px 0 0 !important;
+    page-break-inside: avoid;
   }
-  .print-firma-sub{
-    font-size: 8px;
-    font-weight: 600;
-    margin-top: 2px;
+  .firma-box{
+    border-top: 1.5px solid #000000 !important;
+    color: #000000 !important;
+    font-size: 11px !important;
+    width: 250px !important;
+  }
+  .firma-aclaracion{
+    color: #000000 !important;
+    font-size: 10px !important;
   }
 }
 
@@ -737,9 +695,6 @@ table.tabla-horarios tbody tr:nth-child(even){
   </div>
 </div>
 
-<!-- VISTA DUPLICADA PARA IMPRESIÓN (2 COPIAS EN HOJA HORIZONTAL) -->
-<div id="vistaImpresionDoble"></div>
-
 <div id="alertaSuperposicion" class="alerta-overlay">
   <div class="alerta-card">
     <div class="alerta-icono">⚠️</div>
@@ -760,7 +715,6 @@ const DIAS_SEMANA = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sáb
 
 document.getElementById("lblFechaEmision").textContent = new Date().toLocaleDateString("es-ES");
 
-// Cerrar menú desplegable de especialidades compartidas al hacer clic fuera
 document.addEventListener("click", function(e) {
   const box = document.getElementById("boxComparte");
   const dropdown = document.getElementById("dropdownComparte");
@@ -852,7 +806,7 @@ function obtenerAsignatura(item) {
 }
 
 function obtenerSemestre(item) {
-  return buscarCampoFlexible(item, ["Semestre", "Periodo", "Regimen", "Cuatrimestre"]);
+  return buscarCampoFlexible(item, ["Semestre", "Periodo", "Regimen", "Cuatrimestre", "Duracion"]);
 }
 
 function obtenerGrupo(item) {
@@ -901,15 +855,20 @@ function extraerDesdeEstructuraEspecialidades(json) {
     if (!datosEsp || typeof datosEsp !== "object") continue;
 
     const clavesSemestres = Object.keys(datosEsp).filter(k => Array.isArray(datosEsp[k]));
+    const registrosPorSemestre = [];
 
     clavesSemestres.forEach(claveSem => {
       const bloques = datosEsp[claveSem];
       let etiquetaSemestre = "";
-      if (normalizar(claveSem).includes("1") || normalizar(claveSem).includes("prim")) {
+      const normClave = normalizar(claveSem);
+
+      if (normClave.includes("anual")) {
+        etiquetaSemestre = "Anual";
+      } else if (normClave.includes("1") || normClave.includes("prim")) {
         etiquetaSemestre = "1° Semestre";
-      } else if (normalizar(claveSem).includes("2") || normalizar(claveSem).includes("seg")) {
+      } else if (normClave.includes("2") || normClave.includes("seg")) {
         etiquetaSemestre = "2° Semestre";
-      } else if (normalizar(claveSem) !== "horarios" && normalizar(claveSem) !== "clases") {
+      } else if (normClave !== "horarios" && normClave !== "clases") {
         etiquetaSemestre = claveSem;
       }
 
@@ -940,9 +899,13 @@ function extraerDesdeEstructuraEspecialidades(json) {
           const diaCanonico = DIAS_SEMANA.find(d => normalizar(d) === normalizar(diaRaw));
           if (!diaCanonico) continue;
 
+          // Identificador exacto por nombre normalizado y detalle/grupo:
+          // "Pedagogía" === "Pedagogía" -> se unifica como Anual si está en ambos semestres.
+          // "Pedagogía I" !== "Pedagogía II" -> se mantienen separadas en 1° y 2° semestre.
           const claveUnica = `${normalizar(materia)}__${normalizar(detalle)}`;
           if (!mapaMaterias.has(claveUnica)) {
             mapaMaterias.set(claveUnica, {
+              claveUnica,
               D_A: nombreEsp.trim(),
               Asignatura: materia,
               Semestre: etiquetaSemestre,
@@ -970,8 +933,36 @@ function extraerDesdeEstructuraEspecialidades(json) {
           entry[d] = entry.Horarios[d].join(" / ");
         });
         delete entry.Horarios;
-        registrosUnificados.push(entry);
+        registrosPorSemestre.push(entry);
       });
+    });
+
+    // Si la misma materia (ej: "Pedagogía" sin I/II) aparece en 1° y 2° semestre, se fusiona como "Anual"
+    const mapaFusionAnual = new Map();
+
+    registrosPorSemestre.forEach(reg => {
+      if (mapaFusionAnual.has(reg.claveUnica)) {
+        const previo = mapaFusionAnual.get(reg.claveUnica);
+        const semPrev = normalizar(previo.Semestre);
+        const semAct = normalizar(reg.Semestre);
+
+        if (
+          (semPrev.includes("1") && semAct.includes("2")) ||
+          (semPrev.includes("2") && semAct.includes("1")) ||
+          semPrev === "anual" ||
+          semAct === "anual"
+        ) {
+          previo.Semestre = "Anual";
+        }
+      } else {
+        const copia = { ...reg };
+        delete copia.claveUnica;
+        mapaFusionAnual.set(reg.claveUnica, copia);
+      }
+    });
+
+    mapaFusionAnual.forEach(itemFinal => {
+      registrosUnificados.push(itemFinal);
     });
   }
 
@@ -1098,6 +1089,14 @@ async function cargarJsonPorNivel() {
   }
 }
 
+function prioridadPeriodo(sem) {
+  const n = normalizar(sem);
+  if (n.includes("anual") || !n) return 0;
+  if (n.includes("1") || n.includes("prim")) return 1;
+  if (n.includes("2") || n.includes("seg")) return 2;
+  return 3;
+}
+
 function poblarAsignaturasPorDA() {
   const daSeleccionado = document.getElementById("selectorDA").value;
   const selAsig = document.getElementById("selectorAsignatura");
@@ -1138,9 +1137,9 @@ function poblarAsignaturasPorDA() {
     .filter(({ item }) => obtenerDA(item) === daSeleccionado);
 
   filtradas.sort((a, b) => {
-    const semA = obtenerSemestre(a.item);
-    const semB = obtenerSemestre(b.item);
-    if (semA !== semB) return semA.localeCompare(semB, "es");
+    const pA = prioridadPeriodo(obtenerSemestre(a.item));
+    const pB = prioridadPeriodo(obtenerSemestre(b.item));
+    if (pA !== pB) return pA - pB;
     return obtenerAsignatura(a.item).localeCompare(obtenerAsignatura(b.item), "es");
   });
 
@@ -1184,6 +1183,28 @@ function extraerRangosMinutos(textoHorario) {
   return rangos;
 }
 
+function sonPeriodosCompatiblesSinCruce(sem1, sem2) {
+  const n1 = normalizar(sem1);
+  const n2 = normalizar(sem2);
+
+  // Si alguna es Anual o no tiene semestre definido, ocupa todo el año -> se superpone con cualquier semestre
+  if (!n1 || !n2 || n1.includes("anual") || n2.includes("anual")) {
+    return false;
+  }
+
+  // Solo son compatibles si una es explícitamente 1° semestre y la otra 2° semestre
+  const esSem1_A = n1.includes("1") || n1.includes("prim");
+  const esSem2_A = n1.includes("2") || n1.includes("seg");
+  const esSem1_B = n2.includes("1") || n2.includes("prim");
+  const esSem2_B = n2.includes("2") || n2.includes("seg");
+
+  if ((esSem1_A && esSem2_B) || (esSem2_A && esSem1_B)) {
+    return true;
+  }
+
+  return false;
+}
+
 function verificarSuperposicion(nuevaMateria) {
   for (const existente of asignaturasSeleccionadas) {
     if (
@@ -1194,7 +1215,7 @@ function verificarSuperposicion(nuevaMateria) {
       return `La asignatura <strong>${escapeHtml(nuevaMateria.asignatura)}</strong> (${escapeHtml(nuevaMateria.nivel)}) ya fue agregada a la planilla.`;
     }
 
-    if (existente.semestre && nuevaMateria.semestre && normalizar(existente.semestre) !== normalizar(nuevaMateria.semestre)) {
+    if (sonPeriodosCompatiblesSinCruce(existente.semestre, nuevaMateria.semestre)) {
       continue;
     }
 
@@ -1342,94 +1363,6 @@ function renderizarTabla() {
   tabla.style.display = "table";
 }
 
-function formatearCeldaPrint(textoDia) {
-  if (!textoDia) return "";
-  return textoDia
-    .split(" / ")
-    .map(b => `<span class="print-bloque-hora">${escapeHtml(b.replace(" a ", "-"))}</span>`)
-    .join("");
-}
-
-function construirCopiaImpresion(etiquetaCopia, nombre, cedula, fecha, tituloFirma, subtituloFirma) {
-  let filasHtml = "";
-  asignaturasSeleccionadas.forEach(fila => {
-    filasHtml += `
-      <tr>
-        <td style="font-weight:700;">${escapeHtml(fila.nivel)}</td>
-        <td style="font-weight:600;">${escapeHtml(fila.especialidadMostrada)}</td>
-        <td style="font-weight:700;">${escapeHtml(fila.asignatura)}</td>
-        <td>${formatearCeldaPrint(fila.horarios["Lunes"])}</td>
-        <td>${formatearCeldaPrint(fila.horarios["Martes"])}</td>
-        <td>${formatearCeldaPrint(fila.horarios["Miércoles"])}</td>
-        <td>${formatearCeldaPrint(fila.horarios["Jueves"])}</td>
-        <td>${formatearCeldaPrint(fila.horarios["Viernes"])}</td>
-        <td>${formatearCeldaPrint(fila.horarios["Sábado"])}</td>
-      </tr>
-    `;
-  });
-
-  return `
-    <div class="mitad-hoja">
-      <div>
-        <div class="print-header">
-          <img src="cero.jpg" alt="Logo CeRP">
-          <div class="print-header-text">
-            <div class="print-title">Organigrama Horario Docente</div>
-            <div class="print-etiqueta-copia">${escapeHtml(etiquetaCopia)}</div>
-          </div>
-        </div>
-
-        <div class="print-datos-docente">
-          <div class="print-datos-fila">
-            <div><strong>DOCENTE:</strong> ${escapeHtml(nombre.toUpperCase())}</div>
-            <div><strong>C.I.:</strong> ${escapeHtml(cedula)}</div>
-          </div>
-          <div class="print-datos-fila" style="margin-top:2px;">
-            <div><strong>ASIGNATURAS:</strong> ${asignaturasSeleccionadas.length}</div>
-            <div><strong>FECHA:</strong> ${escapeHtml(fecha)}</div>
-          </div>
-        </div>
-
-        <table class="tabla-print">
-          <thead>
-            <tr>
-              <th>Nivel</th>
-              <th>Especialidad</th>
-              <th>Asignatura</th>
-              <th>Lun</th>
-              <th>Mar</th>
-              <th>Mié</th>
-              <th>Jue</th>
-              <th>Vie</th>
-              <th>Sáb</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${filasHtml}
-          </tbody>
-        </table>
-      </div>
-
-      <div class="print-firmas-pie">
-        <div class="print-firma-box">
-          ${escapeHtml(tituloFirma)}
-          <div class="print-firma-sub">${escapeHtml(subtituloFirma)}</div>
-        </div>
-      </div>
-    </div>
-  `;
-}
-
-function asegurarOrientacionHorizontalPrint() {
-  let styleTag = document.getElementById("estiloOrientacionPrint");
-  if (!styleTag) {
-    styleTag = document.createElement("style");
-    styleTag.id = "estiloOrientacionPrint";
-    document.head.appendChild(styleTag);
-  }
-  styleTag.textContent = "@page { size: landscape; margin: 0; }";
-}
-
 function imprimirOrganigrama() {
   const nombre = document.getElementById("nombreDocente").value.trim();
   const cedula = document.getElementById("cedulaDocente").value.trim();
@@ -1448,35 +1381,6 @@ function imprimirOrganigrama() {
     alert("Agregue al menos una asignatura a la planilla antes de imprimir.");
     return;
   }
-
-  asegurarOrientacionHorizontalPrint();
-
-  const fecha = document.getElementById("lblFechaEmision").textContent;
-  const contenedorDoble = document.getElementById("vistaImpresionDoble");
-
-  const copiaDocente = construirCopiaImpresion(
-    "Copia para el Docente",
-    nombre,
-    cedula,
-    fecha,
-    "Firma / Sello Institución",
-    "Constancia de entrega"
-  );
-
-  const copiaInstitucion = construirCopiaImpresion(
-    "Copia para la Institución",
-    nombre,
-    cedula,
-    fecha,
-    "Firma del Docente",
-    `${nombre} - C.I. ${cedula}`
-  );
-
-  contenedorDoble.innerHTML = `
-    ${copiaDocente}
-    <div class="linea-corte-vertical"></div>
-    ${copiaInstitucion}
-  `;
 
   window.print();
 }
