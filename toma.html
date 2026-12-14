@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Organigrama Horario Docente</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+*{box-sizing:border-box; user-select:none;}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#c9e6ff 0%,#9ed0ff 100%);
+  padding:14px;
+  color:#003b57;
+  min-height:100vh;
+}
+
+.wrap{
+  max-width:1400px;
+  margin:0 auto;
+  background:#fff;
+  border-radius:18px;
+  box-shadow:0 0 12px rgba(0,0,0,.12);
+  overflow:hidden;
+}
+
+.top{
+  padding:18px 22px;
+  border-bottom:3px solid #0099cc;
+}
+
+.encabezado{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  margin-bottom:16px;
+  flex-wrap: wrap;
+}
+
+.title{
+  font-size:22px;
+  font-weight:800;
+  color:#073b56;
+}
+
+/* PANEL DE CARGA Y SELECTORES EN CASCADA */
+.filtros-panel{
+  background: #f4fbff;
+  border: 1px solid #d4eefc;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.filtros-fila{
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filtro-item{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 210px;
+}
+
+.filtro-item label{
+  font-size: 12px;
+  font-weight: 700;
+  color: #073b56;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+select, input[type="text"]{
+  padding:9px 12px;
+  border-radius:8px;
+  border:1px solid #9ed8ef;
+  font-size:13px;
+  background: #ffffff;
+  color: #003b57;
+  user-select: text;
+  width: 100%;
+  font-weight: 600;
+}
+
+select:disabled{
+  background: #eaf3f8;
+  color: #7a99ab;
+  cursor: not-allowed;
+  border-color: #cde6f5;
+}
+
+select:focus, input[type="text"]:focus{
+  outline: none;
+  border-color: #0099cc;
+  box-shadow: 0 0 0 3px rgba(0, 153, 204, 0.15);
+}
+
+.acciones-fila{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-top: 12px;
+  border-top: 1px solid #e0f2fc;
+}
+
+.estado-json{
+  font-size: 12px;
+  font-weight: 700;
+  color: #005b84;
+  background: #e1f3fc;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #bce2f3;
+}
+
+.btn{
+  border:2px solid transparent;
+  background:#0099cc;
+  color:white;
+  padding:8px 18px;
+  border-radius:99px;
+  cursor:pointer;
+  font-weight:700;
+  font-size: 13px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  transition: all 0.2s ease;
+}
+
+.btn:hover:not(:disabled){background:#007faa}
+.btn:disabled{opacity: 0.5; cursor: not-allowed;}
+.btn-navy{background:#0d3b5c}
+.btn-navy:hover:not(:disabled){background:#07263d}
+.btn-green{background:#00a86b}
+.btn-green:hover:not(:disabled){background:#008e5b}
+.btn-red{background:#d9534f}
+.btn-red:hover:not(:disabled){background:#c9302c}
+
+.btn-outline-blue{
+  background: #ffffff;
+  color: #0d3b5c;
+  border: 2px solid #0d3b5c;
+}
+.btn-outline-blue:hover{background: #eef7ff;}
+
+/* SECCIÓN DE TABLA */
+.seccion-tabla{
+  padding:18px 22px;
+  overflow-x:auto;
+}
+
+.subtitulo-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.subtitulo{
+  font-size:17px;
+  color:#005b84;
+  border-left:5px solid #1aa7d6;
+  padding-left:10px;
+  font-weight:700;
+  text-transform:uppercase;
+  margin: 0;
+}
+
+.cabecera-docente-impresion{
+  background: #f4fbff;
+  border: 1px solid #bce2f3;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 14px;
+}
+
+table.tabla-horarios{
+  width:100%;
+  border-collapse:collapse;
+  border-radius:10px;
+  overflow:hidden;
+  background:#ffffff;
+}
+
+table.tabla-horarios th, 
+table.tabla-horarios td{
+  border:1px solid #1aa7d6;
+  padding:9px 8px;
+  text-align:center;
+  vertical-align:middle;
+  font-size:12.5px;
+}
+
+table.tabla-horarios thead{
+  background:#bfe8fb;
+}
+
+table.tabla-horarios th{
+  color:#003f5c;
+  font-weight:700;
+  text-transform:uppercase;
+}
+
+table.tabla-horarios tbody tr:nth-child(even){
+  background: #f9fdff;
+}
+
+.badge-grado{
+  background: #0d3b5c;
+  color: #ffffff;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.celda-hora{
+  font-weight: 700;
+  color: #005b84;
+  background: #eef8fd;
+  border-radius: 6px;
+  padding: 4px 6px;
+  display: inline-block;
+  font-size: 11.5px;
+}
+
+.btn-mini{
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: 700;
+}
+
+.mensaje-vacio{
+  text-align:center;
+  padding:30px;
+  color:#4f6d7e;
+  font-weight:600;
+  font-size:14px;
+  background: #f8fbff;
+  border: 1px dashed #9ed8ef;
+  border-radius: 12px;
+}
+
+/* PIE DE FIRMA */
+.firma-container{
+  margin-top: 45px;
+  padding: 10px 20px 20px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.firma-box{
+  width: 290px;
+  text-align: center;
+  padding-top: 10px;
+  border-top: 2px solid #073b56;
+  font-weight: 700;
+  font-size: 13px;
+  color: #073b56;
+}
+
+.firma-aclaracion{
+  font-size: 12px;
+  font-weight: 600;
+  color: #4f6d7e;
+  margin-top: 4px;
+}
+
+/* MODAL DE SUPERPOSICIÓN HORARIA */
+.alerta-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 59, 86, 0.6);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 16px;
+}
+
+.alerta-card{
+  background: #ffffff;
+  border-top: 6px solid #d9534f;
+  padding: 28px 24px;
+  border-radius: 18px;
+  box-shadow: 0 14px 32px rgba(7, 59, 86, 0.28);
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+}
+
+.alerta-icono{
+  font-size: 42px;
+  margin-bottom: 8px;
+}
+
+.alerta-card h2{
+  margin: 0 0 10px 0;
+  color: #c9302c;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.alerta-detalle{
+  background: #fdf2f2;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  text-align: left;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* ESTILOS DE IMPRESIÓN */
+@media print {
+  body{
+    background: #ffffff;
+    padding: 0;
+  }
+  .wrap{
+    box-shadow: none;
+    border-radius: 0;
+    max-width: 100%;
+  }
+  .top, .col-accion, .no-print{
+    display: none !important;
+  }
+  .seccion-tabla{
+    padding: 0;
+  }
+  .cabecera-docente-impresion{
+    border: 1px solid #003b57;
+    background: #f4fbff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  table.tabla-horarios th{
+    background: #bfe8fb !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .firma-container{
+    margin-top: 70px;
+    page-break-inside: avoid;
+  }
+}
+
+@media(max-width:700px){
+  body{padding:6px}
+  .filtros-fila{flex-direction:column; align-items:stretch;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+  <!-- PANEL SUPERIOR DE CONTROLES -->
+  <div class="top">
+    <div class="encabezado">
+      <div class="title">Organigrama y Selección Horaria Docente</div>
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn btn-outline-blue" onclick="limpiarPlanilla()">Limpiar Planilla</button>
+        <button type="button" class="btn btn-navy" onclick="imprimirOrganigrama()">🖨️ Imprimir Planilla</button>
+      </div>
+    </div>
+
+    <div class="filtros-panel">
+      <!-- FILA 1: NOMBRE DEL DOCENTE Y GRADO -->
+      <div class="filtros-fila">
+        <div class="filtro-item" style="flex: 1.4;">
+          <label for="nombreDocente">1. Nombre Completo del Docente:</label>
+          <input type="text" id="nombreDocente" placeholder="Ingrese apellido y nombre del docente..." oninput="actualizarCabeceraDocente()">
+        </div>
+
+        <div class="filtro-item">
+          <label for="selectorGrado">2. Seleccione Grado / Turno:</label>
+          <select id="selectorGrado" onchange="cargarJsonPorGrado()">
+            <option value="">-- Seleccionar Grado --</option>
+            <option value="primero.json">Primero (1°)</option>
+            <option value="segundo.json">Segundo (2°)</option>
+            <option value="tercero.json">Tercero (3°)</option>
+            <option value="cuarto.json">Cuarto (4°)</option>
+            <option value="nocturno.json">Nocturno</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- FILA 2: DEPARTAMENTO ACADÉMICO Y ASIGNATURA -->
+      <div class="filtros-fila">
+        <div class="filtro-item">
+          <label for="selectorDA">3. Departamento Académico:</label>
+          <select id="selectorDA" disabled onchange="poblarAsignaturasPorDA()">
+            <option value="">-- Primero elija el grado --</option>
+          </select>
+        </div>
+
+        <div class="filtro-item" style="flex: 1.4;">
+          <label for="selectorAsignatura">4. Asignatura / Unidad Curricular:</label>
+          <select id="selectorAsignatura" disabled onchange="habilitarBotonAgregar()">
+            <option value="">-- Primero elija departamento --</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- FILA 3: ESTADO DE CONEXIÓN Y BOTÓN AGREGAR -->
+      <div class="acciones-fila">
+        <span id="estadoJson" class="estado-json">Esperando selección de grado...</span>
+        <button type="button" id="btnAgregarAsignatura" class="btn btn-green" disabled onclick="agregarAsignaturaAPlanilla()">
+          ➕ Agregar a la Planilla
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECCIÓN DE PLANILLA GENERADA (Y ÁREA IMPRIMIBLE) -->
+  <div class="seccion-tabla">
+    <div class="subtitulo-header">
+      <div class="subtitulo">PLANILLA DE CARGA HORARIA ASIGNADA</div>
+      <span id="contadorMaterias" style="font-size:13px; font-weight:700; color:#005b84;">0 asignaturas seleccionadas</span>
+    </div>
+
+    <div class="cabecera-docente-impresion">
+      <div><strong>DOCENTE:</strong> <span id="lblDocenteImpresion" style="text-transform:uppercase;">____________________________________</span></div>
+      <div><strong>FECHA DE EMISIÓN:</strong> <span id="lblFechaEmision"></span></div>
+    </div>
+
+    <div id="mensajeVacio" class="mensaje-vacio">
+      Aún no se han seleccionado asignaturas. Complete los pasos superiores para ir armando el horario.
+    </div>
+
+    <table id="tablaOrganigrama" class="tabla-horarios" style="display:none;">
+      <thead>
+        <tr>
+          <th>Grado / Turno</th>
+          <th>D.A. / Especialidad</th>
+          <th>Asignatura</th>
+          <th>Lunes</th>
+          <th>Martes</th>
+          <th>Miércoles</th>
+          <th>Jueves</th>
+          <th>Viernes</th>
+          <th>Sábado</th>
+          <th class="col-accion">Acción</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpoTablaOrganigrama"></tbody>
+    </table>
+
+    <!-- CAMPO DE FIRMA DEL DOCENTE AL PIE -->
+    <div class="firma-container">
+      <div class="firma-box">
+        Firma de Docente
+        <div class="firma-aclaracion" id="lblFirmaDocente">Aclaración y C.I.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CARTEL / MODAL DE SUPERPOSICIÓN HORARIA -->
+<div id="alertaSuperposicion" class="alerta-overlay">
+  <div class="alerta-card">
+    <div class="alerta-icono">⚠️</div>
+    <h2>¡Superposición Horaria Detectada!</h2>
+    <div id="detalleSuperposicion" class="alerta-detalle"></div>
+    <button type="button" class="btn btn-red" style="width:100%;" onclick="cerrarAlertaSuperposicion()">
+      Entendido, revisar horario
+    </button>
+  </div>
+</div>
+
+<script>
+let datosGradoActual = [];
+let asignaturasSeleccionadas = [];
+
+const DIAS_SEMANA = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
+
+// Inicializar fecha actual
+document.getElementById("lblFechaEmision").textContent = new Date().toLocaleDateString("es-ES");
+
+function actualizarCabeceraDocente() {
+  const nombre = document.getElementById("nombreDocente").value.trim();
+  document.getElementById("lblDocenteImpresion").textContent = nombre || "____________________________________";
+  document.getElementById("lblFirmaDocente").textContent = nombre ? nombre : "Aclaración y C.I.";
+}
+
+// Normaliza textos para evitar problemas de tildes o mayúsculas (ej. Miercoles vs Miércoles)
+function normalizar(str) {
+  return String(str || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
+// Extrae el Departamento Académico sin importar cómo venga escrito en el JSON
+function obtenerDA(item) {
+  return (item["D_A"] || item["D.A"] || item["DA"] || item["Departamento"] || item["Especialidad"] || "General").trim();
+}
+
+// Extrae el nombre de la Asignatura sin importar la clave del JSON
+function obtenerAsignatura(item) {
+  return (
+    item["Asignatura"] ||
+    item["Unidad Curricular_Asignatura"] ||
+    item["Unidad Curricular"] ||
+    item["Materia"] ||
+    ""
+  ).trim();
+}
+
+// Extrae el horario de un día puntual (soporta claves directas como "Lunes": "08:00-09:30" o un objeto anidado "Horarios": {"Lunes": ...})
+function obtenerHorarioDia(item, diaBuscado) {
+  const objetivo = normalizar(diaBuscado);
+
+  // 1. Buscar en propiedades directas del objeto
+  for (const key of Object.keys(item)) {
+    if (normalizar(key) === objetivo && item[key]) {
+      return String(item[key]).trim();
+    }
+  }
+
+  // 2. Buscar dentro de un sub-objeto "Horarios" o "horarios" si existe
+  const subHorarios = item.Horarios || item.horarios;
+  if (subHorarios && typeof subHorarios === "object") {
+    for (const key of Object.keys(subHorarios)) {
+      if (normalizar(key) === objetivo && subHorarios[key]) {
+        return String(subHorarios[key]).trim();
+      }
+    }
+  }
+
+  return "";
+}
+
+// PASO 2: CONECTAR CON EL JSON CORRESPONDIENTE AL GRADO
+async function cargarJsonPorGrado() {
+  const archivoJson = document.getElementById("selectorGrado").value;
+  const selDA = document.getElementById("selectorDA");
+  const selAsig = document.getElementById("selectorAsignatura");
+  const btnAgregar = document.getElementById("btnAgregarAsignatura");
+  const estado = document.getElementById("estadoJson");
+
+  // Resetear selectores dependientes
+  selDA.innerHTML = '<option value="">-- Seleccione Departamento --</option>';
+  selDA.disabled = true;
+  selAsig.innerHTML = '<option value="">-- Primero elija departamento --</option>';
+  selAsig.disabled = true;
+  btnAgregar.disabled = true;
+  datosGradoActual = [];
+
+  if (!archivoJson) {
+    estado.textContent = "Esperando selección de grado...";
+    return;
+  }
+
+  estado.textContent = `Conectando con ${archivoJson}...`;
+
+  try {
+    const respuesta = await fetch(archivoJson);
+    if (!respuesta.ok) {
+      throw new Error(`HTTP ${respuesta.status}`);
+    }
+    const json = await respuesta.json();
+
+    // Soporta tanto un array directo [...] como un objeto { "materias": [...] }
+    if (Array.isArray(json)) {
+      datosGradoActual = json;
+    } else if (json && typeof json === "object") {
+      const primerArray = Object.values(json).find(v => Array.isArray(v));
+      datosGradoActual = primerArray || Object.values(json);
+    }
+
+    // Extraer departamentos únicos
+    const departamentos = new Set();
+    datosGradoActual.forEach(item => {
+      const da = obtenerDA(item);
+      if (da) departamentos.add(da);
+    });
+
+    if (departamentos.size === 0) {
+      estado.textContent = `⚠️ El archivo ${archivoJson} no contiene departamentos válidos.`;
+      return;
+    }
+
+    Array.from(departamentos).sort().forEach(da => {
+      const opt = document.createElement("option");
+      opt.value = da;
+      opt.textContent = da;
+      selDA.appendChild(opt);
+    });
+
+    selDA.disabled = false;
+    estado.textContent = `✅ Conectado a ${archivoJson} (${datosGradoActual.length} registros)`;
+
+  } catch (error) {
+    console.error("Error cargando JSON:", error);
+    estado.textContent = `❌ No se pudo cargar "${archivoJson}". Verifique que exista en la misma carpeta y se ejecute en un servidor local.`;
+  }
+}
+
+// PASO 3: HABILITAR ASIGNATURAS SEGÚN EL DEPARTAMENTO ACADÉMICO ELEGIDO
+function poblarAsignaturasPorDA() {
+  const daSeleccionado = document.getElementById("selectorDA").value;
+  const selAsig = document.getElementById("selectorAsignatura");
+  const btnAgregar = document.getElementById("btnAgregarAsignatura");
+
+  selAsig.innerHTML = '<option value="">-- Seleccione Asignatura --</option>';
+  selAsig.disabled = true;
+  btnAgregar.disabled = true;
+
+  if (!daSeleccionado) return;
+
+  const filtradas = datosGradoActual
+    .map((item, idx) => ({ item, idx }))
+    .filter(({ item }) => obtenerDA(item) === daSeleccionado);
+
+  filtradas.sort((a, b) => obtenerAsignatura(a.item).localeCompare(obtenerAsignatura(b.item)));
+
+  filtradas.forEach(({ item, idx }) => {
+    const nombreAsig = obtenerAsignatura(item);
+    const grupo = item.Grupo || item.grupo || item.Division || "";
+    const etiqueta = grupo ? `${nombreAsig} (${grupo})` : nombreAsig;
+
+    const opt = document.createElement("option");
+    opt.value = idx;
+    opt.textContent = etiqueta;
+    selAsig.appendChild(opt);
+  });
+
+  selAsig.disabled = false;
+}
+
+function habilitarBotonAgregar() {
+  const val = document.getElementById("selectorAsignatura").value;
+  document.getElementById("btnAgregarAsignatura").disabled = (val === "");
+}
+
+// PARSEO DE RANGOS HORARIOS PARA DETECTAR SUPERPOSICIÓN (ej: "08:00 - 09:30" o "08:00 a 09:30 / 10:00-11:00")
+function extraerRangosMinutos(textoHorario) {
+  if (!textoHorario) return [];
+  const rangos = [];
+  // Busca pares de horas HH:MM ... HH:MM
+  const regex = /(\d{1,2})[:.](\d{2})\s*(?:-|a|al|hasta|–|—)\s*(\d{1,2})[:.](\d{2})/gi;
+  let match;
+  while ((match = regex.exec(textoHorario)) !== null) {
+    const inicio = parseInt(match[1], 10) * 60 + parseInt(match[2], 10);
+    const fin = parseInt(match[3], 10) * 60 + parseInt(match[4], 10);
+    if (fin > inicio) {
+      rangos.push({ inicio, fin, texto: match[0] });
+    }
+  }
+  return rangos;
+}
+
+function verificarSuperposicion(nuevaMateria) {
+  for (const existente of asignaturasSeleccionadas) {
+    // Evitar duplicar exactamente la misma materia y grado
+    if (existente.grado === nuevaMateria.grado && existente.asignatura === nuevaMateria.asignatura && existente.da === nuevaMateria.da) {
+      return `La asignatura <strong>${nuevaMateria.asignatura}</strong> (${nuevaMateria.grado}) ya fue agregada a la planilla.`;
+    }
+
+    for (const dia of DIAS_SEMANA) {
+      const hExistente = existente.horarios[dia];
+      const hNueva = nuevaMateria.horarios[dia];
+
+      if (!hExistente || !hNueva) continue;
+
+      const rangosEx = extraerRangosMinutos(hExistente);
+      const rangosNu = extraerRangosMinutos(hNueva);
+
+      if (rangosEx.length > 0 && rangosNu.length > 0) {
+        for (const r1 of rangosEx) {
+          for (const r2 of rangosNu) {
+            // Dos intervalos [inicio, fin) se superponen si inicio1 < fin2 && inicio2 < fin1
+            if (r1.inicio < r2.fin && r2.inicio < r1.fin) {
+              return `
+                El día <strong>${dia}</strong> existe un cruce de horarios:<br><br>
+                • <strong>Ya asignada:</strong> ${existente.asignatura} (${existente.grado}) → <em>${hExistente}</em><br>
+                • <strong>Nueva selección:</strong> ${nuevaMateria.asignatura} (${nuevaMateria.grado}) → <em>${hNueva}</em>
+              `;
+            }
+          }
+        }
+      } else if (normalizar(hExistente) === normalizar(hNueva)) {
+        // Fallback si el JSON usa módulos textuales en lugar de HH:MM (ej: "1° y 2° hora")
+        return `
+          El día <strong>${dia}</strong> coincide el mismo bloque horario (<em>${hNueva}</em>) entre 
+          <strong>${existente.asignatura}</strong> (${existente.grado}) y <strong>${nuevaMateria.asignatura}</strong> (${nuevaMateria.grado}).
+        `;
+      }
+    }
+  }
+  return null;
+}
+
+// PASO 4: AGREGAR A LA PLANILLA CON VALIDACIÓN DE SUPERPOSICIÓN
+function agregarAsignaturaAPlanilla() {
+  const selGrado = document.getElementById("selectorGrado");
+  const idx = document.getElementById("selectorAsignatura").value;
+  if (idx === "") return;
+
+  const itemRaw = datosGradoActual[idx];
+  const gradoTexto = selGrado.options[selGrado.selectedIndex].text;
+  const daTexto = obtenerDA(itemRaw);
+  const grupo = itemRaw.Grupo || itemRaw.grupo || itemRaw.Division || "";
+  const asigTexto = grupo ? `${obtenerAsignatura(itemRaw)} (${grupo})` : obtenerAsignatura(itemRaw);
+
+  const horarios = {};
+  DIAS_SEMANA.forEach(dia => {
+    horarios[dia] = obtenerHorarioDia(itemRaw, dia);
+  });
+
+  const nuevaEntrada = {
+    grado: gradoTexto,
+    da: daTexto,
+    asignatura: asigTexto,
+    horarios
+  };
+
+  // Validar superposición horaria
+  const conflicto = verificarSuperposicion(nuevaEntrada);
+  if (conflicto) {
+    document.getElementById("detalleSuperposicion").innerHTML = conflicto;
+    document.getElementById("alertaSuperposicion").style.display = "flex";
+    return;
+  }
+
+  asignaturasSeleccionadas.push(nuevaEntrada);
+  renderizarTabla();
+}
+
+function cerrarAlertaSuperposicion() {
+  document.getElementById("alertaSuperposicion").style.display = "none";
+}
+
+function eliminarAsignatura(index) {
+  asignaturasSeleccionadas.splice(index, 1);
+  renderizarTabla();
+}
+
+function limpiarPlanilla() {
+  if (asignaturasSeleccionadas.length === 0) return;
+  if (confirm("¿Desea vaciar todas las asignaturas de la planilla?")) {
+    asignaturasSeleccionadas = [];
+    renderizarTabla();
+  }
+}
+
+function renderizarTabla() {
+  const tabla = document.getElementById("tablaOrganigrama");
+  const tbody = document.getElementById("cuerpoTablaOrganigrama");
+  const vacio = document.getElementById("mensajeVacio");
+  const contador = document.getElementById("contadorMaterias");
+
+  contador.textContent = `${asignaturasSeleccionadas.length} asignatura${asignaturasSeleccionadas.length === 1 ? "" : "s"} seleccionada${asignaturasSeleccionadas.length === 1 ? "" : "s"}`;
+
+  if (asignaturasSeleccionadas.length === 0) {
+    tabla.style.display = "none";
+    vacio.style.display = "block";
+    tbody.innerHTML = "";
+    return;
+  }
+
+  let html = "";
+  asignaturasSeleccionadas.forEach((fila, i) => {
+    html += `
+      <tr>
+        <td><span class="badge-grado">${escapeHtml(fila.grado)}</span></td>
+        <td>${escapeHtml(fila.da)}</td>
+        <td style="text-align:left; font-weight:700;">${escapeHtml(fila.asignatura)}</td>
+        <td>${fila.horarios["Lunes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Lunes"])}</span>` : "-"}</td>
+        <td>${fila.horarios["Martes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Martes"])}</span>` : "-"}</td>
+        <td>${fila.horarios["Miércoles"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Miércoles"])}</span>` : "-"}</td>
+        <td>${fila.horarios["Jueves"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Jueves"])}</span>` : "-"}</td>
+        <td>${fila.horarios["Viernes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Viernes"])}</span>` : "-"}</td>
+        <td>${fila.horarios["Sábado"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Sábado"])}</span>` : "-"}</td>
+        <td class="col-accion">
+          <button type="button" class="btn-mini btn-red" onclick="eliminarAsignatura(${i})" title="Quitar asignatura">🗑️ Quitar</button>
+        </td>
+      </tr>
+    `;
+  });
+
+  tbody.innerHTML = html;
+  vacio.style.display = "none";
+  tabla.style.display = "table";
+}
+
+function imprimirOrganigrama() {
+  const nombre = document.getElementById("nombreDocente").value.trim();
+  if (!nombre) {
+    alert("Por favor, ingrese el nombre del docente antes de imprimir.");
+    document.getElementById("nombreDocente").focus();
+    return;
+  }
+  if (asignaturasSeleccionadas.length === 0) {
+    alert("Agregue al menos una asignatura a la planilla antes de imprimir.");
+    return;
+  }
+  window.print();
+}
+
+function escapeHtml(text) {
+  return String(text || "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+</script>
+
+</body>
+</html>
