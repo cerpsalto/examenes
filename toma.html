@@ -242,7 +242,7 @@ table.tabla-horarios tbody tr:nth-child(even){
   background: #eef8fd;
   border-radius: 6px;
   padding: 4px 6px;
-  display: inline-block;
+  display: block;
   font-size: 11.5px;
   margin: 2px 0;
 }
@@ -602,7 +602,6 @@ function obtenerGrupo(item) {
 
 function limpiarTextoSalon(texto) {
   if (!texto) return "";
-  // Elimina menciones de salón/aula entre paréntesis o al final si vinieran pegadas en el JSON
   return String(texto)
     .replace(/\(\s*(?:sal[oó]n|aula|lab\.?|mediateca)[^)]*\)/gi, "")
     .replace(/[-–—]\s*(?:sal[oó]n|aula|lab\.?|mediateca).*$/gi, "")
@@ -632,7 +631,107 @@ function obtenerHorarioDia(item, diaBuscado) {
   return "";
 }
 
+// Procesa la estructura de bloques horarios por especialidad y semestre:
+// { nombre, turno, especialidades: { "Historia": { semestre1: [ { hora, dias: { Lunes: { materia, detalle } } } ], semestre2: [...] } } }
+function extraerDesdeEstructuraEspecialidades(json) {
+  if (!json || typeof json !== "object" || !json.especialidades || typeof json.especialidades !== "object") {
+    return null;
+  }
+
+  const registrosUnificados = [];
+
+  for (const [nombreEsp, datosEsp] of Object.entries(json.especialidades)) {
+    if (!datosEsp || typeof datosEsp !== "object") continue;
+
+    // Detecta todas las claves de semestre/período que contengan arrays de bloques horarios (ej. semestre1, semestre2, anual, etc.)
+    const clavesSemestres = Object.keys(datosEsp).filter(k => Array.isArray(datosEsp[k]));
+
+    clavesSemestres.forEach(claveSem => {
+      const bloques = datosEsp[claveSem];
+      let etiquetaSemestre = "";
+      if (normalizar(claveSem).includes("1") || normalizar(claveSem).includes("prim")) {
+        etiquetaSemestre = "1° Semestre";
+      } else if (normalizar(claveSem).includes("2") || normalizar(claveSem).includes("seg")) {
+        etiquetaSemestre = "2° Semestre";
+      } else if (normalizar(claveSem) !== "horarios" && normalizar(claveSem) !== "clases") {
+        etiquetaSemestre = claveSem;
+      }
+
+      // Agrupa todos los bloques horarios de una misma asignatura dentro de ese semestre y especialidad
+      const mapaMaterias = new Map();
+
+      bloques.forEach(bloque => {
+        if (!bloque || typeof bloque !== "object") return;
+        const hora = String(bloque.hora || bloque.horario || "").trim();
+        const diasObj = bloque.dias || bloque.Dias || {};
+
+        if (!hora || typeof diasObj !== "object") return;
+
+        for (const [diaRaw, infoCelda] of Object.entries(diasObj)) {
+          if (!infoCelda) continue;
+
+          let materia = "";
+          let detalle = "";
+
+          if (typeof infoCelda === "string") {
+            materia = infoCelda.trim();
+          } else if (typeof infoCelda === "object") {
+            materia = String(infoCelda.materia || infoCelda.asignatura || "").trim();
+            detalle = String(infoCelda.detalle || infoCelda.grupo || "").trim();
+          }
+
+          if (!materia || materia === "-") continue;
+
+          // Identificar día canónico
+          const diaCanonico = DIAS_SEMANA.find(d => normalizar(d) === normalizar(diaRaw));
+          if (!diaCanonico) continue;
+
+          const claveUnica = `${normalizar(materia)}__${normalizar(detalle)}`;
+          if (!mapaMaterias.has(claveUnica)) {
+            mapaMaterias.set(claveUnica, {
+              D_A: nombreEsp.trim(),
+              Asignatura: materia,
+              Semestre: etiquetaSemestre,
+              Grupo: detalle,
+              Horarios: {
+                Lunes: [],
+                Martes: [],
+                Miércoles: [],
+                Jueves: [],
+                Viernes: [],
+                Sábado: []
+              }
+            });
+          }
+
+          const entry = mapaMaterias.get(claveUnica);
+          if (!entry.Horarios[diaCanonico].includes(hora)) {
+            entry.Horarios[diaCanonico].push(hora);
+          }
+        }
+      });
+
+      // Convertir arrays de horas de cada día a texto limpio
+      mapaMaterias.forEach(entry => {
+        DIAS_SEMANA.forEach(d => {
+          entry[d] = entry.Horarios[d].join(" / ");
+        });
+        delete entry.Horarios;
+        registrosUnificados.push(entry);
+      });
+    });
+  }
+
+  return registrosUnificados;
+}
+
+// Convierte cualquier estructura de JSON (la nueva con "especialidades" o listas/diccionarios planos) en lista uniforme
 function aplanarEstructuraJson(json) {
+  const desdeEspecialidades = extraerDesdeEstructuraEspecialidades(json);
+  if (desdeEspecialidades !== null) {
+    return desdeEspecialidades;
+  }
+
   if (Array.isArray(json)) return json;
 
   if (json && typeof json === "object") {
@@ -810,6 +909,7 @@ function verificarSuperposicion(nuevaMateria) {
       return `La asignatura <strong>${escapeHtml(nuevaMateria.asignatura)}</strong> (${escapeHtml(nuevaMateria.nivel)}) ya fue agregada a la planilla.`;
     }
 
+    // Si pertenecen a distinto semestre (ej: 1° Semestre vs 2° Semestre), no hay superposición horaria
     if (existente.semestre && nuevaMateria.semestre && normalizar(existente.semestre) !== normalizar(nuevaMateria.semestre)) {
       continue;
     }
@@ -904,6 +1004,14 @@ function limpiarPlanilla() {
   }
 }
 
+function formatearCeldaDia(textoDia) {
+  if (!textoDia) return "";
+  return textoDia
+    .split(" / ")
+    .map(b => `<span class="celda-hora">${escapeHtml(b)}</span>`)
+    .join("");
+}
+
 function renderizarTabla() {
   const tabla = document.getElementById("tablaOrganigrama");
   const tbody = document.getElementById("cuerpoTablaOrganigrama");
@@ -926,12 +1034,12 @@ function renderizarTabla() {
         <td><span class="badge-nivel">${escapeHtml(fila.nivel)}</span></td>
         <td>${escapeHtml(fila.da)}</td>
         <td style="text-align:left; font-weight:700;">${escapeHtml(fila.asignatura)}</td>
-        <td>${fila.horarios["Lunes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Lunes"])}</span>` : ""}</td>
-        <td>${fila.horarios["Martes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Martes"])}</span>` : ""}</td>
-        <td>${fila.horarios["Miércoles"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Miércoles"])}</span>` : ""}</td>
-        <td>${fila.horarios["Jueves"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Jueves"])}</span>` : ""}</td>
-        <td>${fila.horarios["Viernes"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Viernes"])}</span>` : ""}</td>
-        <td>${fila.horarios["Sábado"] ? `<span class="celda-hora">${escapeHtml(fila.horarios["Sábado"])}</span>` : ""}</td>
+        <td>${formatearCeldaDia(fila.horarios["Lunes"])}</td>
+        <td>${formatearCeldaDia(fila.horarios["Martes"])}</td>
+        <td>${formatearCeldaDia(fila.horarios["Miércoles"])}</td>
+        <td>${formatearCeldaDia(fila.horarios["Jueves"])}</td>
+        <td>${formatearCeldaDia(fila.horarios["Viernes"])}</td>
+        <td>${formatearCeldaDia(fila.horarios["Sábado"])}</td>
         <td class="col-accion">
           <button type="button" class="btn-mini btn-red" onclick="eliminarAsignatura(${i})" title="Quitar asignatura">🗑️ Quitar</button>
         </td>
@@ -967,10 +1075,10 @@ function imprimirOrganigrama() {
 
 function escapeHtml(text) {
   return String(text || "")
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
+    .replaceAll("&","&amp;")
+    .replaceAll("<","&lt;")
+    .replaceAll(">","&gt;")
+    .replaceAll('"',"&quot;");
 }
 </script>
 
