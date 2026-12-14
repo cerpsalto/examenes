@@ -1,0 +1,1621 @@
+{
+  "nivel": "Cuarto (4°)",
+  "especialidades": {
+    "Historia": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Martes": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Miércoles": "Seminario Taller de investigación histórico educativa",
+            "Jueves": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Miércoles": "Seminario Taller de investigación histórico educativa",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Historia del Uruguay de 1930 a comienzos del s. XXI",
+            "Jueves": "innovaciones en la enseñanza de la Historia"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Jueves": "innovaciones en la enseñanza de la Historia"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Historia Universal s. XX y XXI",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Historia Universal s. XX y XXI",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Historia Universal s. XX y XXI",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Historia Universal s. XX y XXI",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Historia Universal s. XX y XXI",
+            "Martes": "Historia Universal s. XX y XXI",
+            "Miércoles": "Seminario Taller de investigación histórico educativa",
+            "Jueves": "Historia Universal s. XX y XXI",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Historia Universal s. XX y XXI",
+            "Miércoles": "Seminario Taller de investigación histórico educativa",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Historia Universal s. XX y XXI",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Miércoles": "Historia Universal s. XX y XXI",
+            "Viernes": "Seminario Taller de investigación histórico educativa"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera II"
+          }
+        }
+      ]
+    },
+    "Geografía": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Martes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Martes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {}
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Martes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Martes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {}
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera I"
+          }
+        }
+      ]
+    },
+    "Derecho - Sociología": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Sociología VI",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Sociología VI",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Sociología VI",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Sociología VI",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Sociología VI",
+            "Martes": "Derecho Laboral",
+            "Miércoles": "Derecho Comercial",
+            "Jueves": "Sociología VI",
+            "Viernes": "Derecho Comercial"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Derecho Laboral",
+            "Miércoles": "Derecho Comercial",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Derecho Comercial"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Derecho Comercial",
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Seminario de Derecho Procesal",
+            "Jueves": "Derecho Laboral"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Seminario de Derecho Procesal",
+            "Jueves": "Derecho Laboral"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Jueves": "Derecho Laboral"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Filosofía del Derecho",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Filosofía del Derecho",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Filosofía del Derecho",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Filosofía del Derecho",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Filosofía del Derecho",
+            "Martes": "Derecho Laboral",
+            "Miércoles": "Derecho Comercial",
+            "Jueves": "Filosofía del Derecho",
+            "Viernes": "Derecho Comercial"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Derecho Laboral",
+            "Miércoles": "Derecho Comercial",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Derecho Comercial"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Derecho Comercial",
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Jueves": "Derecho Laboral"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Jueves": "Derecho Laboral"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Jueves": "Derecho Laboral"
+          }
+        }
+      ]
+    },
+    "Física": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {}
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {}
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {}
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {}
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ]
+    },
+    "Química": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Físico Química I",
+            "Martes": "Química Ambiental y Toxi",
+            "Miércoles": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Físico Química I",
+            "Martes": "Química Ambiental y Toxi",
+            "Miércoles": "Didáctica III",
+            "Viernes": "Química Ambiental y Toxi"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Físico Química I",
+            "Jueves": "Físico Química I",
+            "Viernes": "Química Ambiental y Toxi"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Físico Química I",
+            "Jueves": "Físico Química I",
+            "Viernes": "Química Ambiental y Toxi"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Físico Química I",
+            "Jueves": "Físico Química I",
+            "Viernes": "Físico Química I"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Miércoles": "Metodología de la Investigación en Educación en Química",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Físico Química I"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Miércoles": "Metodología de la Investigación en Educación en Química",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Físico Química II",
+            "Martes": "Química Ambiental y Toxi",
+            "Miércoles": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Físico Química II",
+            "Martes": "Química Ambiental y Toxi",
+            "Miércoles": "Didáctica III",
+            "Viernes": "Química Ambiental y Toxi"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Físico Química II",
+            "Jueves": "Físico Química II",
+            "Viernes": "Química Ambiental y Toxi"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Físico Química II",
+            "Jueves": "Físico Química II",
+            "Viernes": "Química Ambiental y Toxi"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Físico Química II",
+            "Jueves": "Físico Química II",
+            "Viernes": "Físico Química II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Físico Química II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ]
+    },
+    "Biología": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Biología Vegetal II",
+            "Martes": "Didáctica III",
+            "Jueves": "Prácticas de observación en situaciones de enseñanza",
+            "Viernes": "Biología Evolutiva"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Biología Vegetal II",
+            "Martes": "Didáctica III",
+            "Miércoles": "Biología Evolutiva",
+            "Jueves": "Prácticas de observación en situaciones de enseñanza",
+            "Viernes": "Biología Evolutiva"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Biología Evolutiva",
+            "Jueves": "Biología Vegetal II",
+            "Viernes": "Biología Evolutiva"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Biología Vegetal II",
+            "Viernes": "Biología Vegetal II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Biología Vegetal II",
+            "Viernes": "Biología Vegetal II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Miércoles": "Biología Vegetal II",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Biología Vegetal II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Miércoles": "Biología Vegetal II",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Biología Evolutiva",
+            "Martes": "Didáctica III",
+            "Miércoles": "Biología Animal II",
+            "Viernes": "Biología Evolutiva"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Biología Evolutiva",
+            "Martes": "Didáctica III",
+            "Miércoles": "Biología Animal II",
+            "Jueves": "Biología Animal II",
+            "Viernes": "Biología Evolutiva"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Biología Animal II",
+            "Jueves": "Biología Animal II",
+            "Viernes": "Biología Evolutiva"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Biología Animal II",
+            "Viernes": "Biología Animal II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Biología Animal II",
+            "Viernes": "Biología Animal II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Biología Animal II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ]
+    },
+    "Literatura": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Metodología de la investigación Literaria",
+            "Martes": "Lengua Extranjera I",
+            "Jueves": "Metodología de la investigación Literaria"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Metodología de la investigación Literaria",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Metodología de la investigación Literaria",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Metodología de la investigación Literaria",
+            "Martes": "Literatura Uruguaya II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Metodología de la investigación Literaria",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Literatura Uruguaya II",
+            "Miércoles": "Metodología de la investigación Literaria",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Literatura Uruguaya II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Metodología de la investigación Literaria",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Literatura Uruguaya II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Literatura Uruguaya II",
+            "Jueves": "Inovación en Educación Literaria",
+            "Viernes": "Literatura Uruguaya II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Literatura Uruguaya II",
+            "Jueves": "Inovación en Educación Literaria"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Literatura Uruguaya II"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Estética Literaria",
+            "Martes": "Lengua Extranjera II",
+            "Jueves": "Estética Literaria"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Estética Literaria",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Estética Literaria",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Estética Literaria",
+            "Martes": "Literatura Iberoamericana II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Estética Literaria",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Literatura Iberoamericana II",
+            "Miércoles": "Estética Literaria",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Literatura Iberoamericana II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Estética Literaria",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Literatura Iberoamericana II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Miércoles": "Literatura Iberoamericana II",
+            "Viernes": "Literatura Iberoamericana II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Miércoles": "Literatura Iberoamericana II"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Miércoles": "Literatura Iberoamericana II"
+          }
+        }
+      ]
+    },
+    "Español": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Gramática Española IV",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Gramática Histórica IV",
+            "Jueves": "Gramática Histórica IV",
+            "Viernes": "Gramática Histórica IV"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Gramática Española IV",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Gramática Histórica IV",
+            "Jueves": "Gramática Histórica IV",
+            "Viernes": "Gramática Histórica IV"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Gramática Española IV",
+            "Martes": "Gramática Histórica IV",
+            "Miércoles": "Gramática Histórica IV",
+            "Jueves": "Gramática Histórica IV",
+            "Viernes": "Gramática Española IV"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Gramática Histórica IV",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Gramática Española IV"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Miércoles": "Estilística y Análisis de Textos",
+            "Jueves": "Estilística y Análisis de Textos",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Viernes": "Estilística y Análisis de Textos"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera I",
+            "Viernes": "Estilística y Análisis de Textos"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Gramática Española IV",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Lingûística IV",
+            "Jueves": "Lingûística IV",
+            "Viernes": "Lingûística IV"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Gramática Española IV",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Lingûística IV",
+            "Jueves": "Lingûística IV",
+            "Viernes": "Lingûística IV"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Gramática Española IV",
+            "Martes": "Lingûística IV",
+            "Miércoles": "Lingûística IV",
+            "Jueves": "Lingûística IV",
+            "Viernes": "Gramática Española IV"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Lingûística IV",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Gramática Española IV"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Lengua Extranjera II",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Lengua Extranjera II"
+          }
+        }
+      ]
+    },
+    "Inglés": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Lengua y Literatura II",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Lengua y Literatura II",
+            "Jueves": "Lengua y Cultura Inglesa IV",
+            "Viernes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Lengua y Literatura II",
+            "Martes": "Lengua Extranjera I",
+            "Miércoles": "Lengua y Literatura II",
+            "Jueves": "Lengua y Cultura Inglesa IV",
+            "Viernes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lengua y Literatura II",
+            "Martes": "Lengua y Cultura Inglesa IV",
+            "Miércoles": "Lengua y Literatura II",
+            "Jueves": "Lengua y Cultura Inglesa IV",
+            "Viernes": "Lengua Extranjera I"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Lengua y Cultura Inglesa IV",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Lengua y Literatura II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Lengua y Literatura II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Miércoles": "Didáctica de la Fonética y la Evaluación",
+            "Jueves": "Lengua y Literatura II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Miércoles": "Didáctica de la Fonética y la Evaluación",
+            "Jueves": "Lengua y Literatura II"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Lingüística II",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Lingüística II",
+            "Jueves": "Lengua y Cultura Inglesa IV",
+            "Viernes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Lingüística II",
+            "Martes": "Lengua Extranjera II",
+            "Miércoles": "Lingüística II",
+            "Jueves": "Lengua y Cultura Inglesa IV",
+            "Viernes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lingüística II",
+            "Martes": "Lengua y Cultura Inglesa IV",
+            "Miércoles": "Lingüística II",
+            "Jueves": "Lengua y Cultura Inglesa IV",
+            "Viernes": "Lengua Extranjera II"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Martes": "Lengua y Cultura Inglesa IV",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Lingüística II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Investigación Educativa Aplicada",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Lingüística II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Jueves": "Lingüística II"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Didáctica III",
+            "Jueves": "Lingüística II"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {}
+        }
+      ]
+    },
+    "Filosofía": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Miércoles": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Miércoles": "Didáctica III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Miércoles": "Didáctica III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Miércoles": "Didáctica III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ]
+    },
+    "Comunicación Visual": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Diseño IV",
+            "Martes": "Imagen A",
+            "Jueves": "Diseño IV"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Diseño IV",
+            "Martes": "Imagen A",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Diseño IV",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Diseño IV",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Imagen A",
+            "Jueves": "Imagen A",
+            "Viernes": "Imagen A"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Imagen A",
+            "Jueves": "Imagen A",
+            "Viernes": "Imagen A"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Heurística",
+            "Miércoles": "Imagen A",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Imagen A"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Heurística",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": "Diseño IV",
+            "Martes": "Imagen B",
+            "Jueves": "Diseño IV"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": "Diseño IV",
+            "Martes": "Imagen B",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Diseño IV",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Diseño IV",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Imagen B",
+            "Jueves": "Imagen B",
+            "Viernes": "Imagen B"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Miércoles": "Imagen B",
+            "Jueves": "Imagen B",
+            "Viernes": "Imagen B"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Miércoles": "Imagen B",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Imagen B"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ]
+    },
+    "Matemática": {
+      "primer_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Martes": "Análisis III",
+            "Jueves": "Análisis III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Martes": "Análisis III",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Análisis III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Análisis III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Martes": "Lenguas Extranjeras I",
+            "Miércoles": "Profundización",
+            "Jueves": "Profundización",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras I",
+            "Miércoles": "Profundización",
+            "Jueves": "Profundización",
+            "Viernes": "Profundización"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Profundización",
+            "Miércoles": "Profundización",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Profundización"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Profundización",
+            "Miércoles": "Estrategias de aprendizaje y enseñanza de la matemática",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Profundización",
+            "Miércoles": "Estrategias de aprendizaje y enseñanza de la matemática",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Martes": "Análisis III",
+            "Jueves": "Análisis III"
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Martes": "Análisis III",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Análisis III"
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Didáctica III",
+            "Jueves": "Análisis III",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Martes": "Lenguas Extranjeras II",
+            "Miércoles": "Introducción a la Topología",
+            "Jueves": "Introducción a la Topología",
+            "Viernes": "Didáctica III"
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": "Lenguas Extranjeras II",
+            "Miércoles": "Introducción a la Topología",
+            "Jueves": "Introducción a la Topología",
+            "Viernes": "Introducción a la Topología"
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": "Introducción a la Topología",
+            "Miércoles": "Introducción a la Topología",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Introducción a la Topología"
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": "Introducción a la Topología",
+            "Jueves": "Investigación Educativa Aplicada",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": "Introducción a la Topología",
+            "Viernes": "Investigación Educativa Aplicada"
+          }
+        }
+      ]
+    }
+  }
+}

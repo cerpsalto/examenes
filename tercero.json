@@ -1,0 +1,1616 @@
+{
+  "nivel": "Tercero (3°)",
+  "especialidades": {
+    "Historia": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Artes y Lenguajes Contmeporáneos",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Artes y Lenguajes Contmeporáneos",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "La Región del R. de la Plata hasta 1830",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "La Región del R. de la Plata hasta 1830",
+            "Jueves": "Artes y Lenguajes Contmeporáneos",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "La Región del R. de la Plata hasta 1830",
+            "Martes": "La Región del R. de la Plata hasta 1830",
+            "Miércoles": "La Región del R. de la Plata hasta 1830",
+            "Jueves": "La Región del R. de la Plata hasta 1830",
+            "Viernes": "Artes y Lenguajes Contmeporáneos"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "América Latina de 1830 a comienzos del siglo XXI",
+            "Martes": "La Región del R. de la Plata hasta 1830",
+            "Miércoles": "América Latina de 1830 a comienzos del siglo XXI",
+            "Jueves": "La Región del R. de la Plata hasta 1830",
+            "Viernes": "Artes y Lenguajes Contmeporáneos"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "América Latina de 1830 a comienzos del siglo XXI",
+            "Martes": "La Región del R. de la Plata hasta 1830",
+            "Miércoles": "Historiografía y Filosofía de la Historia",
+            "Jueves": "La Región del R. de la Plata hasta 1830",
+            "Viernes": "Artes y Lenguajes Contmeporáneos"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "América Latina de 1830 a comienzos del siglo XXI",
+            "Miércoles": "Historiografía y Filosofía de la Historia"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Historia Local",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Historia Local",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Historia del Uruguay de 1830 a 1930",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Historia del Uruguay de 1830 a 1930",
+            "Jueves": "Historia Local",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Historia del Uruguay de 1830 a 1930",
+            "Martes": "Historia del Uruguay de 1830 a 1930",
+            "Miércoles": "Historia del Uruguay de 1830 a 1930",
+            "Jueves": "Historia del Uruguay de 1830 a 1930",
+            "Viernes": "Historia Local"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "América Latina de 1830 a comienzos del siglo XXI",
+            "Martes": "Historia del Uruguay de 1830 a 1930",
+            "Miércoles": "América Latina de 1830 a comienzos del siglo XXI",
+            "Jueves": "Historia del Uruguay de 1830 a 1930",
+            "Viernes": "Historia Local"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "América Latina de 1830 a comienzos del siglo XXI",
+            "Martes": "Historia del Uruguay de 1830 a 1930",
+            "Miércoles": "América Latina de 1830 a comienzos del siglo XXI",
+            "Jueves": "Historia del Uruguay de 1830 a 1930",
+            "Viernes": "Historia Local"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "América Latina de 1830 a comienzos del siglo XXI",
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Geografía": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {}
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {}
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {}
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {}
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {}
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {}
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {}
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Derecho - Sociología": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Sociología V",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Sociología V",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Sociología V",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Derecho internacional Público",
+            "Jueves": "Sociología V",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Sociología V",
+            "Martes": "Derecho Privado II",
+            "Miércoles": "Derecho internacional Público",
+            "Jueves": "Derecho Privado II",
+            "Viernes": "Derecho Privado II"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Derecho internacional Público",
+            "Martes": "Derecho Privado II",
+            "Miércoles": "Derecho internacional Público",
+            "Jueves": "Derecho Privado II",
+            "Viernes": "Derecho Privado II"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Derecho internacional Público",
+            "Martes": "Derecho Privado II",
+            "Jueves": "Derecho Privado II",
+            "Viernes": "Tecnologías de la Información y el Derecho"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Derecho internacional Público",
+            "Martes": "Tecnologías de la Información y el Derecho",
+            "Jueves": "Tecnologías de la Información y el Derecho",
+            "Viernes": "Tecnologías de la Información y el Derecho"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Tecnologías de la Información y el Derecho",
+            "Jueves": "Tecnologías de la Información y el Derecho"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Sociología V",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Sociología V",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Sociología V",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Derecho Penal",
+            "Jueves": "Sociología V",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Sociología V",
+            "Martes": "Derecho Penal",
+            "Miércoles": "Derecho Penal",
+            "Jueves": "La ev. Histórica de la terminología jurídica",
+            "Viernes": "Derecho Penal"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "La ev. Histórica de la terminología jurídica",
+            "Martes": "Derecho Penal",
+            "Miércoles": "Seminario de derechos humanos",
+            "Jueves": "La ev. Histórica de la terminología jurídica",
+            "Viernes": "Derecho Penal"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "La ev. Histórica de la terminología jurídica",
+            "Martes": "Derecho Penal",
+            "Miércoles": "Seminario de derechos humanos",
+            "Jueves": "La ev. Histórica de la terminología jurídica",
+            "Viernes": "Derecho Penal"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Inglés": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Lengua y Cultura Inglesa III",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Lengua y Cultura Inglesa III",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Lengua y Cultura Inglesa III",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Taller de enseñanza por competencias",
+            "Jueves": "Lengua y Cultura Inglesa III",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Lengua y Cultura Inglesa III",
+            "Martes": "Lingüística I",
+            "Miércoles": "Taller de enseñanza por competencias",
+            "Jueves": "Lingüística I",
+            "Viernes": "Taller de enseñanza por competencias"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Lingüística I",
+            "Martes": "Lingüística I",
+            "Miércoles": "Taller de enseñanza por competencias",
+            "Jueves": "Lingüística I",
+            "Viernes": "Taller de enseñanza por competencias"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Lingüística I",
+            "Martes": "Lingüística I",
+            "Miércoles": "Lingüística I",
+            "Jueves": "Lingüística I",
+            "Viernes": "Taller de enseñanza por competencias"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Miércoles": "Lingüística I"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Lengua y Cultura Inglesa III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Lengua y Cultura Inglesa III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Lengua y Cultura Inglesa III",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Taller de escritura académica en inglés",
+            "Jueves": "Lengua y Cultura Inglesa III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Lengua y Cultura Inglesa III",
+            "Martes": "Lengua y Literatura I",
+            "Miércoles": "Taller de escritura académica en inglés",
+            "Jueves": "Lengua y Literatura I",
+            "Viernes": "Taller de escritura académica en inglés"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Lengua y Literatura I",
+            "Martes": "Lengua y Literatura I",
+            "Miércoles": "Taller de escritura académica en inglés",
+            "Jueves": "Lengua y Literatura I",
+            "Viernes": "Taller de escritura académica en inglés"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Martes": "Lengua y Literatura I",
+            "Miércoles": "Didáctica de la Lengua y la Evaluación",
+            "Jueves": "Lengua y Literatura I",
+            "Viernes": "Taller de escritura académica en inglés"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Lengua y Literatura I",
+            "Martes": "Investigación Educativa",
+            "Miércoles": "Didáctica de la Lengua y la Evaluación",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Lengua y Literatura I",
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Literatura": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Literatura Iberoamericana I",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Literatura Iberoamericana I",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Literatura Universal II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Literatura y lenguaje digital",
+            "Jueves": "Literatura Iberoamericana I",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Literatura Universal II",
+            "Martes": "Literatura y lenguaje digital",
+            "Miércoles": "Literatura y lenguaje digital",
+            "Jueves": "Literatura Universal II",
+            "Viernes": "Literatura Iberoamericana I"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Literatura Iberoamericana I",
+            "Martes": "Literatura y lenguaje digital",
+            "Miércoles": "Literatura y lenguaje digital",
+            "Jueves": "Literatura Universal II",
+            "Viernes": "Literatura Iberoamericana I"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Literatura Iberoamericana I",
+            "Martes": "Literatura y lenguaje digital",
+            "Miércoles": "Literatura Universal II",
+            "Jueves": "Literatura Universal II",
+            "Viernes": "Literatura Iberoamericana I"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Miércoles": "Literatura Universal II",
+            "Jueves": "Escritura y texto literario en educación media"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Miércoles": "Literatura Universal II",
+            "Jueves": "Escritura y texto literario en educación media"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Lieratura Española III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Lieratura Española III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Literatura Uruguaya I",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Narrativa Transmedia",
+            "Jueves": "Lieratura Española III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Literatura Uruguaya I",
+            "Martes": "Narrativa Transmedia",
+            "Miércoles": "Narrativa Transmedia",
+            "Jueves": "Literatura Uruguaya I",
+            "Viernes": "Lieratura Española III"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Lieratura Española III",
+            "Martes": "Narrativa Transmedia",
+            "Miércoles": "Narrativa Transmedia",
+            "Jueves": "Literatura Uruguaya I",
+            "Viernes": "Lieratura Española III"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Lieratura Española III",
+            "Martes": "Narrativa Transmedia",
+            "Miércoles": "Literatura Uruguaya I",
+            "Jueves": "Literatura Uruguaya I",
+            "Viernes": "Lieratura Española III"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Miércoles": "Literatura Uruguaya I",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Miércoles": "Literatura Uruguaya I",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Español": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {}
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {}
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {}
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {}
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {}
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {}
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {}
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Física": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {}
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {}
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {}
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Martes": "Epistemología de la Educación",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {}
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {}
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {}
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {}
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Miércoles": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Miércoles": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Biología": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Ecología",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Biología Animal I",
+            "Viernes": "Biología Animal I"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Ecología",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Biología Animal I",
+            "Viernes": "Biología Animal I"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Ecología",
+            "Martes": "Ecología",
+            "Miércoles": "Biología Animal I",
+            "Jueves": "Biología Animal I",
+            "Viernes": "Biología Animal I"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Ecología",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Biología Animal I",
+            "Jueves": "Tecnologías educativas para la ens. de Cs. Biol.",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Biología Animal I",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Tecnologías educativas para la ens. de Cs. Biol.",
+            "Jueves": "Tecnologías educativas para la ens. de Cs. Biol.",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Biología Animal I",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Tecnologías educativas para la ens. de Cs. Biol.",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Viernes": "Tecnologías educativas para la ens. de Cs. Biol."
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Viernes": "Tecnologías educativas para la ens. de Cs. Biol."
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Ecología",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Biología Vegetal I",
+            "Viernes": "Biología Vegetal I"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Ecología",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Biología Vegetal I",
+            "Viernes": "Biología Vegetal I"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Ecología",
+            "Martes": "Ecología",
+            "Miércoles": "Biología Vegetal I",
+            "Jueves": "Biología Vegetal I",
+            "Viernes": "Biología Vegetal I"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Ecología",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Biología Vegetal I",
+            "Jueves": "Lectura y escritura académica en tutoría de pasantías",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Biología Vegetal I",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Lectura y escritura académica en tutoría de pasantías",
+            "Jueves": "Lectura y escritura académica en tutoría de pasantías",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Biología Vegetal I",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Lectura y escritura académica en tutoría de pasantías",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Martes": "Investigación en la enseñanza de las ciencias biologicas",
+            "Miércoles": "Investigación Educativa",
+            "Viernes": "Lectura y escritura académica en tutoría de pasantías"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Martes": "Investigación en la enseñanza de las ciencias biologicas",
+            "Miércoles": "Investigación Educativa",
+            "Viernes": "Lectura y escritura académica en tutoría de pasantías"
+          }
+        }
+      ]
+    },
+    "Química": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Recursos y modelado computaciónal en Química",
+            "Martes": "Química de las biomoléculas",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Química de las biomoléculas",
+            "Viernes": "Recursos y modelado computaciónal en Química"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Recursos y modelado computaciónal en Química",
+            "Martes": "Química de las biomoléculas",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Química de las biomoléculas",
+            "Viernes": "Recursos y modelado computaciónal en Química"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Recursos y modelado computaciónal en Química",
+            "Martes": "Química de las biomoléculas",
+            "Miércoles": "Química inorgánica I",
+            "Jueves": "Química de las biomoléculas",
+            "Viernes": "Recursos y modelado computaciónal en Química"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Química inorgánica I",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Química inorgánica I",
+            "Jueves": "Química inorgánica I",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Química inorgánica I",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Química inorgánica I",
+            "Jueves": "Química inorgánica I",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Química inorgánica I",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Química inorgánica I",
+            "Jueves": "Química inorgánica I",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Didáctica II"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Lenguaje de la Química",
+            "Martes": "Química de las biomoléculas",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Química de las biomoléculas",
+            "Viernes": "Lenguaje de la Química"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Lenguaje de la Química",
+            "Martes": "Química de las biomoléculas",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Química de las biomoléculas",
+            "Viernes": "Lenguaje de la Química"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Lenguaje de la Química",
+            "Martes": "Química de las biomoléculas",
+            "Miércoles": "Química inorgánica II",
+            "Jueves": "Química de las biomoléculas",
+            "Viernes": "Lenguaje de la Química"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Química inorgánica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Química inorgánica II",
+            "Jueves": "Química inorgánica II",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Química inorgánica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Química inorgánica II",
+            "Jueves": "Química inorgánica II",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Química inorgánica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Química inorgánica II",
+            "Jueves": "Química inorgánica II",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Martes": "Didáctica II",
+            "Miércoles": "Investigación Educativa",
+            "Viernes": "Prácticas inclusivas en educación en Química"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Martes": "Didáctica II",
+            "Miércoles": "Investigación Educativa",
+            "Viernes": "Prácticas inclusivas en educación en Química"
+          }
+        }
+      ]
+    },
+    "Matemática": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Análisis II",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Probalidad y Estadística I",
+            "Viernes": "Probalidad y Estadística I"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Análisis II",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Probalidad y Estadística I",
+            "Viernes": "Probalidad y Estadística I"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Probalidad y Estadística I",
+            "Martes": "Análisis II",
+            "Miércoles": "Análisis II",
+            "Jueves": "Probalidad y Estadística I",
+            "Viernes": "Probalidad y Estadística I"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Probalidad y Estadística I",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Análisis II",
+            "Jueves": "Lenguaje en resolución de problemas",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Lenguaje en resolución de problemas",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Probalidad y Estadística I",
+            "Jueves": "Lenguaje en resolución de problemas",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Lenguaje en resolución de problemas",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Probalidad y Estadística I",
+            "Jueves": "Lenguaje en resolución de problemas",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Lenguaje en resolución de problemas"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Análisis II",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Probalidad y Estadística II",
+            "Viernes": "Probalidad y Estadística II"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Análisis II",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Probalidad y Estadística II",
+            "Viernes": "Probalidad y Estadística II"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Probalidad y Estadística II",
+            "Martes": "Análisis II",
+            "Miércoles": "Análisis II",
+            "Jueves": "Probalidad y Estadística II",
+            "Viernes": "Probalidad y Estadística II"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Probalidad y Estadística II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Análisis II",
+            "Jueves": "Lenguaje en las aplicaciones Matemáticas",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Lenguaje en las aplicaciones Matemáticas",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Probalidad y Estadística II",
+            "Jueves": "Lenguaje en las aplicaciones Matemáticas",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Lenguaje en las aplicaciones Matemáticas",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Probalidad y Estadística II",
+            "Jueves": "Lenguaje en las aplicaciones Matemáticas",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Lenguaje en las aplicaciones Matemáticas",
+            "Martes": "Investigación Educativa",
+            "Miércoles": "Evolución del Pensamiento matemático",
+            "Jueves": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Investigación Educativa",
+            "Miércoles": "Evolución del Pensamiento matemático",
+            "Jueves": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Comunicación Visual": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Diseño III",
+            "Martes": "Diseño III",
+            "Miércoles": "Diseño III",
+            "Jueves": "Diseño III",
+            "Viernes": "Teorías de las Artes"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Diseño III",
+            "Martes": "Diseño III",
+            "Miércoles": "Diseño III",
+            "Jueves": "Diseño III",
+            "Viernes": "Teorías de las Artes"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Teorías de las Artes",
+            "Martes": "Diseño III",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Diseño III",
+            "Viernes": "Teorías de las Artes"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Teorías de las Artes",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Técnicas y recursos de la Plástica",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Técnicas y recursos de la Plástica",
+            "Jueves": "Técnicas y recursos de la Plástica",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Epistemología de la Educación",
+            "Miércoles": "Técnicas y recursos de la Plástica",
+            "Jueves": "Técnicas y recursos de la Plástica",
+            "Viernes": "Epistemología de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Martes": "Gramática del lenguaje visual",
+            "Miércoles": "Técnicas y recursos de la Plástica"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Martes": "Gramática del lenguaje visual"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {
+            "Lunes": "Imagen III",
+            "Martes": "Imagen III",
+            "Miércoles": "Imagen III",
+            "Jueves": "Técnicas y recursos de Medios de la Visualidad",
+            "Viernes": "Teorías de las Artes"
+          }
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Imagen III",
+            "Martes": "Imagen III",
+            "Miércoles": "Imagen III",
+            "Jueves": "Técnicas y recursos de Medios de la Visualidad",
+            "Viernes": "Teorías de las Artes"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Teorías de las Artes",
+            "Martes": "Imagen III",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Técnicas y recursos de Medios de la Visualidad",
+            "Viernes": "Teorías de las Artes"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Lunes": "Teorías de las Artes",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Didáctica II",
+            "Jueves": "Técnicas y recursos de Medios de la Visualidad",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Técnicas y recursos de Medios de la Visualidad",
+            "Jueves": "Imagen III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Filosofía de la Educación",
+            "Miércoles": "Técnicas y recursos de Medios de la Visualidad",
+            "Jueves": "Imagen III",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Miércoles": "Investigación Educativa",
+            "Jueves": "Imagen III"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Miércoles": "Investigación Educativa"
+          }
+        }
+      ]
+    },
+    "Filosofía": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {}
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {}
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {}
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {}
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {}
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {}
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 07:55",
+          "dias": {}
+        },
+        {
+          "hora": "07:55 a 08:40",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "08:50 a 09:35",
+          "dias": {
+            "Lunes": "Didáctica II",
+            "Martes": "Didáctica II"
+          }
+        },
+        {
+          "hora": "09:35 a 10:20",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "10:30 a 11:15",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "11:15 a 12:00",
+          "dias": {
+            "Martes": "Filosofía de la Educación",
+            "Viernes": "Filosofía de la Educación"
+          }
+        },
+        {
+          "hora": "12:10 a 12:55",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Miércoles": "Investigación Educativa"
+          }
+        },
+        {
+          "hora": "12:55 a 13:40",
+          "dias": {
+            "Lunes": "Investigación Educativa",
+            "Miércoles": "Investigación Educativa"
+          }
+        }
+      ]
+    }
+  }
+}
