@@ -72,7 +72,7 @@ body{
 .filtros-fila{
   display: flex;
   gap: 16px;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
 }
 
@@ -126,6 +126,84 @@ select:focus, input[type="text"]:focus{
   outline: none;
   border-color: #0099cc;
   box-shadow: 0 0 0 3px rgba(0, 153, 204, 0.15);
+}
+
+/* DESPLEGABLE MULTI-SELECCIÓN PARA COMPARTIR ESPECIALIDADES */
+.multi-select-box{
+  position: relative;
+  width: 100%;
+}
+
+.multi-select-trigger{
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #9ed8ef;
+  font-size: 13px;
+  background: #ffffff;
+  color: #003b57;
+  width: 100%;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.multi-select-trigger:disabled{
+  background: #eaf3f8;
+  color: #7a99ab;
+  cursor: not-allowed;
+  border-color: #cde6f5;
+}
+
+.multi-select-trigger:not(:disabled):hover{
+  border-color: #0099cc;
+}
+
+.multi-select-dropdown{
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1.5px solid #0099cc;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(7, 59, 86, 0.18);
+  max-height: 220px;
+  overflow-y: auto;
+  z-index: 500;
+  padding: 6px;
+  display: none;
+}
+
+.multi-select-dropdown.abierto{
+  display: block;
+}
+
+.multi-option-item{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #073b56;
+  cursor: pointer;
+}
+
+.multi-option-item:hover{
+  background: #eef8fd;
+}
+
+.multi-option-item input[type="checkbox"]{
+  width: 15px;
+  height: 15px;
+  accent-color: #0099cc;
+  cursor: pointer;
+  margin: 0;
 }
 
 .acciones-fila{
@@ -258,26 +336,6 @@ table.tabla-horarios tbody tr:nth-child(even){
   font-size: 11px;
   font-weight: 700;
   display: inline-block;
-}
-
-.badge-comparte{
-  display: inline-block;
-  margin-top: 4px;
-  background: #e6f4ea;
-  color: #137333;
-  border: 1px solid #b7dfbe;
-  padding: 2px 7px;
-  border-radius: 5px;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.badge-especifica{
-  display: inline-block;
-  margin-top: 4px;
-  color: #5f7a8a;
-  font-size: 11px;
-  font-weight: 600;
 }
 
 .celda-hora{
@@ -509,9 +567,9 @@ table.tabla-horarios tbody tr:nth-child(even){
   table.tabla-print th:nth-child(1),
   table.tabla-print td:nth-child(1){ width: 9%; }   /* Nivel */
   table.tabla-print th:nth-child(2),
-  table.tabla-print td:nth-child(2){ width: 12%; }  /* D.A. */
+  table.tabla-print td:nth-child(2){ width: 14%; }  /* Especialidad */
   table.tabla-print th:nth-child(3),
-  table.tabla-print td:nth-child(3){ width: 22%; text-align: left; } /* Asignatura + Comparte */
+  table.tabla-print td:nth-child(3){ width: 20%; text-align: left; } /* Asignatura */
   table.tabla-print th:nth-child(4),
   table.tabla-print td:nth-child(4),
   table.tabla-print th:nth-child(5),
@@ -525,14 +583,6 @@ table.tabla-horarios tbody tr:nth-child(even){
   table.tabla-print th:nth-child(9),
   table.tabla-print td:nth-child(9){ width: 7%; }   /* Sáb */
 
-  .print-comparte-nota{
-    display: block;
-    font-size: 7px;
-    font-weight: 700;
-    margin-top: 2px;
-    border-top: 0.5px solid #666666;
-    padding-top: 1px;
-  }
   .print-bloque-hora{
     display: block;
     font-weight: 700;
@@ -610,7 +660,7 @@ table.tabla-horarios tbody tr:nth-child(even){
 
       <div class="filtros-fila">
         <div class="filtro-item">
-          <label for="selectorDA">4. Departamento Académico / Especialidad:</label>
+          <label for="selectorDA">4. Especialidad:</label>
           <select id="selectorDA" disabled onchange="poblarAsignaturasPorDA()">
             <option value="">Primero elija el nivel</option>
           </select>
@@ -619,15 +669,19 @@ table.tabla-horarios tbody tr:nth-child(even){
         <div class="filtro-item" style="flex: 1.3;">
           <label for="selectorAsignatura">5. Asignatura / Unidad Curricular:</label>
           <select id="selectorAsignatura" disabled onchange="habilitarBotonAgregar()">
-            <option value="">Primero elija departamento</option>
+            <option value="">Primero elija especialidad</option>
           </select>
         </div>
 
         <div class="filtro-item">
-          <label for="selectorComparte">6. Comparte Grupo <span class="tag-opcional">(Opcional)</span>:</label>
-          <select id="selectorComparte" disabled>
-            <option value="">Específica (No comparte)</option>
-          </select>
+          <label>6. Comparte Grupo <span class="tag-opcional">(Opcional)</span>:</label>
+          <div class="multi-select-box" id="boxComparte">
+            <button type="button" id="btnComparteTrigger" class="multi-select-trigger" disabled onclick="toggleDropdownComparte()">
+              <span id="lblComparteSeleccion" style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Específica</span>
+              <span style="font-size:10px;">▼</span>
+            </button>
+            <div id="dropdownComparte" class="multi-select-dropdown"></div>
+          </div>
         </div>
       </div>
 
@@ -660,8 +714,8 @@ table.tabla-horarios tbody tr:nth-child(even){
       <thead>
         <tr>
           <th>Nivel / Año</th>
-          <th>D.A. / Especialidad</th>
-          <th>Asignatura / Modalidad</th>
+          <th>Especialidad</th>
+          <th>Asignatura</th>
           <th>Lunes</th>
           <th>Martes</th>
           <th>Miércoles</th>
@@ -705,6 +759,43 @@ let asignaturasSeleccionadas = [];
 const DIAS_SEMANA = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
 
 document.getElementById("lblFechaEmision").textContent = new Date().toLocaleDateString("es-ES");
+
+// Cerrar menú desplegable de especialidades compartidas al hacer clic fuera
+document.addEventListener("click", function(e) {
+  const box = document.getElementById("boxComparte");
+  const dropdown = document.getElementById("dropdownComparte");
+  if (box && dropdown && !box.contains(e.target)) {
+    dropdown.classList.remove("abierto");
+  }
+});
+
+function toggleDropdownComparte() {
+  const btn = document.getElementById("btnComparteTrigger");
+  if (btn.disabled) return;
+  document.getElementById("dropdownComparte").classList.toggle("abierto");
+}
+
+function obtenerEspecialidadesCompartidasSeleccionadas() {
+  const checks = document.querySelectorAll('#dropdownComparte input[type="checkbox"]:checked');
+  return Array.from(checks).map(ch => ch.value);
+}
+
+function actualizarTextoComparte() {
+  const seleccionadas = obtenerEspecialidadesCompartidasSeleccionadas();
+  const lbl = document.getElementById("lblComparteSeleccion");
+  if (seleccionadas.length === 0) {
+    lbl.textContent = "Específica";
+  } else {
+    lbl.textContent = seleccionadas.join(" / ");
+  }
+}
+
+function limpiarSeleccionComparte() {
+  const checks = document.querySelectorAll('#dropdownComparte input[type="checkbox"]');
+  checks.forEach(ch => { ch.checked = false; });
+  actualizarTextoComparte();
+  document.getElementById("dropdownComparte").classList.remove("abierto");
+}
 
 function actualizarCabeceraDocente() {
   const nombre = document.getElementById("nombreDocente").value.trim();
@@ -944,16 +1035,19 @@ async function cargarJsonPorNivel() {
   const archivoJson = document.getElementById("selectorNivel").value;
   const selDA = document.getElementById("selectorDA");
   const selAsig = document.getElementById("selectorAsignatura");
-  const selComparte = document.getElementById("selectorComparte");
+  const btnComparte = document.getElementById("btnComparteTrigger");
+  const dropdownComparte = document.getElementById("dropdownComparte");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
   const estado = document.getElementById("estadoJson");
 
-  selDA.innerHTML = '<option value="">Seleccione Departamento</option>';
+  selDA.innerHTML = '<option value="">Seleccione Especialidad</option>';
   selDA.disabled = true;
-  selAsig.innerHTML = '<option value="">Primero elija departamento</option>';
+  selAsig.innerHTML = '<option value="">Primero elija especialidad</option>';
   selAsig.disabled = true;
-  selComparte.innerHTML = '<option value="">Específica (No comparte)</option>';
-  selComparte.disabled = true;
+  dropdownComparte.innerHTML = "";
+  dropdownComparte.classList.remove("abierto");
+  btnComparte.disabled = true;
+  document.getElementById("lblComparteSeleccion").textContent = "Específica";
   btnAgregar.disabled = true;
   datosNivelActual = [];
   especialidadesNivelActual = [];
@@ -1007,27 +1101,38 @@ async function cargarJsonPorNivel() {
 function poblarAsignaturasPorDA() {
   const daSeleccionado = document.getElementById("selectorDA").value;
   const selAsig = document.getElementById("selectorAsignatura");
-  const selComparte = document.getElementById("selectorComparte");
+  const btnComparte = document.getElementById("btnComparteTrigger");
+  const dropdownComparte = document.getElementById("dropdownComparte");
   const btnAgregar = document.getElementById("btnAgregarAsignatura");
 
   selAsig.innerHTML = '<option value="">Seleccione Asignatura</option>';
   selAsig.disabled = true;
-  selComparte.innerHTML = '<option value="">Específica (No comparte)</option>';
-  selComparte.disabled = true;
+  dropdownComparte.innerHTML = "";
+  dropdownComparte.classList.remove("abierto");
+  btnComparte.disabled = true;
+  document.getElementById("lblComparteSeleccion").textContent = "Específica";
   btnAgregar.disabled = true;
 
   if (!daSeleccionado) return;
 
-  // Poblar selector opcional "Comparte Grupo" con las demás especialidades del nivel
+  // Poblar casillas múltiples con las demás especialidades del nivel
+  let hayOtras = false;
   especialidadesNivelActual.forEach(esp => {
     if (esp !== daSeleccionado) {
-      const optComp = document.createElement("option");
-      optComp.value = esp;
-      optComp.textContent = `Comparte con: ${esp}`;
-      selComparte.appendChild(optComp);
+      hayOtras = true;
+      const labelItem = document.createElement("label");
+      labelItem.className = "multi-option-item";
+      labelItem.innerHTML = `
+        <input type="checkbox" value="${escapeHtml(esp)}" onchange="actualizarTextoComparte()">
+        <span>${escapeHtml(esp)}</span>
+      `;
+      dropdownComparte.appendChild(labelItem);
     }
   });
-  selComparte.disabled = false;
+
+  if (hayOtras) {
+    btnComparte.disabled = false;
+  }
 
   const filtradas = datosNivelActual
     .map((item, idx) => ({ item, idx }))
@@ -1131,11 +1236,13 @@ function agregarAsignaturaAPlanilla() {
   const idx = document.getElementById("selectorAsignatura").value;
   if (idx === "") return;
 
-  const comparteCon = document.getElementById("selectorComparte").value.trim();
+  const compartidas = obtenerEspecialidadesCompartidasSeleccionadas();
 
   const itemRaw = datosNivelActual[idx];
   const nivelTexto = selNivel.options[selNivel.selectedIndex].text;
-  const daTexto = obtenerDA(itemRaw);
+  const daBase = obtenerDA(itemRaw);
+  const todasEspecialidades = [daBase, ...compartidas].join(" / ");
+
   const semTexto = obtenerSemestre(itemRaw);
   const grupoTexto = obtenerGrupo(itemRaw);
   const baseAsig = obtenerAsignatura(itemRaw);
@@ -1152,10 +1259,10 @@ function agregarAsignaturaAPlanilla() {
 
   const nuevaEntrada = {
     nivel: nivelTexto,
-    da: daTexto,
+    da: daBase,
+    especialidadMostrada: todasEspecialidades,
     semestre: semTexto,
     asignatura: asigTexto,
-    comparteCon: comparteCon,
     horarios
   };
 
@@ -1167,8 +1274,7 @@ function agregarAsignaturaAPlanilla() {
   }
 
   asignaturasSeleccionadas.push(nuevaEntrada);
-  // Restablecer opción de compartir a "Específica" para la próxima carga
-  document.getElementById("selectorComparte").value = "";
+  limpiarSeleccionComparte();
   renderizarTabla();
 }
 
@@ -1214,18 +1320,11 @@ function renderizarTabla() {
 
   let html = "";
   asignaturasSeleccionadas.forEach((fila, i) => {
-    const etiquetaModalidad = fila.comparteCon
-      ? `<span class="badge-comparte">Comparte con: ${escapeHtml(fila.comparteCon)}</span>`
-      : `<span class="badge-especifica">Específica</span>`;
-
     html += `
       <tr>
         <td><span class="badge-nivel">${escapeHtml(fila.nivel)}</span></td>
-        <td>${escapeHtml(fila.da)}</td>
-        <td style="text-align:left; font-weight:700;">
-          <div>${escapeHtml(fila.asignatura)}</div>
-          ${etiquetaModalidad}
-        </td>
+        <td style="font-weight:600;">${escapeHtml(fila.especialidadMostrada)}</td>
+        <td style="text-align:left; font-weight:700;">${escapeHtml(fila.asignatura)}</td>
         <td>${formatearCeldaDia(fila.horarios["Lunes"])}</td>
         <td>${formatearCeldaDia(fila.horarios["Martes"])}</td>
         <td>${formatearCeldaDia(fila.horarios["Miércoles"])}</td>
@@ -1255,18 +1354,11 @@ function formatearCeldaPrint(textoDia) {
 function construirCopiaImpresion(etiquetaCopia, nombre, cedula, fecha, tituloFirma, subtituloFirma) {
   let filasHtml = "";
   asignaturasSeleccionadas.forEach(fila => {
-    const notaComparte = fila.comparteCon
-      ? `<span class="print-comparte-nota">Comparte con: ${escapeHtml(fila.comparteCon)}</span>`
-      : "";
-
     filasHtml += `
       <tr>
         <td style="font-weight:700;">${escapeHtml(fila.nivel)}</td>
-        <td>${escapeHtml(fila.da)}</td>
-        <td style="font-weight:700;">
-          ${escapeHtml(fila.asignatura)}
-          ${notaComparte}
-        </td>
+        <td style="font-weight:600;">${escapeHtml(fila.especialidadMostrada)}</td>
+        <td style="font-weight:700;">${escapeHtml(fila.asignatura)}</td>
         <td>${formatearCeldaPrint(fila.horarios["Lunes"])}</td>
         <td>${formatearCeldaPrint(fila.horarios["Martes"])}</td>
         <td>${formatearCeldaPrint(fila.horarios["Miércoles"])}</td>
@@ -1303,7 +1395,7 @@ function construirCopiaImpresion(etiquetaCopia, nombre, cedula, fecha, tituloFir
           <thead>
             <tr>
               <th>Nivel</th>
-              <th>D.A.</th>
+              <th>Especialidad</th>
               <th>Asignatura</th>
               <th>Lun</th>
               <th>Mar</th>
