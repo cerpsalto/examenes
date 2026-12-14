@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Organigrama Horario Docente</title>
+<title>Organigrama horario docente</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <style>
@@ -506,7 +506,7 @@ table.tabla-horarios tbody tr:nth-child(even){
   table.tabla-horarios th,
   table.tabla-horarios td{
     border: 1px solid #000000 !important;
-    padding: 5px 4px !important;
+    padding: 5px 3px !important;
     font-size: 9.5px !important;
     color: #000000 !important;
     word-wrap: break-word;
@@ -519,14 +519,16 @@ table.tabla-horarios tbody tr:nth-child(even){
   }
   table.tabla-horarios th{
     color: #000000 !important;
-    font-size: 9px !important;
+    font-size: 8.5px !important;
+    white-space: nowrap !important;
+    padding: 5px 2px !important;
   }
   table.tabla-horarios th:nth-child(1),
   table.tabla-horarios td:nth-child(1){ width: 10%; } /* Nivel */
   table.tabla-horarios th:nth-child(2),
-  table.tabla-horarios td:nth-child(2){ width: 15%; } /* Especialidad */
+  table.tabla-horarios td:nth-child(2){ width: 14%; } /* Especialidad */
   table.tabla-horarios th:nth-child(3),
-  table.tabla-horarios td:nth-child(3){ width: 21%; } /* Asignatura */
+  table.tabla-horarios td:nth-child(3){ width: 20%; } /* Asignatura */
   table.tabla-horarios th:nth-child(4),
   table.tabla-horarios td:nth-child(4),
   table.tabla-horarios th:nth-child(5),
@@ -538,7 +540,7 @@ table.tabla-horarios tbody tr:nth-child(even){
   table.tabla-horarios th:nth-child(8),
   table.tabla-horarios td:nth-child(8){ width: 9.5%; } /* Lun-Vie */
   table.tabla-horarios th:nth-child(9),
-  table.tabla-horarios td:nth-child(9){ width: 6.5%; } /* Sáb */
+  table.tabla-horarios td:nth-child(9){ width: 8.5%; } /* Sáb. */
 
   .badge-nivel{
     background: transparent !important;
@@ -583,7 +585,7 @@ table.tabla-horarios tbody tr:nth-child(even){
     <div class="encabezado">
       <div class="brand-header">
         <img src="cero.jpg" alt="Logo CeRP" class="logo-cerp">
-        <div class="title">Organigrama y Selección Horaria Docente</div>
+        <div class="title">Organigrama horario docente</div>
       </div>
       <div style="display:flex; gap:8px;">
         <button type="button" class="btn btn-outline-blue" onclick="limpiarPlanilla()">Limpiar Planilla</button>
@@ -679,7 +681,7 @@ table.tabla-horarios tbody tr:nth-child(even){
           <th>Miércoles</th>
           <th>Jueves</th>
           <th>Viernes</th>
-          <th>Sábado</th>
+          <th>Sáb.</th>
           <th class="col-accion">Acción</th>
         </tr>
       </thead>
@@ -893,8 +895,6 @@ function extraerDesdeEstructuraEspecialidades(json) {
           const diaCanonico = DIAS_SEMANA.find(d => normalizar(d) === normalizar(diaRaw));
           if (!diaCanonico) continue;
 
-          // Agrupar exclusivamente por nombre normalizado de la asignatura
-          // (ignorando salón, docente o detalles extra del JSON)
           const claveUnica = normalizar(materia);
           if (!mapaMaterias.has(claveUnica)) {
             mapaMaterias.set(claveUnica, {
@@ -929,8 +929,6 @@ function extraerDesdeEstructuraEspecialidades(json) {
       });
     });
 
-    // Si la misma materia (ej: "Pedagogía" o "Psicología de la Educación" sin I/II)
-    // aparece en 1° y 2° semestre, se fusiona como "Anual"
     const mapaFusionAnual = new Map();
 
     registrosPorSemestre.forEach(reg => {
