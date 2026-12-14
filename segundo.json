@@ -1,0 +1,2058 @@
+{
+  "nombre": "2.° Año — Vespertino (Todas las Especialidades)",
+  "turno": "Vespertino",
+  "especialidades": {
+    "Historia": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD HISTORIA",
+      "infoSem1": "PRIMER SEMESTRE SALON 2",
+      "infoSem2": "SEGUNDO SEMESTRE SALÓN 2",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "H-G-D" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "H-G-D" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "H-G-D" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" },
+            "Martes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" },
+            "Martes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" },
+            "Martes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" },
+            "Miércoles": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Jueves": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Jueves": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Viernes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Jueves": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Viernes": { "materia": "Historia Universal S. XVII, XVIII y XIX", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "H-G-D" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "H-G-D" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "H-G-D" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "H-G-D" },
+            "Jueves": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "H-G-D" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "H-G-D" },
+            "Jueves": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Martes": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Martes": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "H-G-D / César Paulino" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Martes": { "materia": "Historia de la Expresiones Artísticas", "detalle": "" },
+            "Miércoles": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Jueves": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Jueves": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Jueves": { "materia": "América y América Latina hasta 1830", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Geografía": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD GEOGRAFÍA",
+      "infoSem1": "PRIMER SEMESTRE SALON 8",
+      "infoSem2": "SEGUNDO SEMESTRE SALON 8",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Martes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Martes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Cartografía y SIG", "detalle": "" },
+            "Martes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Miércoles": { "materia": "Cartografía y SIG", "detalle": "" },
+            "Jueves": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Cartografía y SIG", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Cartografía y SIG", "detalle": "" },
+            "Jueves": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Viernes": { "materia": "Cartografía y SIG", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Cartografía y SIG", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Cartografía y SIG", "detalle": "" },
+            "Jueves": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Viernes": { "materia": "Cartografía y SIG", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Geografía física II y morfología", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Geografía física II y morfología", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Geografía física II y morfología", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Martes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Martes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Geografía física II y morfología", "detalle": "" },
+            "Martes": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Miércoles": { "materia": "", "detalle": "" },
+            "Jueves": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Geografía física II y morfología", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "", "detalle": "" },
+            "Jueves": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Viernes": { "materia": "Geografía física II y morfología", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Geografía física II y morfología", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "", "detalle": "" },
+            "Jueves": { "materia": "Geografía Humana y Económica", "detalle": "" },
+            "Viernes": { "materia": "Geografía física II y morfología", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Sociología": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD SOCIOLOGÍA",
+      "infoSem1": "PRIMER SEMESTRE SALON 18",
+      "infoSem2": "SEGUNDO SEMESTRE SALON 18",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "H-G-D" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "H-G-D-S" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salon 2 H-G-D-S" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Identidad Cultural I", "detalle": "" },
+            "Martes": { "materia": "Identidad Cultural I", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Identidad Cultural I", "detalle": "" },
+            "Martes": { "materia": "Identidad Cultural I", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Identidad Cultural I", "detalle": "" },
+            "Martes": { "materia": "Identidad Cultural I", "detalle": "" },
+            "Miércoles": { "materia": "Procesos Económicos contemporáneos", "detalle": "" },
+            "Jueves": { "materia": "Teoría Social II", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Teoría Social II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Procesos Económicos contemporáneos", "detalle": "" },
+            "Jueves": { "materia": "Teoría Social II", "detalle": "" },
+            "Viernes": { "materia": "Procesos Económicos contemporáneos", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Teoría Social II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Procesos Económicos contemporáneos", "detalle": "" },
+            "Jueves": { "materia": "Teoría Social II", "detalle": "" },
+            "Viernes": { "materia": "Procesos Económicos contemporáneos", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Teoría Social II", "detalle": "" },
+            "Martes": { "materia": "Identidad Cultural II", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Teoría Social II", "detalle": "" },
+            "Martes": { "materia": "Identidad Cultural II", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Identidad Cultural II", "detalle": "" },
+            "Martes": { "materia": "Identidad Cultural II", "detalle": "" },
+            "Miércoles": { "materia": "Procesos Económicos contemporáneos", "detalle": "" },
+            "Jueves": { "materia": "Teoría Social II", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salon 2 H-G-D-S" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Identidad Cultural II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Procesos Económicos contemporáneos", "detalle": "" },
+            "Jueves": { "materia": "Teoría Social II", "detalle": "" },
+            "Viernes": { "materia": "Procesos Económicos contemporáneos", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Identidad Cultural II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Procesos Económicos contemporáneos", "detalle": "" },
+            "Jueves": { "materia": "Teoría Social II", "detalle": "" },
+            "Viernes": { "materia": "Procesos Económicos contemporáneos", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Biología": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD BIOLOGÍA",
+      "infoSem1": "PRIMER SEMESTRE SALON 11",
+      "infoSem2": "SEGUNDO SEMESTRE SALON 11",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Genética", "detalle": "" },
+            "Martes": { "materia": "Biología Humana", "detalle": "" },
+            "Miércoles": { "materia": "Genética", "detalle": "" },
+            "Jueves": { "materia": "Biología Humana", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Genética", "detalle": "" },
+            "Martes": { "materia": "Biología Humana", "detalle": "" },
+            "Miércoles": { "materia": "Genética", "detalle": "" },
+            "Jueves": { "materia": "Biología Humana", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Genética", "detalle": "" },
+            "Martes": { "materia": "Biología Humana", "detalle": "" },
+            "Miércoles": { "materia": "Genética", "detalle": "" },
+            "Jueves": { "materia": "Biología Humana", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Genética", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Genética", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Biología Humana", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Biología Humana", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Biología Humana", "detalle": "Laborat. Biol." },
+            "Miércoles": { "materia": "Educación para la salud", "detalle": "" },
+            "Jueves": { "materia": "Biología Humana", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B / Lab. de Biología" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Biología Humana", "detalle": "" },
+            "Miércoles": { "materia": "Educación para la salud", "detalle": "" },
+            "Jueves": { "materia": "Biología Humana", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Biología Humana", "detalle": "" },
+            "Miércoles": { "materia": "Educación para la salud", "detalle": "" },
+            "Jueves": { "materia": "Biología Humana", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Educación para la salud", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Educación para la salud", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Educación para la salud", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Biología Humana", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Biología Humana", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Física": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2008 - ESPECIALIDAD FÍSICA",
+      "infoSem1": "PRIMER SEMESTRE SALÓN 14",
+      "infoSem2": "SEGUNDO SEMESTRE SALÓN 14",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistemas Lineales", "detalle": "" },
+            "Martes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Miércoles": { "materia": "Sistemas Lineales", "detalle": "" },
+            "Jueves": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistemas Lineales", "detalle": "" },
+            "Martes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Miércoles": { "materia": "Sistemas Lineales", "detalle": "" },
+            "Jueves": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistemas Lineales", "detalle": "" },
+            "Martes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Miércoles": { "materia": "Sistemas Lineales", "detalle": "" },
+            "Jueves": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Cálculo de Varias Variables", "detalle": "" },
+            "Martes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Miércoles": { "materia": "Cálculo de Varias Variables", "detalle": "" },
+            "Jueves": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Cálculo de Varias Variables", "detalle": "" },
+            "Martes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Miércoles": { "materia": "Cálculo de Varias Variables", "detalle": "" },
+            "Jueves": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Cálculo de Varias Variables", "detalle": "" },
+            "Martes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Miércoles": { "materia": "Cálculo de Varias Variables", "detalle": "" },
+            "Jueves": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Fundamentos de Electromagnestismo", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Química": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2008 - ESPECIALIDAD QUÍMICA",
+      "infoSem1": "PRIMER SEMESTRE SALON 10",
+      "infoSem2": "SEGUNDO SEMESTRE SALON 10",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Química experimental y analítica", "detalle": "" },
+            "Martes": { "materia": "Química General II", "detalle": "" },
+            "Miércoles": { "materia": "Química General II", "detalle": "" },
+            "Jueves": { "materia": "Química General II", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Química experimental y analítica", "detalle": "" },
+            "Martes": { "materia": "Química General II", "detalle": "" },
+            "Miércoles": { "materia": "Química General II", "detalle": "" },
+            "Jueves": { "materia": "Química General II", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Química experimental y analítica", "detalle": "" },
+            "Martes": { "materia": "Química General II", "detalle": "" },
+            "Miércoles": { "materia": "Química General II", "detalle": "" },
+            "Jueves": { "materia": "Química experimental y analítica", "detalle": "" },
+            "Viernes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Química experiemental y analítica", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Química experiemental y analítica", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" },
+            "Miércoles": { "materia": "Tecnologías Multimediales", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Química experiemental y analítica", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Química experiemental y analítica", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 11 F-Q-B" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Química Orgánica", "detalle": "" },
+            "Martes": { "materia": "Química General II", "detalle": "" },
+            "Miércoles": { "materia": "Química General II", "detalle": "" },
+            "Jueves": { "materia": "Química General II", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Química Orgánica", "detalle": "" },
+            "Martes": { "materia": "Química General II", "detalle": "" },
+            "Miércoles": { "materia": "Química General II", "detalle": "" },
+            "Jueves": { "materia": "Química General II", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Química Orgánica", "detalle": "" },
+            "Martes": { "materia": "Química General II", "detalle": "" },
+            "Miércoles": { "materia": "Química General II", "detalle": "" },
+            "Jueves": { "materia": "Química Orgánica", "detalle": "" },
+            "Viernes": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Química Orgánica", "detalle": "Javier Texeira" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Química Orgánica", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Química Orgánica", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "Química Orgánica", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Martes": { "materia": "Química Orgánica", "detalle": "" },
+            "Miércoles": { "materia": "Pensamiento Computacional", "detalle": "Salón 11 F-Q-B" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 11 F-Q-B" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Química Orgánica", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Química Orgánica", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Inglés": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD INGLÉS",
+      "infoSem1": "PRIMER SEMESTRE SALON 21",
+      "infoSem2": "SEGUNDO SEMESTRE SALON 21",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Aspectos Literarios", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Aspectos Literarios", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Aspectos Literarios", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Aspectos Literarios", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Aspectos Literarios", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Aspectos Literarios", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Aspectos Literarios", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Aspectos Literarios", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Fonética y Fonología I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Fonética y Fonología I", "detalle": "" },
+            "Miércoles": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Fonética y Fonología I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Fonética y Fonología I", "detalle": "" },
+            "Miércoles": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Fonética y Fonología I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Fonética y Fonología I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Fonética y Fonología I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Lengua y Cultura Inglesa II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Fonética y Fonología I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Literatura": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD LITERATURA",
+      "infoSem1": "PRIMER SEMESTRE SALON 4",
+      "infoSem2": "SEGUNDO SEMESTRE SALON 4",
+      "nota": "Incluye grilla auxiliar en hoja para Teoría Literaria (Paola Gómez - Salón N° 7): Lunes 12:55 a 15:20 y Martes 12:55 a 13:40 / 17:55 a 21:05.",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Literatura Española I", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "I-L-E" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Literatura Española I", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "I-L-E" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Literatura Española I", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "I-L-E" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Literatura Española I", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Teoría Literaria", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Teoría Literaria", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Literatura Española I", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Teoría Literaria", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Teoría Literaria", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Literatura Española I", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Teoría Literaria", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Teoría Literaria", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Teoría Literaria", "detalle": "" },
+            "Viernes": { "materia": "Literatura Española I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Teoría Literaria", "detalle": "" },
+            "Viernes": { "materia": "Literatura Española I", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "I-L-E" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Literatura Española II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "I-L-E" },
+            "Martes": { "materia": "Literatura Universal I", "detalle": "" },
+            "Miércoles": { "materia": "Literatura Española II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "I-L-E" },
+            "Martes": { "materia": "Literatura Universal I", "detalle": "" },
+            "Miércoles": { "materia": "Literatura Española II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional:Marco Normativo", "detalle": "I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Literatura Española II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Literatura Universal I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Literatura Universal I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Literatura Española II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Literatura Universal I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Literatura Universal I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Literatura Española II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Literatura Universal I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Literatura Universal I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Literatura Española II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Literatura Española II", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Español": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD IDIOMA ESPAÑOL",
+      "infoSem1": "PRIMER SEMESTRE",
+      "infoSem2": "SEGUNDO SEMESTRE",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Lingüística I", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Lingüística I", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Lingüística I", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Psicología de la Educación", "detalle": "Salón 4 I-L-E" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Gramática Española II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Gramática Española II", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lingüística I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Gramática Española II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Gramática Española II", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lingüística I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Gramática Española II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Miércoles": { "materia": "Gramática Española II", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "Lingüística I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Lingüística I", "detalle": "" },
+            "Viernes": { "materia": "Gramática Española II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Lingüística I", "detalle": "" },
+            "Viernes": { "materia": "Gramática Española II", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Lingüística II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Lingüística II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Lingüística II", "detalle": "" },
+            "Jueves": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 4 I-L-E" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Gramática Española II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Gramática Española II", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Lingüística II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Gramática Española II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Gramática Española II", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Lourdes Berreta / I-L-E" },
+            "Viernes": { "materia": "Lingüística II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Gramática Española II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Miércoles": { "materia": "Gramática Española II", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "I-L-E" },
+            "Viernes": { "materia": "Lingüística II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Lingüística II", "detalle": "" },
+            "Viernes": { "materia": "Gramática Española II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Didáctica I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Lingüística II", "detalle": "" },
+            "Viernes": { "materia": "Gramática Española II", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "C. Visual": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD COMUNICACIÓN VISUAL",
+      "infoSem1": "PRIMER SEMESTRE SALÓN 6",
+      "infoSem2": "SEGUNDO SEMESTRE SALÓN 6",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Imagen II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Imagen II", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Historia del Arte II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Imagen II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Imagen II", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Historia del Arte II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Imagen II", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Imagen II", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Historia del Arte II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia del Arte II", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia del Arte II", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia del Arte II", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Historia del Arte II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Imagen II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Historia del Arte II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Imagen II", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Imagen II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Imagen II", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Imagen II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Imagen II", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Diseño II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Imagen II", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Imagen II", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Diseño II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Diseño II", "detalle": "" },
+            "Jueves": { "materia": "Diseño II", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Diseño II", "detalle": "" },
+            "Jueves": { "materia": "Diseño II", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Diseño II", "detalle": "" },
+            "Jueves": { "materia": "Diseño II", "detalle": "Luis Araújo" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Imagen II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Imagen II", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Matemática": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2008 - ESPECIALIDAD MATEMÁTICA",
+      "infoSem1": "AÑO 2026 PRIMER SEMESTRE SALON 5",
+      "infoSem2": "AÑO 2026 - SEGUNDO SEMESTRE - SALON 5",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Análisis I", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Análisis I", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Geometría y Algebra Lineal I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Análisis I", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Análisis I", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Geometría y Algebra Lineal I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Análisis I", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Análisis I", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Geometría y Algebra Lineal I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Geometría y Algebra Lineal I", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Geometría y Algebra Lineal I", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Geometría y Algebra Lineal I", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Geometría y Algebra Lineal I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Análisis I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Geometría y Algebra Lineal I", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Análisis I", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Análisis I", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Análisis I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Geometría y Algebra Lineal II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Análisis I", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Análisis I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Geometría y Algebra Lineal II", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Análisis I", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Análisis I", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Geometría y Algebra Lineal II", "detalle": "Juan Volpi" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Geometría y Algebra Lineal II", "detalle": "" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Geometría y Algebra Lineal II", "detalle": "" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil / Alexandra Camacho" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Geometría y Algebra Lineal II", "detalle": "" },
+            "Jueves": { "materia": "", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Geometría y Algebra Lineal II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Análisis I", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Geometría y Algebra Lineal II", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Análisis I", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    },
+    "Filosofía": {
+      "tituloHeader": "SEGUNDO AÑO DE PROFESORADO DE EDUCACIÓN MEDIA - PLAN 2023 - ESPECIALIDAD FILOSOFÍA",
+      "infoSem1": "PRIMER SEMESTRE SALÓN 19",
+      "infoSem2": "SEGUNDO SEMESTRE SALÓN 19",
+      "nota": "",
+      "semestre1": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Epistemología", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Epistemología", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Martes": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Jueves": { "materia": "Tecnologías Multimediales", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Epistemología", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Epistemología", "detalle": "" },
+            "Jueves": { "materia": "Psicología de la Educación", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Políticas Educativas", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "Epistemología", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Epistemología", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "Epistemología", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Epistemología", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" }
+          }
+        }
+      ],
+      "semestre2": [
+        {
+          "hora": "13:50 a 14:35",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "14:35 a 15:20",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "15:30 a 16:15",
+          "dias": {
+            "Lunes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Martes": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Historia de la Filosofía Moderna", "detalle": "" },
+            "Jueves": { "materia": "Pensamiento Computacional", "detalle": "Salón 5 M-CV-Fil" },
+            "Viernes": { "materia": "", "detalle": "" }
+          }
+        },
+        {
+          "hora": "16:15 a 17:00",
+          "dias": {
+            "Lunes": { "materia": "Filosofía Política", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Filosofía Política", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:10 a 17:55",
+          "dias": {
+            "Lunes": { "materia": "Filosofía Política", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Didáctica I", "detalle": "" },
+            "Jueves": { "materia": "Filosofía Política", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "17:55 a 18:40",
+          "dias": {
+            "Lunes": { "materia": "Filosofía Política", "detalle": "" },
+            "Martes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" },
+            "Miércoles": { "materia": "Filosofía Política", "detalle": "" },
+            "Jueves": { "materia": "Filosofía Política", "detalle": "" },
+            "Viernes": { "materia": "Sistema Educativo Nacional: Marco Normativo", "detalle": "Salón 5 M-CV-Fil" }
+          }
+        },
+        {
+          "hora": "18:50 a 19:35",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "Filosofía Política", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" }
+          }
+        },
+        {
+          "hora": "19:35 a 20:20",
+          "dias": {
+            "Lunes": { "materia": "", "detalle": "" },
+            "Martes": { "materia": "", "detalle": "" },
+            "Miércoles": { "materia": "", "detalle": "" },
+            "Jueves": { "materia": "Didáctica I", "detalle": "" },
+            "Viernes": { "materia": "Historia de la Filosofía Moderna", "detalle": "" }
+          }
+        }
+      ],
+      "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+    }
+  }
+}
