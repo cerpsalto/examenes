@@ -8,7 +8,7 @@
 <style>
 @page {
   size: A4 portrait;
-  margin: 12mm;
+  margin: 0;
 }
 
 *{box-sizing:border-box; user-select:none;}
@@ -501,11 +501,12 @@ table.tabla-horarios tbody tr:nth-child(even){
   line-height: 1.5;
 }
 
-/* ESTILOS DE IMPRESIÓN: UNA SOLA PLANILLA COMPLETA EN HOJA VERTICAL */
+/* ESTILOS DE IMPRESIÓN: SIN ENCABEZADOS NI PIES DE PÁGINA DEL NAVEGADOR */
 @media print {
   body{
     background: #ffffff !important;
-    padding: 0 !important;
+    padding: 12mm !important;
+    margin: 0 !important;
     color: #000000 !important;
     min-height: auto !important;
   }
@@ -1598,7 +1599,12 @@ function imprimirOrganigrama() {
     return;
   }
 
+  const tituloOriginal = document.title;
+  document.title = "";
   window.print();
+  setTimeout(() => {
+    document.title = tituloOriginal;
+  }, 500);
 }
 
 function escapeHtml(text) {
