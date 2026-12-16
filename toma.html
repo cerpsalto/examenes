@@ -1105,6 +1105,105 @@ function extraerDesdeEstructuraEspecialidades(json) {
   return registrosUnificados;
 }
 
+function normalizarEtiquetaSemestre(claveSem) {
+  const normClave = normalizar(claveSem);
+  if (!normClave) return "";
+  if (normClave.includes("anual")) return "Anual";
+  if (normClave.includes("1") || normClave.includes("prim")) return "1° Semestre";
+  if (normClave.includes("2") || normClave.includes("seg")) return "2° Semestre";
+  if (normClave === "horarios" || normClave === "clases") return "";
+  return String(claveSem).trim();
+}
+
+function esObjetoBloqueHorario(obj) {
+  return obj && typeof obj === "object" && !Array.isArray(obj) &&
+    (typeof obj.hora === "string" || typeof obj.horario === "string") &&
+    (typeof obj.dias === "object" || typeof obj.Dias === "object");
+}
+
+function extraerMateriasDesdeBloques(nombreEsp, claveSem, bloques) {
+  const etiquetaSemestre = normalizarEtiquetaSemestre(claveSem);
+  const mapaMaterias = new Map();
+
+  bloques.forEach(bloque => {
+    if (!bloque || typeof bloque !== "object") return;
+    const hora = String(bloque.hora || bloque.horario || "").trim();
+    const diasObj = bloque.dias || bloque.Dias || {};
+    if (!hora || typeof diasObj !== "object") return;
+
+    for (const [diaRaw, infoCelda] of Object.entries(diasObj)) {
+      if (!infoCelda) continue;
+      let materia = "";
+      if (typeof infoCelda === "string") {
+        materia = infoCelda.trim();
+      } else if (typeof infoCelda === "object") {
+        materia = String(infoCelda.materia || infoCelda.asignatura || "").trim();
+      }
+      if (!materia || materia === "-") continue;
+
+      const diaCanonico = DIAS_SEMANA.find(d => normalizar(d) === normalizar(diaRaw));
+      if (!diaCanonico) continue;
+
+      const claveUnica = normalizar(materia);
+      if (!mapaMaterias.has(claveUnica)) {
+        mapaMaterias.set(claveUnica, {
+          claveUnica,
+          D_A: nombreEsp.trim(),
+          Asignatura: materia,
+          Semestre: etiquetaSemestre,
+          Horarios: {
+            Lunes: [],
+            Martes: [],
+            Miércoles: [],
+            Jueves: [],
+            Viernes: [],
+            Sábado: []
+          }
+        });
+      }
+
+      const entry = mapaMaterias.get(claveUnica);
+      if (!entry.Horarios[diaCanonico].includes(hora)) {
+        entry.Horarios[diaCanonico].push(hora);
+      }
+    }
+  });
+
+  const lista = [];
+  mapaMaterias.forEach(entry => {
+    DIAS_SEMANA.forEach(d => {
+      entry[d] = entry.Horarios[d].join(" / ");
+    });
+    delete entry.Horarios;
+    lista.push(entry);
+  });
+  return lista;
+}
+
+function fusionarSemestresAnuales(registrosPorSemestre) {
+  const mapaFusionAnual = new Map();
+  registrosPorSemestre.forEach(reg => {
+    if (mapaFusionAnual.has(reg.claveUnica)) {
+      const previo = mapaFusionAnual.get(reg.claveUnica);
+      const semPrev = normalizar(previo.Semestre);
+      const semAct = normalizar(reg.Semestre);
+      if (
+        (semPrev.includes("1") && semAct.includes("2")) ||
+        (semPrev.includes("2") && semAct.includes("1")) ||
+        semPrev === "anual" ||
+        semAct === "anual"
+      ) {
+        previo.Semestre = "Anual";
+      }
+    } else {
+      const copia = { ...reg };
+      delete copia.claveUnica;
+      mapaFusionAnual.set(reg.claveUnica, copia);
+    }
+  });
+  return Array.from(mapaFusionAnual.values());
+}
+
 function aplanarEstructuraJson(json) {
   const desdeEspecialidades = extraerDesdeEstructuraEspecialidades(json);
   if (desdeEspecialidades !== null) {
@@ -1123,23 +1222,48 @@ function aplanarEstructuraJson(json) {
 
     for (const [claveGrupo, valor] of Object.entries(json)) {
       if (Array.isArray(valor)) {
-        valor.forEach(registro => {
-          if (registro && typeof registro === "object") {
-            const copia = { ...registro };
-            if (!obtenerDA(copia) || obtenerDA(copia) === "General") {
-              copia.D_A = claveGrupo;
+        if (valor.length > 0 && esObjetoBloqueHorario(valor[0])) {
+          resultado.push(...fusionarSemestresAnuales(extraerMateriasDesdeBloques("General", claveGrupo, valor)));
+        } else {
+          valor.forEach(registro => {
+            if (registro && typeof registro === "object") {
+              const copia = { ...registro };
+              if (!obtenerDA(copia) || obtenerDA(copia) === "General") {
+                copia.D_A = claveGrupo;
+              }
+              if (copia.Semestre) {
+                copia.Semestre = normalizarEtiquetaSemestre(copia.Semestre) || copia.Semestre;
+              }
+              resultado.push(copia);
             }
-            resultado.push(copia);
-          }
-        });
+          });
+        }
       } else if (valor && typeof valor === "object") {
-        for (const [subClave, subValor] of Object.entries(valor)) {
+        // Caso: objeto agrupado por especialidad (ej: { "Biología": { "primer_semestre": [...], "segundo_semestre": [...] } })
+        const subEntries = Object.entries(valor);
+        const tieneBloquesPorSemestre = subEntries.some(
+          ([, sv]) => Array.isArray(sv) && sv.length > 0 && esObjetoBloqueHorario(sv[0])
+        );
+
+        if (tieneBloquesPorSemestre) {
+          const regsEsp = [];
+          subEntries.forEach(([subClave, subValor]) => {
+            if (Array.isArray(subValor)) {
+              regsEsp.push(...extraerMateriasDesdeBloques(claveGrupo, subClave, subValor));
+            }
+          });
+          resultado.push(...fusionarSemestresAnuales(regsEsp));
+          continue;
+        }
+
+        for (const [subClave, subValor] of subEntries) {
           if (Array.isArray(subValor)) {
             subValor.forEach(registro => {
               if (registro && typeof registro === "object") {
                 const copia = { ...registro };
                 if (!obtenerDA(copia) || obtenerDA(copia) === "General") copia.D_A = claveGrupo;
-                if (!obtenerSemestre(copia)) copia.Semestre = subClave;
+                const semDetectado = obtenerSemestre(copia) || normalizarEtiquetaSemestre(subClave);
+                if (semDetectado) copia.Semestre = semDetectado;
                 resultado.push(copia);
               }
             });
@@ -1147,6 +1271,9 @@ function aplanarEstructuraJson(json) {
             const copia = { ...subValor };
             if (!obtenerDA(copia) || obtenerDA(copia) === "General") copia.D_A = claveGrupo;
             if (!obtenerAsignatura(copia)) copia.Asignatura = subClave;
+            if (copia.Semestre) {
+              copia.Semestre = normalizarEtiquetaSemestre(copia.Semestre) || copia.Semestre;
+            }
             resultado.push(copia);
           }
         }
