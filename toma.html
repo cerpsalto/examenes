@@ -953,7 +953,13 @@ function obtenerAsignatura(item) {
 }
 
 function obtenerSemestre(item) {
-  return buscarCampoFlexible(item, ["Semestre", "Periodo", "Regimen", "Cuatrimestre", "Duracion"]);
+  const raw = buscarCampoFlexible(item, ["Semestre", "Grupo", "Periodo", "Regimen", "Cuatrimestre", "Duracion"]);
+  if (!raw) return "";
+  const norm = normalizar(raw);
+  if (norm.includes("anual")) return "Anual";
+  if (norm.includes("1") || norm.includes("prim")) return "1° Semestre";
+  if (norm.includes("2") || norm.includes("seg")) return "2° Semestre";
+  return raw;
 }
 
 function limpiarTextoSalon(texto) {
