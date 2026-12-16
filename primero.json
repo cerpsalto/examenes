@@ -1,170 +1,1414 @@
-[
-  {"D_A": "Historia", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Prehistoria e Historia Antigua", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "09:25 - 11:25 / 11:40 - 12:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Teoría y Metodología de la Historia", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Historia Económica", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Historia Medieval", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "10:25 - 11:25 / 11:40 - 12:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "08:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Historia de la Historiografía", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10 / 09:25 - 10:25", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Historia Americana I", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Historia", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-
-  {"D_A": "Geografía", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Geografía Física Ambiental I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "09:25 - 11:25 / 11:40 - 12:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Métodos y Evolución de la Geografía", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Cartografía", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Geografía Física Ambiental II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "09:25 - 11:25 / 11:40 - 12:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "08:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Geografía de las Dinámicas socioeconómicas globales", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Cartografía y SIC Aplicado a la Geografía", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Geografía", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-
-  {"D_A": "Derecho", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Teoría y Práctica del Derecho I", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Historia del Derecho", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "09:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Derecho Público I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 10:25", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Teoría y Práctica del Derecho II", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Historia del Pensamiento Social", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "09:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Derecho Público II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Derecho", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "11:40 - 13:40", "Sábado": ""},
-
-  {"D_A": "Física", "Asignatura": "Principios de Conservación I", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Matemática I", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Modelado, experimentación y lenguajes de la Física", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 12:40", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Principios de Conservación II", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Matemática II", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Física Experimental I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "10:25 - 11:25 / 11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Física", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-
-  {"D_A": "Química", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Matemática para Química", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Fundamento y operaciones de Laboratorio y su enseñanza", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Química General I y su enseñanza", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "11:40 - 13:40", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Física para Química", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Optativa I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "09:25 - 11:25 / 11:40 - 12:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Química", "Asignatura": "Química General II y su enseñanza", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "11:40 - 13:40", "Miércoles": "10:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-
-  {"D_A": "Biología", "Asignatura": "Bioquímica", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Matematica aplicadas a las ciencias de la vida", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Biología General", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Biología Celular", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Biofísica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "10:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Biología", "Asignatura": "Optativa 1", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-
-  {"D_A": "Inglés", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Lengua y Cultura Inglesa I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10 / 09:25 - 10:25", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Construcción del Conocimiento Didáctico", "Grupo": "1er Semestre", "Lunes": "08:10 - 09:10 / 09:25 - 11:25", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Fonética I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Introducción a la Lingüística", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "10:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Lengua y Cultura Inglesa II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10 / 09:25 - 10:25", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "08:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Fonética II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Inglés", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "11:40 - 13:40", "Sábado": ""},
-
-  {"D_A": "Literatura", "Asignatura": "Literatura Uruguaya I", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "10:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Corrientes Literarias", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Literatura Antigua", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "07:10 - 09:10 / 09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Lingüística", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Literatura Española I", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "10:25 - 11:25 / 11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Teoría Literaria", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "09:25 - 11:25 / 11:40 - 12:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Literatura Medieval y Renacentista", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "07:10 - 09:10 / 09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "08:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Literatura", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "11:40 - 13:40", "Sábado": ""},
-
-  {"D_A": "Español", "Asignatura": "Lingüística", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "07:10 - 09:10", "Miércoles": "08:10 - 09:10 / 09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Gramática Española I, Módulo I", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25 / 11:40 - 12:40", "Martes": "", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Estilística y Análisis de Texto I, Módulo I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "10:25 - 11:25 / 11:40 - 12:40", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Latín I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "07:10 - 09:10 / 09:25 - 10:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "08:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Gramática Española I, Módulo II", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Estilística y Análisis de Texto I, Módulo II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "10:25 - 11:25 / 11:40 - 12:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Español", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "11:40 - 13:40", "Sábado": ""},
-
-  {"D_A": "Matemática", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Fundamentos de la Matemática I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "07:10 - 09:10", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Geometría I", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25 / 11:40 - 12:40", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Probabilidad y Estadística I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Fundamentos de la Matemática II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Fundamentos de la Matemática I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Geometría II", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25 / 11:40 - 12:40", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Geometría Analítica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 12:40", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""},
-  {"D_A": "Matemática", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "11:40 - 13:40", "Sábado": ""},
-
-  {"D_A": "Comunicación Visual", "Asignatura": "Color y Composición", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Diseño I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Fundamentos de la Educación Artística", "Grupo": "1er Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Historia del Arte", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Medios de la Creación Visual", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Diseño II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "09:25 - 11:25 / 11:40 - 12:40", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "11:40 - 12:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Comunicación Visual", "Asignatura": "Gramática del lenguaje Visual", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "", "Sábado": ""},
-
-  {"D_A": "Filosofía", "Asignatura": "Lógica", "Grupo": "1er Semestre", "Lunes": "07:10 - 09:10", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Historia de la Filosofía Antigua I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Lengua Española", "Grupo": "1er Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Psicología del Desarrollo", "Grupo": "1er Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Ética I", "Grupo": "1er Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Pedagogía I", "Grupo": "1er Semestre", "Lunes": "11:40 - 13:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Historia de la Filosofía Antigua II", "Grupo": "2do Semestre", "Lunes": "07:10 - 09:10", "Martes": "07:10 - 09:10", "Miércoles": "", "Jueves": "07:10 - 09:10", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Filosofía de las Ciencias I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "07:10 - 09:10", "Jueves": "", "Viernes": "07:10 - 09:10", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Historia de la Educación", "Grupo": "2do Semestre", "Lunes": "09:25 - 11:25", "Martes": "", "Miércoles": "09:25 - 11:25", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Sociología de la Educación I", "Grupo": "2do Semestre", "Lunes": "", "Martes": "09:25 - 11:25", "Miércoles": "", "Jueves": "09:25 - 11:25", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Ética II", "Grupo": "2do Semestre", "Lunes": "", "Martes": "11:40 - 13:40", "Miércoles": "", "Jueves": "", "Viernes": "09:25 - 11:25", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Pedagogía II", "Grupo": "2do Semestre", "Lunes": "11:40 - 12:40", "Martes": "", "Miércoles": "11:40 - 13:40", "Jueves": "", "Viernes": "", "Sábado": ""},
-  {"D_A": "Filosofía", "Asignatura": "Introducción a la Didáctica", "Grupo": "2do Semestre", "Lunes": "", "Martes": "", "Miércoles": "", "Jueves": "11:40 - 13:40", "Viernes": "", "Sábado": ""}
-]
+{
+  "nivel": "Primero (1°)",
+  "especialidades": {
+    "Historia": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Prehistoria e Historia Antigua",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Teoría y Metodología de la Historia",
+            "Viernes": "Teoría y Metodología de la Historia"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Prehistoria e Historia Antigua",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Teoría y Metodología de la Historia",
+            "Viernes": "Teoría y Metodología de la Historia"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Martes": "Lengua Española",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Prehistoria e Historia Antigua",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Martes": "Lengua Española",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Prehistoria e Historia Antigua",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Historia Económica",
+            "Miércoles": "Historia Económica",
+            "Jueves": "Prehistoria e Historia Antigua"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Historia Económica",
+            "Miércoles": "Historia Económica"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Martes": "Historia Medieval",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Historia de la Historiografía",
+            "Viernes": "Historia de la Historiografía"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Historia Medieval",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Historia de la Historiografía",
+            "Viernes": "Historia de la Historiografía"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Martes": "Historia de la Educación",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Historia de la Historiografía",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Martes": "Historia de la Educación",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Historia Medieval",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Historia Americana I",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Historia Americana I",
+            "Jueves": "Historia Medieval"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Historia Americana I",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Historia Americana I"
+          }
+        }
+      ]
+    },
+    "Geografía": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Geografía Física Ambiental I",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Métodos y Evolución de la Geografía",
+            "Viernes": "Métodos y Evolución de la Geografía"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Geografía Física Ambiental I",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Métodos y Evolución de la Geografía",
+            "Viernes": "Métodos y Evolución de la Geografía"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Martes": "Lengua Española",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Geografía Física Ambiental I",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Martes": "Lengua Española",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Geografía Física Ambiental I",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Cartografía",
+            "Miércoles": "Cartografía",
+            "Jueves": "Geografía Física Ambiental I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Cartografía",
+            "Miércoles": "Cartografía"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Martes": "Geografía Física Ambiental II",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Geografía de las Dinámicas socioeconómicas globales",
+            "Viernes": "Geografía de las Dinámicas socioeconómicas globales"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Geografía Física Ambiental II",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Geografía de las Dinámicas socioeconómicas globales",
+            "Viernes": "Geografía de las Dinámicas socioeconómicas globales"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Martes": "Historia de la Educación",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Geografía Física Ambiental II",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Martes": "Historia de la Educación",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Geografía Física Ambiental II",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Cartografía y SIC Aplicado a la Geografía",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Cartografía y SIC Aplicado a la Geografía",
+            "Jueves": "Geografía Física Ambiental II"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Cartografía y SIC Aplicado a la Geografía",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Cartografía y SIC Aplicado a la Geografía"
+          }
+        }
+      ]
+    },
+    "Derecho": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Martes": "Pedagogía I",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Teoría y Práctica del Derecho I",
+            "Viernes": "Historia del Derecho"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Psicología del Desarrollo",
+            "Martes": "Pedagogía I",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Teoría y Práctica del Derecho I",
+            "Viernes": "Historia del Derecho"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Teoría y Práctica del Derecho I",
+            "Martes": "Derecho Público I",
+            "Miércoles": "Historia del Derecho",
+            "Jueves": "Derecho Público I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Teoría y Práctica del Derecho I",
+            "Martes": "Derecho Público I",
+            "Miércoles": "Historia del Derecho",
+            "Jueves": "Derecho Público I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Martes": "Lengua Española",
+            "Miércoles": "Historia del Derecho",
+            "Jueves": "Lengua Española"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Lengua Española",
+            "Jueves": "Lengua Española"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Martes": "Pedagogía II",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Teoría y Práctica del Derecho II",
+            "Viernes": "Historia del Pensamiento Social"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Sociología de la Educación I",
+            "Martes": "Pedagogía II",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Teoría y Práctica del Derecho II",
+            "Viernes": "Historia del Pensamiento Social"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Teoría y Práctica del Derecho II",
+            "Martes": "Derecho Público II",
+            "Miércoles": "Historia del Pensamiento Social",
+            "Jueves": "Derecho Público II",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Teoría y Práctica del Derecho II",
+            "Martes": "Derecho Público II",
+            "Miércoles": "Historia del Pensamiento Social",
+            "Jueves": "Derecho Público II"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Martes": "Historia de la Educación",
+            "Miércoles": "Historia del Pensamiento Social",
+            "Jueves": "Historia de la Educación",
+            "Viernes": "Introducción a la Didáctica"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Historia de la Educación",
+            "Jueves": "Historia de la Educación",
+            "Viernes": "Introducción a la Didáctica"
+          }
+        }
+      ]
+    },
+    "Física": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Principios de Conservación I",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Principios de Conservación I",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Principios de Conservación I",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Principios de Conservación I",
+            "Viernes": "Matemática I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Principios de Conservación I",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Principios de Conservación I",
+            "Viernes": "Matemática I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Matemática I",
+            "Martes": "Modelado, experimentación y lenguajes de la Física",
+            "Miércoles": "Modelado, experimentación y lenguajes de la Física"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Matemática I",
+            "Miércoles": "Modelado, experimentación y lenguajes de la Física"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Principios de Conservación II",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Principios de Conservación II",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Principios de Conservación II",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Principios de Conservación II",
+            "Viernes": "Matemática II"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Principios de Conservación II",
+            "Miércoles": "Físca Experiemntal I",
+            "Jueves": "Principios de Conservación II",
+            "Viernes": "Matemática II"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Matemática II",
+            "Miércoles": "Físca Experimental I",
+            "Jueves": "Introducción a la Didáctica"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Matemática II",
+            "Miércoles": "Físca Experimental I",
+            "Jueves": "Introducción a la Didáctica"
+          }
+        }
+      ]
+    },
+    "Química": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Matemática para Química",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Fundamento y operaciones de Laboratorio y su enseñanza",
+            "Viernes": "Matemática para Química"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Matemática para Química",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Fundamento y operaciones de Laboratorio y su enseñanza",
+            "Viernes": "Matemática para Química"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Química General I y su enseñanza",
+            "Martes": "Química General I y su enseñanza",
+            "Miércoles": "Química General I y su enseñanza",
+            "Viernes": "Matemática para Química"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Química General I y su enseñanza",
+            "Martes": "Química General I y su enseñanza",
+            "Miércoles": "Química General I y su enseñanza"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Introducción a la Didáctica",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Introducción a la Didáctica",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Física para Química",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Optativa I",
+            "Viernes": "Física para Química"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Física para Química",
+            "Miércoles": "Química General II y su enseñanza",
+            "Jueves": "Optativa I",
+            "Viernes": "Física para Química"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Química General II y su enseñanza",
+            "Martes": "Química General II y su enseñanza",
+            "Miércoles": "Química General II y su enseñanza",
+            "Jueves": "Optativa I",
+            "Viernes": "Física para Química"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Química General II y su enseñanza",
+            "Martes": "Química General II y su enseñanza"
+          }
+        }
+      ]
+    },
+    "Biología": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Bioquímica",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Bioquímica",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Lengua Española"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Bioquímica",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Bioquímica",
+            "Viernes": "Matematica aplicadas a las ciencias de la vida"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Bioquímica",
+            "Miércoles": "Pedagogía I",
+            "Jueves": "Bioquímica",
+            "Viernes": "Matematica aplicadas a las ciencias de la vida"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Martes": "Biología General",
+            "Jueves": "Biología General",
+            "Viernes": "Matematica aplicadas a las ciencias de la vida"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Biología General",
+            "Jueves": "Biología General"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Biología Celular",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Biología Celular",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Biología Celular",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Biología Celular",
+            "Viernes": "Biofísica"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Biología Celular",
+            "Miércoles": "Introducción a la Didáctica",
+            "Jueves": "Biología Celular",
+            "Viernes": "Biofísica"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Optativa 1",
+            "Martes": "Biofísica",
+            "Miércoles": "Introducción a la Didáctica",
+            "Viernes": "Biofísica"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Optativa 1",
+            "Martes": "Biofísica"
+          }
+        }
+      ]
+    },
+    "Inglés": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Martes": "Lengua Española",
+            "Miércoles": "Lengua y Cultura Inglesa I",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Construcción del Conocimiento Didáctico",
+            "Martes": "Lengua Española",
+            "Miércoles": "Lengua y Cultura Inglesa I",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Construcción del Conocimiento Didáctico",
+            "Martes": "Fonética I",
+            "Miércoles": "Lengua y Cultura Inglesa I",
+            "Jueves": "Fonética I",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Construcción del Conocimiento Didáctico",
+            "Martes": "Fonética I",
+            "Jueves": "Fonética I",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Martes": "Psicología del Desarrollo",
+            "Jueves": "Lengua y Cultura Inglesa I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Martes": "Psicología del Desarrollo",
+            "Jueves": "Lengua y Cultura Inglesa I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Introducción a la Lingüística",
+            "Miércoles": "Lengua y Cultura Inglesa II",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Introducción a la Lingüística",
+            "Miércoles": "Lengua y Cultura Inglesa II",
+            "Jueves": "Pedagogía II",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Introducción a la Didáctica",
+            "Martes": "Fonética II",
+            "Miércoles": "Lengua y Cultura Inglesa II",
+            "Jueves": "Fonética II",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Introducción a la Didáctica",
+            "Martes": "Fonética II",
+            "Miércoles": "Introducción a la Lingüística",
+            "Jueves": "Fonética II",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Introducción a la Lingüística",
+            "Jueves": "Lengua y Cultura Inglesa II",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Jueves": "Lengua y Cultura Inglesa II",
+            "Viernes": "Historia de la Educación"
+          }
+        }
+      ]
+    },
+    "Literatura": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Literatura Uruguaya I",
+            "Martes": "Corrientes Literarias",
+            "Miércoles": "Literatura Antigua",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Literatura Uruguaya I",
+            "Martes": "Corrientes Literarias",
+            "Miércoles": "Literatura Antigua",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Literatura Antigua",
+            "Martes": "Lingüística",
+            "Miércoles": "Literatura Antigua",
+            "Jueves": "Lingüística",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Literatura Antigua",
+            "Martes": "Lingüística",
+            "Miércoles": "Literatura Uruguaya I",
+            "Jueves": "Lingüística",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Corrientes Literarias",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Literatura Uruguaya I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Corrientes Literarias",
+            "Martes": "Psicología del Desarrollo"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Literatura Española I",
+            "Martes": "Teoría Literaria",
+            "Miércoles": "Literatura Medieval y Renacentista",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Literatura Española I",
+            "Martes": "Teoría Literaria",
+            "Miércoles": "Literatura Medieval y Renacentista",
+            "Jueves": "Pedagogía II",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Literatura Medieval y Renacentista",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Literatura Medieval y Renacentista",
+            "Jueves": "Teoría Literaria",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Literatura Medieval y Renacentista",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Literatura Española I",
+            "Jueves": "Teoría Literaria",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Literatura Española I",
+            "Jueves": "Teoría Literaria",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Literatura Española I",
+            "Viernes": "Historia de la Educación"
+          }
+        }
+      ]
+    },
+    "Español": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Lingüística",
+            "Martes": "Lingüística",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Lingüística",
+            "Martes": "Lingüística",
+            "Miércoles": "Lingüística",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Gramática Española I, Módulo I",
+            "Martes": "Estilistica y Análisis de Texto I. Módulo I",
+            "Miércoles": "Lingüística",
+            "Jueves": "Estilistica y Análisis de Texto I. Módulo I",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Gramática Española I, Módulo I",
+            "Martes": "Estilistica y Análisis de Texto I. Módulo I",
+            "Miércoles": "Estilistica y Análisis de Texto I. Módulo I",
+            "Jueves": "Estilistica y Análisis de Texto I. Módulo I",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Gramática Española I Módulo I",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Estilistica y Análisis de Texto I. Módulo I",
+            "Jueves": "Gramática Española I Módulo I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Psicología del Desarrollo",
+            "Jueves": "Gramática Española I Módulo I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Martes": "Latín I",
+            "Miércoles": "Latín I",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Martes": "Latín I",
+            "Miércoles": "Latín I",
+            "Jueves": "Pedagogía II",
+            "Viernes": "Pedagogía II"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Gramática Española I, Módulo II",
+            "Martes": "Estilistica y Análisis de Texto I. Módulo II",
+            "Miércoles": "Latín",
+            "Jueves": "Introducción a la Didáctica",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Gramática Española I, Módulo II",
+            "Martes": "Estilistica y Análisis de Texto I. Módulo II",
+            "Miércoles": "Estilistica y Análisis de Texto I. Módulo II",
+            "Jueves": "Introducción a la Didáctica",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Estilistica y Análisis de Texto I. Módulo II",
+            "Jueves": "Gramática Española I, Módulo II",
+            "Viernes": "Historia de la Educación"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Jueves": "Gramática Española I, Módulo II",
+            "Viernes": "Historia de la Educación"
+          }
+        }
+      ]
+    },
+    "Matemática": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Miércoles": "Fundamentos de la Matemática I",
+            "Jueves": "Fundamentos de la Matemática I",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Miércoles": "Fundamentos de la Matemática I",
+            "Jueves": "Fundamentos de la Matemática I",
+            "Viernes": "Psicología del Desarrollo"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Geometría I",
+            "Martes": "Fundamentos de la Matemática I",
+            "Miércoles": "Geometría I",
+            "Jueves": "Lengua Española",
+            "Viernes": "Probabilidad y Estadística I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Geometría I",
+            "Martes": "Fundamentos de la Matemática I",
+            "Miércoles": "Geometría I",
+            "Jueves": "Lengua Española",
+            "Viernes": "Probabilidad y Estadística I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Geometría I",
+            "Martes": "Pedagogía I",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Pedagogía I",
+            "Viernes": "Probabilidad y Estadística I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Pedagogía I",
+            "Miércoles": "Psicología del Desarrollo",
+            "Jueves": "Pedagogía I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Miércoles": "Fundamentos de la Matemática II",
+            "Jueves": "Fundamentos de la Matemática II",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Miércoles": "Fundamentos de la Matemática II",
+            "Jueves": "Fundamentos de la Matemática II",
+            "Viernes": "Sociología de la Educación I"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Geometría II",
+            "Martes": "Fundamentos de la Matemática II",
+            "Miércoles": "Geometría II",
+            "Jueves": "Historia de la Educación",
+            "Viernes": "Geometría Analítica"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Geometría II",
+            "Martes": "Fundamentos de la Matemática II",
+            "Miércoles": "Geometría II",
+            "Jueves": "Historia de la Educación",
+            "Viernes": "Geometría Analítica"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Geometría II",
+            "Martes": "Pedagogía II",
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Pedagogía II",
+            "Viernes": "Introducción a la Didáctica"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Miércoles": "Sociología de la Educación I",
+            "Jueves": "Pedagogía II",
+            "Viernes": "Introducción a la Didáctica"
+          }
+        }
+      ]
+    },
+    "Comunicación Visual": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Color y Composición",
+            "Miércoles": "Diseño I",
+            "Jueves": "Color y Composición",
+            "Viernes": "Fundamentos de la Educación Artística"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Color y Composición",
+            "Miércoles": "Diseño I",
+            "Jueves": "Color y Composición",
+            "Viernes": "Fundamentos de la Educación Artística"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Diseño I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Diseño I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Historia del Arte",
+            "Miércoles": "Pedagogía I",
+            "Viernes": "Diseño I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Historia del Arte",
+            "Miércoles": "Pedagogía I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Medios de la Creación Visual",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Diseño II",
+            "Jueves": "Medios de la Creación Visual",
+            "Viernes": "Medios de la Creación Visual"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Medios de la Creación Visual",
+            "Martes": "Introducción a la Didáctica",
+            "Miércoles": "Diseño II",
+            "Jueves": "Medios de la Creación Visual",
+            "Viernes": "Medios de la Creación Visual"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Diseño II"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Diseño II"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Gramática del lenguaje Visual",
+            "Miércoles": "Pedagogía II",
+            "Viernes": "Diseño II"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Gramática del lenguaje Visual",
+            "Miércoles": "Pedagogía II"
+          }
+        }
+      ]
+    },
+    "Filosofía": {
+      "primer_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Lógica",
+            "Martes": "Historia de la Filosofía Antigua I",
+            "Miércoles": "Lógica",
+            "Jueves": "Historia de la Filosofía Antigua I",
+            "Viernes": "Lógica"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Lógica",
+            "Martes": "Historia de la Filosofía Antigua I",
+            "Miércoles": "Lógica",
+            "Jueves": "Historia de la Filosofía Antigua I",
+            "Viernes": "Lógica"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Ética I"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Lengua Española",
+            "Martes": "Psicología del Desarrollo",
+            "Miércoles": "Lengua Española",
+            "Jueves": "Psicología del Desarrollo",
+            "Viernes": "Ética I"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Ética I",
+            "Miércoles": "Pedagogía I"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Lunes": "Pedagogía I",
+            "Martes": "Ética I",
+            "Miércoles": "Pedagogía I"
+          }
+        }
+      ],
+      "segundo_semestre": [
+        {
+          "hora": "07:10 a 08:10",
+          "dias": {
+            "Lunes": "Historia de la Filosofía Antigua II",
+            "Martes": "Historia de la Filosofía Antigua II",
+            "Miércoles": "Filosofía de las Ciencias I",
+            "Jueves": "Historia de la Filosofía Antigua II",
+            "Viernes": "Filosofía de las Ciencias I"
+          }
+        },
+        {
+          "hora": "08:10 a 09:10",
+          "dias": {
+            "Lunes": "Historia de la Filosofía Antigua II",
+            "Martes": "Historia de la Filosofía Antigua II",
+            "Miércoles": "Filosofía de las Ciencias I",
+            "Jueves": "Historia de la Filosofía Antigua II",
+            "Viernes": "Filosofía de las Ciencias I"
+          }
+        },
+        {
+          "hora": "09:25 a 10:25",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Ética II"
+          }
+        },
+        {
+          "hora": "10:25 a 11:25",
+          "dias": {
+            "Lunes": "Historia de la Educación",
+            "Martes": "Sociología de la Educación I",
+            "Miércoles": "Historia de la Educación",
+            "Jueves": "Sociología de la Educación I",
+            "Viernes": "Ética II"
+          }
+        },
+        {
+          "hora": "11:40 a 12:40",
+          "dias": {
+            "Lunes": "Pedagogía II",
+            "Martes": "Ética II",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Introducción a la Didáctica"
+          }
+        },
+        {
+          "hora": "12:40 a 13:40",
+          "dias": {
+            "Martes": "Ética II",
+            "Miércoles": "Pedagogía II",
+            "Jueves": "Introducción a la Didáctica"
+          }
+        }
+      ]
+    }
+  }
+}
