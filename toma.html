@@ -790,22 +790,12 @@ table.tabla-horarios tbody tr:nth-child(even){
     <div class="barra-coordinacion-fina no-print">
       <div class="coord-texto">
         <span>📅 Coordinación de Centro Quincenal</span>
-        <span class="coord-hora-pill">18:50 a 20:50</span>
+        <span class="coord-hora-pill">Martes · 18:50 a 20:50</span>
       </div>
-      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-        <select id="diaCoordinacion" onchange="actualizarDiaCoordinacion()" style="padding:4px 10px; font-size:12px; width:auto; border-radius:99px;">
-          <option value="Lunes">Lunes</option>
-          <option value="Martes">Martes</option>
-          <option value="Miércoles">Miércoles</option>
-          <option value="Jueves">Jueves</option>
-          <option value="Viernes">Viernes</option>
-          <option value="Sábado">Sábado</option>
-        </select>
-        <label class="coord-check-label" for="chkAgregarCoordinacion">
-          <input type="checkbox" id="chkAgregarCoordinacion" onchange="toggleCoordinacionCentro(this.checked)">
-          <span>Agregar coordinación</span>
-        </label>
-      </div>
+      <label class="coord-check-label" for="chkAgregarCoordinacion">
+        <input type="checkbox" id="chkAgregarCoordinacion" onchange="toggleCoordinacionCentro(this.checked)">
+        <span>Agregar coordinación</span>
+      </label>
     </div>
 
     <div id="mensajeVacio" class="mensaje-vacio">
@@ -1731,16 +1721,7 @@ function cerrarAlertaSuperposicion() {
   document.getElementById("alertaSuperposicion").style.display = "none";
 }
 
-function crearEntradaCoordinacion(dia) {
-  const horarios = {
-    "Lunes": "",
-    "Martes": "",
-    "Miércoles": "",
-    "Jueves": "",
-    "Viernes": "",
-    "Sábado": ""
-  };
-  horarios[dia] = "18:50 a 20:50";
+function crearEntradaCoordinacion() {
   return {
     esCoordinacion: true,
     nivel: "Centro",
@@ -1748,7 +1729,14 @@ function crearEntradaCoordinacion(dia) {
     especialidadMostrada: "Institucional",
     semestre: "Anual",
     asignatura: "Coordinación de Centro Quincenal",
-    horarios
+    horarios: {
+      "Lunes": "",
+      "Martes": "18:50 a 20:50",
+      "Miércoles": "",
+      "Jueves": "",
+      "Viernes": "",
+      "Sábado": ""
+    }
   };
 }
 
@@ -1758,8 +1746,7 @@ function toggleCoordinacionCentro(marcado) {
 
   if (marcado) {
     if (idxExistente !== -1) return;
-    const dia = document.getElementById("diaCoordinacion").value || "Lunes";
-    const nuevaCoord = crearEntradaCoordinacion(dia);
+    const nuevaCoord = crearEntradaCoordinacion();
 
     const conflicto = verificarSuperposicion(nuevaCoord);
     if (conflicto) {
@@ -1775,32 +1762,6 @@ function toggleCoordinacionCentro(marcado) {
     asignaturasSeleccionadas.splice(idxExistente, 1);
     renderizarTabla();
   }
-}
-
-function actualizarDiaCoordinacion() {
-  const chk = document.getElementById("chkAgregarCoordinacion");
-  if (!chk || !chk.checked) return;
-
-  const idxExistente = asignaturasSeleccionadas.findIndex(item => item.esCoordinacion);
-  if (idxExistente === -1) return;
-
-  const anterior = asignaturasSeleccionadas[idxExistente];
-  const diaNuevo = document.getElementById("diaCoordinacion").value || "Lunes";
-  const nuevaCoord = crearEntradaCoordinacion(diaNuevo);
-
-  asignaturasSeleccionadas.splice(idxExistente, 1);
-  const conflicto = verificarSuperposicion(nuevaCoord);
-  if (conflicto) {
-    asignaturasSeleccionadas.splice(idxExistente, 0, anterior);
-    const diaAnterior = DIAS_SEMANA.find(d => anterior.horarios[d] !== "") || "Lunes";
-    document.getElementById("diaCoordinacion").value = diaAnterior;
-    document.getElementById("detalleSuperposicion").innerHTML = conflicto;
-    document.getElementById("alertaSuperposicion").style.display = "flex";
-    return;
-  }
-
-  asignaturasSeleccionadas.splice(idxExistente, 0, nuevaCoord);
-  renderizarTabla();
 }
 
 function sincronizarCheckCoordinacion() {
