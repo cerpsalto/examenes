@@ -365,6 +365,65 @@ table.tabla-horarios tbody tr:nth-child(even){
   border-radius: 12px;
 }
 
+/* BARRA FINA COORDINACIÓN DE CENTRO QUINCENAL */
+.barra-coordinacion-fina{
+  background: #f4fbff;
+  border: 1px solid #bce2f3;
+  border-radius: 10px;
+  padding: 7px 14px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: #073b56;
+}
+
+.coord-texto{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.coord-hora-pill{
+  background: #dff3fc;
+  color: #005b84;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.coord-check-label{
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+  color: #0d3b5c;
+  background: #ffffff;
+  border: 1.5px solid #0099cc;
+  padding: 4px 12px;
+  border-radius: 99px;
+  transition: all 0.15s ease;
+}
+
+.coord-check-label:hover{
+  background: #eef8fd;
+}
+
+.coord-check-label input[type="checkbox"]{
+  width: 15px;
+  height: 15px;
+  accent-color: #00a86b;
+  cursor: pointer;
+  margin: 0;
+}
+
 /* PANEL AGREGAR MANUAL DEBAJO DE LA GRILLA */
 .barra-agregar-manual{
   margin-top: 14px;
@@ -726,6 +785,27 @@ table.tabla-horarios tbody tr:nth-child(even){
       <div><strong>DOCENTE:</strong> <span id="lblDocenteImpresion" style="text-transform:uppercase;">Sin especificar</span></div>
       <div><strong>CÉDULA ID:</strong> <span id="lblCedulaImpresion">Sin especificar</span></div>
       <div><strong>FECHA DE EMISIÓN:</strong> <span id="lblFechaEmision"></span></div>
+    </div>
+
+    <div class="barra-coordinacion-fina no-print">
+      <div class="coord-texto">
+        <span>📅 Coordinación de Centro Quincenal</span>
+        <span class="coord-hora-pill">18:50 a 20:50</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <select id="diaCoordinacion" onchange="actualizarDiaCoordinacion()" style="padding:4px 10px; font-size:12px; width:auto; border-radius:99px;">
+          <option value="Lunes">Lunes</option>
+          <option value="Martes">Martes</option>
+          <option value="Miércoles">Miércoles</option>
+          <option value="Jueves">Jueves</option>
+          <option value="Viernes">Viernes</option>
+          <option value="Sábado">Sábado</option>
+        </select>
+        <label class="coord-check-label" for="chkAgregarCoordinacion">
+          <input type="checkbox" id="chkAgregarCoordinacion" onchange="toggleCoordinacionCentro(this.checked)">
+          <span>Agregar coordinación</span>
+        </label>
+      </div>
     </div>
 
     <div id="mensajeVacio" class="mensaje-vacio">
@@ -1651,8 +1731,87 @@ function cerrarAlertaSuperposicion() {
   document.getElementById("alertaSuperposicion").style.display = "none";
 }
 
+function crearEntradaCoordinacion(dia) {
+  const horarios = {
+    "Lunes": "",
+    "Martes": "",
+    "Miércoles": "",
+    "Jueves": "",
+    "Viernes": "",
+    "Sábado": ""
+  };
+  horarios[dia] = "18:50 a 20:50";
+  return {
+    esCoordinacion: true,
+    nivel: "Centro",
+    da: "Institucional",
+    especialidadMostrada: "Institucional",
+    semestre: "Anual",
+    asignatura: "Coordinación de Centro Quincenal",
+    horarios
+  };
+}
+
+function toggleCoordinacionCentro(marcado) {
+  const chk = document.getElementById("chkAgregarCoordinacion");
+  const idxExistente = asignaturasSeleccionadas.findIndex(item => item.esCoordinacion);
+
+  if (marcado) {
+    if (idxExistente !== -1) return;
+    const dia = document.getElementById("diaCoordinacion").value || "Lunes";
+    const nuevaCoord = crearEntradaCoordinacion(dia);
+
+    const conflicto = verificarSuperposicion(nuevaCoord);
+    if (conflicto) {
+      chk.checked = false;
+      document.getElementById("detalleSuperposicion").innerHTML = conflicto;
+      document.getElementById("alertaSuperposicion").style.display = "flex";
+      return;
+    }
+
+    asignaturasSeleccionadas.push(nuevaCoord);
+    renderizarTabla();
+  } else if (idxExistente !== -1) {
+    asignaturasSeleccionadas.splice(idxExistente, 1);
+    renderizarTabla();
+  }
+}
+
+function actualizarDiaCoordinacion() {
+  const chk = document.getElementById("chkAgregarCoordinacion");
+  if (!chk || !chk.checked) return;
+
+  const idxExistente = asignaturasSeleccionadas.findIndex(item => item.esCoordinacion);
+  if (idxExistente === -1) return;
+
+  const anterior = asignaturasSeleccionadas[idxExistente];
+  const diaNuevo = document.getElementById("diaCoordinacion").value || "Lunes";
+  const nuevaCoord = crearEntradaCoordinacion(diaNuevo);
+
+  asignaturasSeleccionadas.splice(idxExistente, 1);
+  const conflicto = verificarSuperposicion(nuevaCoord);
+  if (conflicto) {
+    asignaturasSeleccionadas.splice(idxExistente, 0, anterior);
+    const diaAnterior = DIAS_SEMANA.find(d => anterior.horarios[d] !== "") || "Lunes";
+    document.getElementById("diaCoordinacion").value = diaAnterior;
+    document.getElementById("detalleSuperposicion").innerHTML = conflicto;
+    document.getElementById("alertaSuperposicion").style.display = "flex";
+    return;
+  }
+
+  asignaturasSeleccionadas.splice(idxExistente, 0, nuevaCoord);
+  renderizarTabla();
+}
+
+function sincronizarCheckCoordinacion() {
+  const chk = document.getElementById("chkAgregarCoordinacion");
+  if (!chk) return;
+  chk.checked = asignaturasSeleccionadas.some(item => item.esCoordinacion);
+}
+
 function eliminarAsignatura(index) {
   asignaturasSeleccionadas.splice(index, 1);
+  sincronizarCheckCoordinacion();
   renderizarTabla();
 }
 
@@ -1660,6 +1819,7 @@ function limpiarPlanilla() {
   if (asignaturasSeleccionadas.length === 0) return;
   if (confirm("¿Desea vaciar todas las asignaturas de la planilla?")) {
     asignaturasSeleccionadas = [];
+    sincronizarCheckCoordinacion();
     renderizarTabla();
   }
 }
