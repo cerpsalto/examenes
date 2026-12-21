@@ -3,44 +3,161 @@
 <head>
 <meta charset="UTF-8">
 <title>Sincronización Completa GitHub a Firebase</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
+  *{box-sizing:border-box;}
+
   body {
+    margin: 0;
     font-family: 'Segoe UI', sans-serif;
-    background: #f4fbff;
+    background: linear-gradient(135deg,#c9e6ff 0%,#9ed0ff 100%);
     color: #003b57;
-    padding: 40px;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* MODAL / PANTALLA DE LOGIN (IGUAL A cargarexa-2.html) */
+  .login-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(7, 59, 86, 0.55);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 16px;
+  }
+
+  .login-card {
+    background: #f8fbff;
+    padding: 32px 28px;
+    border-radius: 22px;
+    box-shadow: 0 14px 32px rgba(7, 59, 86, 0.22);
+    width: 100%;
+    max-width: 380px;
     text-align: center;
   }
+
+  .login-card h2 {
+    margin: 0 0 8px 0;
+    color: #073b56;
+    font-size: 21px;
+    font-weight: 800;
+  }
+
+  .login-card p {
+    margin: 0 0 20px 0;
+    color: #4f6d7e;
+    font-size: 13px;
+  }
+
+  .login-group {
+    text-align: left;
+    margin-bottom: 14px;
+  }
+
+  .login-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #073b56;
+  }
+
+  .login-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #b5daf5;
+    background: #ffffff;
+    font-size: 14px;
+    color: #003b57;
+  }
+
+  .login-group input:focus {
+    outline: none;
+    border-color: #0d3b5c;
+  }
+
+  .login-error {
+    color: #d9534f;
+    background: #fdf2f2;
+    border: 1px solid #f5c6cb;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 14px;
+    display: none;
+  }
+
+  /* TARJETA PRINCIPAL DE SINCRONIZACIÓN */
   .card {
     max-width: 600px;
-    margin: 0 auto;
+    width: 100%;
     background: #fff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 32px;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(7, 59, 86, 0.12);
     border: 2px solid #bce2f3;
+    text-align: center;
+    display: none; /* Oculto hasta iniciar sesión */
   }
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e0f2fc;
+    flex-wrap: wrap;
+  }
+
+  .user-badge {
+    background: #eef7ff;
+    border: 1px solid #bce2f3;
+    color: #073b56;
+    padding: 6px 12px;
+    border-radius: 99px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
   .btn {
+    border: 2px solid transparent;
     background: #0099cc;
     color: white;
-    border: none;
-    padding: 12px 24px;
-    font-size: 16px;
-    font-weight: bold;
-    border-radius: 8px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 99px;
     cursor: pointer;
-    margin-top: 15px;
+    transition: all 0.2s ease;
   }
+
   .btn:hover { background: #007faa; }
+  .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+  .btn-navy { background: #0d3b5c; width: 100%; padding: 11px; font-size: 15px; }
+  .btn-navy:hover { background: #07263d; }
+  .btn-red { background: #d9534f; padding: 6px 14px; font-size: 12px; }
+  .btn-red:hover { background: #c9302c; }
+
   #log {
     margin-top: 20px;
-    padding: 12px;
-    border-radius: 6px;
+    padding: 14px;
+    border-radius: 10px;
     font-weight: bold;
+    font-size: 13px;
     display: none;
     text-align: left;
-    word-break: break-all;
+    word-break: break-word;
   }
+
   .exito { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; display: block !important; }
   .error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; display: block !important; }
   .info { background: #e2f0fb; color: #004466; border: 1px solid #bce2f3; display: block !important; }
@@ -48,17 +165,48 @@
 </head>
 <body>
 
-<div class="card">
-  <h2>Sincronizar GitHub con Firebase</h2>
-  <p>Descarga el JSON de GitHub, elimina cualquier carácter prohibido y actualiza la nube.</p>
+<!-- 1. PANTALLA DE CONTRASEÑA -->
+<div id="loginOverlay" class="login-overlay">
+  <div class="login-card">
+    <h2>🔒 Acceso a Sincronización</h2>
+    <p>Ingrese usuario y contraseña para actualizar la base de datos desde GitHub</p>
+
+    <div id="loginError" class="login-error"></div>
+
+    <form onsubmit="iniciarSesion(event)">
+      <div class="login-group">
+        <label for="loginEmail">Correo Electrónico</label>
+        <input type="email" id="loginEmail" required placeholder="Ingrese su correo" autocomplete="username">
+      </div>
+      <div class="login-group">
+        <label for="loginPassword">Contraseña</label>
+        <input type="password" id="loginPassword" required placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <div style="margin-top: 18px;">
+        <button type="submit" id="btnSubmitLogin" class="btn btn-navy">Ingresar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 2. PANEL DE SINCRONIZACIÓN (APARECE TRAS INICIAR SESIÓN) -->
+<div id="panelSync" class="card">
+  <div class="top-bar">
+    <span id="usuarioConectadoLabel" class="user-badge"></span>
+    <button type="button" class="btn btn-red" onclick="cerrarSesion()">Cerrar Sesión</button>
+  </div>
+
+  <h2 style="margin-top: 0; color: #073b56;">Sincronizar GitHub con Firebase</h2>
+  <p style="color: #4f6d7e; font-size: 14px;">Descarga el JSON de GitHub, elimina cualquier carácter prohibido y actualiza la nube.</p>
   
-  <button class="btn" onclick="sincronizarGitHubFirebase()">📥 Descargar JSON y Subir a la Nube</button>
+  <button id="btnSincronizar" class="btn" style="margin-top: 10px; font-size: 16px; padding: 12px 26px;" onclick="sincronizarGitHubFirebase()">📥 Descargar JSON y Subir a la Nube</button>
   
   <div id="log"></div>
 </div>
 
-<!-- FIREBASE SDKs -->
+<!-- FIREBASE SDKs (INCLUYE AUTH) -->
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 
 <script>
@@ -74,7 +222,53 @@ const firebaseConfig = {
 };
 
 firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
 const database = firebase.database();
+
+function iniciarSesion(e) {
+  e.preventDefault();
+  const email = document.getElementById("loginEmail").value.trim();
+  const pass = document.getElementById("loginPassword").value;
+  const errorBox = document.getElementById("loginError");
+  const btn = document.getElementById("btnSubmitLogin");
+
+  errorBox.style.display = "none";
+  btn.disabled = true;
+  btn.textContent = "Verificando...";
+
+  auth.setPersistence(firebase.auth.Auth.Persistence.NONE)
+    .then(() => auth.signInWithEmailAndPassword(email, pass))
+    .then((credencial) => {
+      document.getElementById("loginOverlay").style.display = "none";
+      document.getElementById("panelSync").style.display = "block";
+      document.getElementById("usuarioConectadoLabel").textContent = "👤 " + credencial.user.email;
+    })
+    .catch((err) => {
+      if (err.code === "auth/invalid-credential" || err.code === "auth/wrong-password" || err.code === "auth/user-not-found") {
+        errorBox.textContent = "Correo o contraseña incorrectos.";
+      } else if (err.code === "auth/operation-not-allowed") {
+        errorBox.textContent = "Habilite Correo/Contraseña en Firebase Authentication.";
+      } else {
+        errorBox.textContent = "Error (" + err.code + "): " + err.message;
+      }
+      errorBox.style.display = "block";
+    })
+    .finally(() => {
+      btn.disabled = false;
+      btn.textContent = "Ingresar";
+    });
+}
+
+function cerrarSesion() {
+  if (confirm("¿Desea cerrar la sesión?")) {
+    auth.signOut().then(() => {
+      document.getElementById("panelSync").style.display = "none";
+      document.getElementById("loginPassword").value = "";
+      document.getElementById("log").style.display = "none";
+      document.getElementById("loginOverlay").style.display = "flex";
+    });
+  }
+}
 
 // Función para limpiar caracteres prohibidos por Firebase en las claves (. # $ / [ ])
 function limpiarClaves(obj) {
@@ -83,7 +277,6 @@ function limpiarClaves(obj) {
   } else if (obj !== null && typeof obj === 'object') {
     const nuevoObj = {};
     for (let key in obj) {
-      // Reemplaza puntos, barras y otros símbolos prohibidos por guion bajo "_"
       const nuevaKey = key.replace(/[.#$/\[\]]/g, '_');
       nuevoObj[nuevaKey] = limpiarClaves(obj[key]);
     }
@@ -93,12 +286,19 @@ function limpiarClaves(obj) {
 }
 
 async function sincronizarGitHubFirebase() {
+  if (!auth.currentUser) {
+    alert("Tu sesión expiró. Volvé a iniciar sesión.");
+    cerrarSesion();
+    return;
+  }
+
   const log = document.getElementById("log");
+  const btn = document.getElementById("btnSincronizar");
+  btn.disabled = true;
   log.className = "info";
   log.textContent = "Conectando con GitHub para descargar el JSON...";
 
   try {
-    // Añadimos un parámetro aleatorio para evitar que el navegador guarde en caché un JSON viejo
     const respuesta = await fetch("https://cerpsalto.github.io/examenes/examenes.json?t=" + new Date().getTime());
     if (!respuesta.ok) throw new Error("No se pudo acceder al archivo JSON en GitHub.");
     
@@ -106,7 +306,6 @@ async function sincronizarGitHubFirebase() {
     
     log.textContent = "JSON descargado. Limpiando claves y guardando en Firebase...";
 
-    // Aplica la limpieza profunda a todo el arreglo
     const datosLimpios = limpiarClaves(datosRemotos);
 
     await database.ref("gestion_examenes").set(datosLimpios);
@@ -116,6 +315,8 @@ async function sincronizarGitHubFirebase() {
   } catch (err) {
     log.className = "error";
     log.textContent = "Error: " + err.message;
+  } finally {
+    btn.disabled = false;
   }
 }
 </script>
